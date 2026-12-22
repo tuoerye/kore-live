@@ -1,10 +1,10 @@
-# Kore Live
+# <img src="assets/kore-logo.png" width="44" height="44" alt="Kore Live logo"> Kore Live
 
 [简体中文](../README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **Séparez une chanson pour l'écouter autrement.** Kore Live est une application de bureau Windows de séparation de sources musicales locale et en temps réel : elle décompose la chanson en cours de lecture en sept pistes instrumentales, à remixer instantanément avec faders, mute et solo. Toute l'inférence s'exécute sur votre machine ; aucun audio n'est envoyé en ligne.
 
-> Le code source est sous licence MIT. **Les poids des modèles ne sont pas inclus dans ce dépôt et ne sont pas sous licence MIT** ; ils relèvent de la Kore Community Model License 1.0 (gratuit pour un usage personnel, usage commercial soumis à autorisation). Voir [MODEL_LICENSE.md](MODEL_LICENSE.md).
+> Le code source est sous licence MIT. **Les poids des modèles ne sont pas inclus dans ce dépôt et ne sont pas sous licence MIT** ; ils sont distribués avec l'installateur EXE, voir [Releases](https://github.com/tuoerye/kore-live/releases). Les poids des modèles relèvent de la Kore Community Model License 1.0 (gratuit pour un usage personnel, usage commercial soumis à autorisation). Voir [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## Aperçus
 
@@ -40,7 +40,7 @@ Interface en thème clair. Le thème et la langue de l’interface peuvent être
 
 ## Téléchargement et utilisation
 
-Une fois l'installateur officiel publié, téléchargez `KoreLive-Windows-x64-Setup.exe` depuis GitHub Releases. L'installateur inclut le runtime, une copie de l'installateur du pilote VB-CABLE (installé uniquement si ce pilote audio virtuel est absent) et les poids des modèles sous licence ; au premier lancement, vous devez lire et accepter la licence des modèles. Découvrez plus de solutions de séparation d'instruments pour mobile sur notre site officiel.
+Téléchargez `KoreLive-Windows-x64-Setup.exe` depuis GitHub Releases. L'installateur inclut le runtime, une copie de l'installateur du pilote VB-CABLE (installé uniquement si ce pilote audio virtuel est absent) et les poids des modèles sous licence ; au premier lancement, vous devez lire et accepter la licence des modèles. Découvrez plus de solutions de séparation d'instruments pour mobile sur notre site officiel.
 
 Site officiel : <https://www.korepocket.com/> · Contact : <support@korepocket.com>
 

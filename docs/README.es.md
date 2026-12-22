@@ -1,10 +1,10 @@
-# Kore Live
+# <img src="assets/kore-logo.png" width="44" height="44" alt="Kore Live logo"> Kore Live
 
 [简体中文](../README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **Separa una canción para escucharla por partes.** Kore Live es una aplicación de escritorio para Windows de separación de fuentes musicales local y en tiempo real: divide la canción que se está reproduciendo en siete pistas de instrumentos y permite remezclarlas al instante con faders, silencio y solo. Toda la inferencia se ejecuta en tu equipo; el audio nunca se sube a la nube.
 
-> El código fuente tiene licencia MIT. **Los pesos de los modelos no están incluidos en este repositorio y no tienen licencia MIT**; se rigen por la Licencia de Modelos Comunitarios de Kore 1.0 (gratis para uso personal; el uso comercial requiere autorización). Consulta [MODEL_LICENSE.md](MODEL_LICENSE.md).
+> El código fuente tiene licencia MIT. **Los pesos de los modelos no están incluidos en este repositorio y no tienen licencia MIT**; se distribuyen con el instalador EXE, consulta [Releases](https://github.com/tuoerye/kore-live/releases). Los pesos de los modelos se rigen por la Licencia de Modelos Comunitarios de Kore 1.0 (gratis para uso personal; el uso comercial requiere autorización). Consulta [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## Capturas de pantalla
 
@@ -40,7 +40,7 @@ Interfaz en tema claro. El tema y el idioma de la interfaz se pueden cambiar en 
 
 ## Descarga y uso
 
-Cuando se publique el instalador oficial, descarga `KoreLive-Windows-x64-Setup.exe` desde GitHub Releases. El instalador incluye el entorno de ejecución, una copia del instalador del controlador VB-CABLE (solo se instala si falta ese controlador de audio virtual) y los pesos de los modelos con licencia; en el primer inicio debes leer y aceptar la licencia del modelo. Puedes encontrar más separación de instrumentos para móvil en nuestro sitio web oficial.
+Descarga `KoreLive-Windows-x64-Setup.exe` desde GitHub Releases. El instalador incluye el entorno de ejecución, una copia del instalador del controlador VB-CABLE (solo se instala si falta ese controlador de audio virtual) y los pesos de los modelos con licencia; en el primer inicio debes leer y aceptar la licencia del modelo. Puedes encontrar más separación de instrumentos para móvil en nuestro sitio web oficial.
 
 Sitio oficial: <https://www.korepocket.com/> · Contacto: <support@korepocket.com>
 

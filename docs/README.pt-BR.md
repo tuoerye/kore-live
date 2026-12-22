@@ -1,10 +1,10 @@
-# Kore Live
+# <img src="assets/kore-logo.png" width="44" height="44" alt="Kore Live logo"> Kore Live
 
 [简体中文](../README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **Separe a música para ouvir por partes.** Kore Live é um aplicativo de desktop para Windows de separação de fontes musicais local e em tempo real: divide a música em reprodução em sete faixas de instrumentos e permite remixá-las na hora com faders, mudo e solo. Toda a inferência roda na sua máquina; o áudio nunca é enviado para a nuvem.
 
-> O código-fonte usa a licença MIT. **Os pesos dos modelos não estão neste repositório e não são licenciados sob MIT**; eles seguem a Licença de Modelos Comunitários Kore 1.0 (gratuita para uso pessoal; uso comercial exige autorização). Veja [MODEL_LICENSE.md](MODEL_LICENSE.md).
+> O código-fonte usa a licença MIT. **Os pesos dos modelos não estão neste repositório e não são licenciados sob MIT**; eles são distribuídos com o instalador EXE, veja [Releases](https://github.com/tuoerye/kore-live/releases). Os pesos dos modelos seguem a Licença de Modelos Comunitários Kore 1.0 (gratuita para uso pessoal; uso comercial exige autorização). Veja [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## Capturas de tela
 
@@ -40,7 +40,7 @@ Interface no tema claro. O tema e o idioma da interface podem ser alterados no a
 
 ## Download e uso
 
-Quando o instalador oficial for publicado, baixe `KoreLive-Windows-x64-Setup.exe` em GitHub Releases. O instalador inclui o runtime, uma cópia do instalador do driver VB-CABLE (instalado somente se esse driver de áudio virtual estiver ausente) e os pesos dos modelos licenciados; na primeira execução é preciso ler e aceitar a licença dos modelos. Há mais separação de instrumentos para celular disponível no nosso site oficial.
+Baixe `KoreLive-Windows-x64-Setup.exe` em GitHub Releases. O instalador inclui o runtime, uma cópia do instalador do driver VB-CABLE (instalado somente se esse driver de áudio virtual estiver ausente) e os pesos dos modelos licenciados; na primeira execução é preciso ler e aceitar a licença dos modelos. Há mais separação de instrumentos para celular disponível no nosso site oficial.
 
 Site oficial: <https://www.korepocket.com/> · Contato: <support@korepocket.com>
 

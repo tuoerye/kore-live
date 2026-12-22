@@ -1,10 +1,10 @@
-# Kore Live
+# <img src="assets/kore-logo.png" width="44" height="44" alt="Kore Live logo"> Kore Live
 
 [简体中文](../README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **노래를 트랙으로 나눠 듣기.** Kore Live는 Windows용 로컬 실시간 음원 분리 데스크톱 앱입니다. 재생 중인 곡을 7개 악기 트랙으로 분리하고 페이더, 음소거, 솔로로 즉시 리믹스할 수 있습니다. 모든 추론은 로컬에서 실행되며 오디오를 업로드하지 않습니다.
 
-> 소스 코드는 MIT 라이선스입니다. **모델 가중치는 이 저장소에 포함되지 않으며 MIT 라이선스가 아닙니다.** 「Kore 커뮤니티 모델 라이선스 1.0」(개인 무료, 상업적 사용은 허가 필요)이 적용됩니다. 자세한 내용은 [MODEL_LICENSE.md](MODEL_LICENSE.md)를 참고하세요.
+> 소스 코드는 MIT 라이선스입니다. **모델 가중치는 이 저장소에 포함되지 않으며 MIT 라이선스가 아닙니다.** 모델 가중치는 EXE 설치 프로그램과 함께 배포되며 [Releases](https://github.com/tuoerye/kore-live/releases)에서 확인할 수 있습니다. 모델 가중치에는 「Kore 커뮤니티 모델 라이선스 1.0」(개인 무료, 상업적 사용은 허가 필요)이 적용됩니다. 자세한 내용은 [MODEL_LICENSE.md](MODEL_LICENSE.md)를 참고하세요.
 
 ## 화면 미리보기
 
@@ -40,7 +40,7 @@
 
 ## 다운로드 및 사용
 
-공식 설치 프로그램이 게시되면 GitHub Releases에서 `KoreLive-Windows-x64-Setup.exe`를 다운로드하세요. 설치 프로그램에는 런타임, VB-CABLE 드라이버 설치 사본(해당 가상 오디오 드라이버가 없을 때만 설치), 라이선스가 허여된 모델 가중치가 포함됩니다. 첫 실행 시 모델 라이선스를 읽고 동의해야 합니다. 더 많은 모바일 악기 분리는 공식 웹사이트에서 이용할 수 있습니다.
+GitHub Releases에서 `KoreLive-Windows-x64-Setup.exe`를 다운로드하세요. 설치 프로그램에는 런타임, VB-CABLE 드라이버 설치 사본(해당 가상 오디오 드라이버가 없을 때만 설치), 라이선스가 허여된 모델 가중치가 포함됩니다. 첫 실행 시 모델 라이선스를 읽고 동의해야 합니다. 더 많은 모바일 악기 분리는 공식 웹사이트에서 이용할 수 있습니다.
 
 공식 웹사이트: <https://www.korepocket.com/> · 문의: <support@korepocket.com>
 

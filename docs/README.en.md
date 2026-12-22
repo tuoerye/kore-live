@@ -1,10 +1,10 @@
-# Kore Live
+# <img src="assets/kore-logo.png" width="44" height="44" alt="Kore Live logo"> Kore Live
 
 [简体中文](../README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **Take a song apart.** Kore Live is a local, real-time music source separation desktop app for Windows. It splits the song that is playing into seven instrument stems, and you can remix them instantly with faders, mute and solo. All inference runs on your own machine; audio is never uploaded.
 
-> The source code is licensed under MIT. **Model weights are not included in this repository and are not MIT-licensed**; they are governed by the Kore Community Model License 1.0 (free for personal use; commercial use requires authorization). See [MODEL_LICENSE.md](MODEL_LICENSE.md).
+> The source code is licensed under MIT. **Model weights are not included in this repository and are not MIT-licensed**; they are distributed with the EXE installer, see [Releases](https://github.com/tuoerye/kore-live/releases). Model weights are governed by the Kore Community Model License 1.0 (free for personal use; commercial use requires authorization). See [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## Screenshots
 
@@ -40,7 +40,7 @@ Light theme shown; the theme and interface language can both be changed in the a
 
 ## Download and use
 
-After the official installer is released, download `KoreLive-Windows-x64-Setup.exe` from GitHub Releases. The installer bundles the runtime, a copy of the VB-CABLE driver installer (installed only when that virtual audio driver is missing) and licensed model weights; on first launch you must read and accept the model license. For more mobile instrument separation, visit our official website.
+Download `KoreLive-Windows-x64-Setup.exe` from GitHub Releases. The installer bundles the runtime, a copy of the VB-CABLE driver installer (installed only when that virtual audio driver is missing) and licensed model weights; on first launch you must read and accept the model license. For more mobile instrument separation, visit our official website.
 
 Website: <https://www.korepocket.com/> · Contact: <support@korepocket.com>
 

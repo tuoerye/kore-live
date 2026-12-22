@@ -1,10 +1,10 @@
-# Kore Live
+# <img src="docs/assets/kore-logo.png" width="44" height="44" alt="Kore Live logo"> Kore Live
 
 [简体中文](README.md) | [繁體中文](docs/README.zh-Hant.md) | [English](docs/README.en.md) | [日本語](docs/README.ja.md) | [한국어](docs/README.ko.md) | [Español](docs/README.es.md) | [Français](docs/README.fr.md) | [Deutsch](docs/README.de.md) | [Русский](docs/README.ru.md) | [Português](docs/README.pt-BR.md) | [العربية](docs/README.ar.md)
 
 **把歌拆开听。** Kore Live 是面向 Windows 的本地实时音源分离桌面应用：把正在播放的歌曲拆成七轨乐器，用推子、静音和独奏即时重混；所有推理在本机完成，不上传音频。
 
-> 源代码采用 MIT 许可；**模型权重不在仓库内，且不采用 MIT**，适用《Kore 社区模型许可协议 1.0》（个人免费、商业使用须授权）。详见 [MODEL_LICENSE.md](docs/MODEL_LICENSE.md)。
+> 源代码采用 MIT 许可；**模型权重不在仓库内，且不采用 MIT**，随 EXE 安装包分发，请查阅 [Releases](https://github.com/tuoerye/kore-live/releases)。模型权重适用《Kore 社区模型许可协议 1.0》（个人免费、商业使用须授权），详见 [MODEL_LICENSE.md](docs/MODEL_LICENSE.md)。
 
 ## 界面预览
 
@@ -40,7 +40,7 @@
 
 ## 下载与使用
 
-正式安装包发布后，从 GitHub Releases 下载 `KoreLive-Windows-x64-Setup.exe`。安装包已内置运行时、虚拟声卡驱动的安装副本（仅在系统缺少该驱动时安装）与获授权的模型权重；首次启动需阅读并同意模型许可。更多移动端乐器分离，可访问官网获取。
+从 GitHub Releases 下载 `KoreLive-Windows-x64-Setup.exe`。安装包已内置运行时、虚拟声卡驱动的安装副本（仅在系统缺少该驱动时安装）与获授权的模型权重；首次启动需阅读并同意模型许可。更多移动端乐器分离，可访问官网获取。
 
 官网：<https://www.korepocket.com/> · 联系：<support@korepocket.com>
 
