@@ -2,8 +2,8 @@
 
 **源代码与模型权重是两套许可，不要混用。**
 
-- 本仓库中的应用程序源代码、引擎适配代码和构建脚本采用 [MIT License](LICENSE)。
-- 模型权重（`.gguf` 文件）**不属于 MIT 范围**，适用 **《Kore 社区模型许可协议（Kore Community Model License）1.0》**。该协议不是开源许可证；中文版本为准，其他语言为参考译本。完整文本见 `licenses/models/`（zh-Hans、zh-Hant、en、ja、ko、es、fr、de、ru、pt-BR、ar）。
+- 本仓库中的应用程序源代码、引擎适配代码和构建脚本采用 [MIT License](../LICENSE)。
+- 模型权重（`.gguf` 文件）**不属于 MIT 范围**，适用 **《Kore 社区模型许可协议（Kore Community Model License）1.0》**。该协议不是开源许可证；中文版本为准，其他语言为参考译本。完整文本见 `../licenses/models/`（zh-Hans、zh-Hant、en、ja、ko、es、fr、de、ru、pt-BR、ar）。
 - 模型权重**不随本源码仓库分发**。官方安装包内置的权重同样只按该社区模型许可授权，并在首次运行时要求确认。
 
 ## 适用范围

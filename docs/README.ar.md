@@ -1,6 +1,6 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](../README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **افصل الأغنية لتسمعها مقطعًا مقطعًا.** Kore Live تطبيق سطح مكتب لنظام Windows لفصل مصادر الموسيقى محليًا وفي الوقت الحقيقي: يفصل الأغنية التي تعمل إلى سبعة مسارات آلات، ويمكنك إعادة مزجها فورًا باستخدام المُنزلقات وكتم الصوت والعزل الفردي. تتم كل عمليات الاستدلال على جهازك؛ ولا يُرفع الصوت إلى الإنترنت.
 
@@ -12,14 +12,14 @@
 
 | 7stems · الصينية المبسطة | 7stems · English | Erhu · الصينية المبسطة | Erhu · English |
 | --- | --- | --- | --- |
-| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="النافذة الرئيسية لـ 7stems (الصينية المبسطة)"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="النافذة الرئيسية لـ 7stems (English)"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="النافذة الرئيسية لـ Erhu (الصينية المبسطة)"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="النافذة الرئيسية لـ Erhu (English)"> |
+| <img src="screenshots/7stems-zh-Hans.png" width="210" alt="النافذة الرئيسية لـ 7stems (الصينية المبسطة)"> | <img src="screenshots/7stems-en.png" width="210" alt="النافذة الرئيسية لـ 7stems (English)"> | <img src="screenshots/erhu-zh-Hans.png" width="210" alt="النافذة الرئيسية لـ Erhu (الصينية المبسطة)"> | <img src="screenshots/erhu-en.png" width="210" alt="النافذة الرئيسية لـ Erhu (English)"> |
 
 <details>
 <summary>عرض لوحة الصوت المكاني لـ 7stems موسّعة (الصينية المبسطة / English)</summary>
 
 | الصينية المبسطة | English |
 | --- | --- |
-| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="الصوت المكاني لـ 7stems (الصينية المبسطة)"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="الصوت المكاني لـ 7stems (English)"> |
+| <img src="screenshots/spatial-zh-Hans.png" width="360" alt="الصوت المكاني لـ 7stems (الصينية المبسطة)"> | <img src="screenshots/spatial-en.png" width="360" alt="الصوت المكاني لـ 7stems (English)"> |
 
 </details>
 
@@ -46,7 +46,7 @@
 
 ## البناء من الكود المصدري
 
-أوزان النماذج غير موجودة في المستودع. قبل البناء، احصل على ملفات `.gguf` وفق الترخيص وضعها في `models/` (الأسماء والأحجام وSHA-256 في [models/README.md](models/README.md)). بيئة البناء والخطوات في [windows/README.md](windows/README.md).
+أوزان النماذج غير موجودة في المستودع. قبل البناء، احصل على ملفات `.gguf` وفق الترخيص وضعها في `models/` (الأسماء والأحجام وSHA-256 في [models/README.md](../models/README.md)). بيئة البناء والخطوات في [windows/README.md](../windows/README.md).
 
 ```powershell
 .\windows\publish.ps1
@@ -58,9 +58,9 @@
 
 | العنصر | الترخيص | ملاحظات |
 | --- | --- | --- |
-| الكود المصدري للتطبيق وتكييف المحرك وسكربتات البناء | [MIT](LICENSE) | يحتفظ بإشعار حقوق نشر Separatit (© 2026 Yihui Xiong)؛ الاستخدام والتعديل وإعادة التوزيع والاستخدام التجاري حرة |
-| مكونات الطرف الثالث المضمّنة في المثبّت المُجمّع مسبقًا | تراخيصها الخاصة | راجع [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) و`windows/licenses/` |
-| أوزان نماذج Kore Live 7stems / Erhu / SCNet | ترخيص نماذج Kore المجتمعية 1.0 | **ليس ترخيصًا مفتوح المصدر**؛ النص الصيني هو المعتمد. مجاني للأفراد (بما في ذلك إعلانات المنصات والتبرعات والعضويات وحصة الأرباح)؛ وتحتاج المؤسسات والاستخدام التجاري إلى إذن كتابي؛ ويُحظر إعادة توزيع الأوزان وخدمات الفصل عبر الإنترنت وتدريب نماذج منافسة. النص الكامل في `licenses/models/zh-Hans.txt` وعشر ترجمات أخرى |
+| الكود المصدري للتطبيق وتكييف المحرك وسكربتات البناء | [MIT](../LICENSE) | يحتفظ بإشعار حقوق نشر Separatit (© 2026 Yihui Xiong)؛ الاستخدام والتعديل وإعادة التوزيع والاستخدام التجاري حرة |
+| مكونات الطرف الثالث المضمّنة في المثبّت المُجمّع مسبقًا | تراخيصها الخاصة | راجع [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) و`../windows/licenses/` |
+| أوزان نماذج Kore Live 7stems / Erhu / SCNet | ترخيص نماذج Kore المجتمعية 1.0 | **ليس ترخيصًا مفتوح المصدر**؛ النص الصيني هو المعتمد. مجاني للأفراد (بما في ذلك إعلانات المنصات والتبرعات والعضويات وحصة الأرباح)؛ وتحتاج المؤسسات والاستخدام التجاري إلى إذن كتابي؛ ويُحظر إعادة توزيع الأوزان وخدمات الفصل عبر الإنترنت وتدريب نماذج منافسة. النص الكامل في `../licenses/models/zh-Hans.txt` وعشر ترجمات أخرى |
 
 ترخيص النماذج وترخيص الكود مستقلان؛ وقبل استخدام المشروع في منتج أو خدمة تجارية تأكد من أن كلا الترخيصين يغطي استخدامك.
 

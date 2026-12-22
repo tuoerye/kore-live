@@ -65,6 +65,6 @@ dotnet build .\windows\Separatit\Separatit.csproj -c Release -p:SeparatitNativeD
 
 ## 许可
 
-- 本目录及 `../engine/` 源代码：MIT（保留上游 Separatit 和第三方版权声明，见 `../LICENSE`、`../THIRD_PARTY_NOTICES.md`）。
-- 模型权重：单独适用《Kore 社区模型许可协议 1.0》，见 `../MODEL_LICENSE.md` 和 `../licenses/models/zh-Hans.txt`。
+- 本目录及 `../engine/` 源代码：MIT（保留上游 Separatit 和第三方版权声明，见 `../LICENSE`、`../docs/THIRD_PARTY_NOTICES.md`）。
+- 模型权重：单独适用《Kore 社区模型许可协议 1.0》，见 `../docs/MODEL_LICENSE.md` 和 `../licenses/models/zh-Hans.txt`。
 - VB-CABLE 由 VB-Audio 提供（donationware），分发前请核对 VB-Audio 的许可条款并保留 `VBCable-NOTICE.txt`。

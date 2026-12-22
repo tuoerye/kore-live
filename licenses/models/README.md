@@ -3,6 +3,6 @@
 - 中文完整文本：`zh-Hans.txt`（权威版本）
 - 英文：`en.txt`
 - 其他译本：`zh-Hant.txt`、`ja.txt`、`ko.txt`、`es.txt`、`fr.txt`、`de.txt`、`ru.txt`、`pt-BR.txt`、`ar.txt`
-- 适用范围与摘要见仓库根目录 `MODEL_LICENSE.md`。
+- 适用范围与摘要见 `docs/MODEL_LICENSE.md`。
 
 模型权重文件不包含在源码仓库内。

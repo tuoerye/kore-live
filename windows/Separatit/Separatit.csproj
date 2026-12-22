@@ -32,7 +32,7 @@
     <Content Include="../../engine/ggml_custom/LICENSE" CopyToPublishDirectory="PreserveNewest" Link="licenses/ggml.txt" />
     <Content Include="../../engine/plugins/vendor/vst3/LICENSE.txt" CopyToPublishDirectory="PreserveNewest" Link="licenses/VST3.txt" />
     <Content Include="../OpenBLAS-NOTICE.txt" CopyToPublishDirectory="PreserveNewest" Link="licenses/OpenBLAS.txt" />
-    <Content Include="../../MODEL_LICENSE.md" CopyToPublishDirectory="PreserveNewest" Link="licenses/Model-License.md" />
+    <Content Include="../../docs/MODEL_LICENSE.md" CopyToPublishDirectory="PreserveNewest" Link="licenses/Model-License.md" />
     <Content Include="../../licenses/models/*.txt" CopyToPublishDirectory="PreserveNewest" Link="licenses/models/%(Filename)%(Extension)" />
     <Content Include="../licenses/*.txt" CopyToPublishDirectory="PreserveNewest" Link="licenses/%(Filename)%(Extension)" />
     <Content Include="$(PkgNAudio)/license.txt" CopyToPublishDirectory="PreserveNewest" Link="licenses/NAudio-LICENSE.txt" />

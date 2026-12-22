@@ -1,6 +1,6 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](../README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **曲を分けて聴く。** Kore Live は Windows 向けのローカル・リアルタイム音源分離デスクトップアプリです。再生中の曲を 7 つの楽器トラックに分け、フェーダー、ミュート、ソロで即座にリミックスできます。推論はすべて端末上で完結し、音声はアップロードされません。
 
@@ -12,14 +12,14 @@
 
 | 7stems · 簡体字中国語 | 7stems · English | Erhu · 簡体字中国語 | Erhu · English |
 | --- | --- | --- | --- |
-| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="7stems メイン画面（簡体字中国語）"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="7stems メイン画面（English）"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="Erhu メイン画面（簡体字中国語）"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="Erhu メイン画面（English）"> |
+| <img src="screenshots/7stems-zh-Hans.png" width="210" alt="7stems メイン画面（簡体字中国語）"> | <img src="screenshots/7stems-en.png" width="210" alt="7stems メイン画面（English）"> | <img src="screenshots/erhu-zh-Hans.png" width="210" alt="Erhu メイン画面（簡体字中国語）"> | <img src="screenshots/erhu-en.png" width="210" alt="Erhu メイン画面（English）"> |
 
 <details>
 <summary>7stems の空間オーディオパネルを展開して表示（簡体字中国語 / English）</summary>
 
 | 簡体字中国語 | English |
 | --- | --- |
-| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="7stems 空間オーディオ（簡体字中国語）"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="7stems 空間オーディオ（English）"> |
+| <img src="screenshots/spatial-zh-Hans.png" width="360" alt="7stems 空間オーディオ（簡体字中国語）"> | <img src="screenshots/spatial-en.png" width="360" alt="7stems 空間オーディオ（English）"> |
 
 </details>
 
@@ -46,7 +46,7 @@
 
 ## ソースからビルド
 
-モデルの重みはリポジトリに含まれません。ビルド前に、ライセンスに従って `.gguf` ファイルを用意し `models/` に配置してください（ファイル名、サイズ、SHA-256 は [models/README.md](models/README.md) を参照）。ビルド環境と手順は [windows/README.md](windows/README.md) をご覧ください。
+モデルの重みはリポジトリに含まれません。ビルド前に、ライセンスに従って `.gguf` ファイルを用意し `models/` に配置してください（ファイル名、サイズ、SHA-256 は [models/README.md](../models/README.md) を参照）。ビルド環境と手順は [windows/README.md](../windows/README.md) をご覧ください。
 
 ```powershell
 .\windows\publish.ps1
@@ -58,9 +58,9 @@ Visual Studio 2022 以降（Desktop development with C++）、CMake、.NET 8 SDK
 
 | 対象 | ライセンス | 説明 |
 | --- | --- | --- |
-| アプリのソースコード、エンジン適応コード、ビルドスクリプト | [MIT](LICENSE) | 上流 Separatit（© 2026 Yihui Xiong）の著作権表示を保持。自由な使用、改変、再配布、商用利用が可能 |
-| ビルド済みインストーラーに含まれる第三者コンポーネント | それぞれのライセンス | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) と `windows/licenses/` を参照 |
-| Kore Live 7stems / Erhu / SCNet などのモデルの重み | Kore コミュニティモデルライセンス 1.0 | **オープンソースライセンスではありません**。中国語版が優先。個人は無料（プラットフォーム広告、投げ銭、会員、収益分配を含む）、法人および商用利用は書面による許諾が必要。重みの再配布、オンライン分離サービス、競合モデルの学習は禁止。全文は `licenses/models/zh-Hans.txt` と他 10 言語の翻訳を参照 |
+| アプリのソースコード、エンジン適応コード、ビルドスクリプト | [MIT](../LICENSE) | 上流 Separatit（© 2026 Yihui Xiong）の著作権表示を保持。自由な使用、改変、再配布、商用利用が可能 |
+| ビルド済みインストーラーに含まれる第三者コンポーネント | それぞれのライセンス | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) と `../windows/licenses/` を参照 |
+| Kore Live 7stems / Erhu / SCNet などのモデルの重み | Kore コミュニティモデルライセンス 1.0 | **オープンソースライセンスではありません**。中国語版が優先。個人は無料（プラットフォーム広告、投げ銭、会員、収益分配を含む）、法人および商用利用は書面による許諾が必要。重みの再配布、オンライン分離サービス、競合モデルの学習は禁止。全文は `../licenses/models/zh-Hans.txt` と他 10 言語の翻訳を参照 |
 
 モデルライセンスとコードライセンスは独立しています。商用製品やサービスに利用する前に、両方のライセンスがその用途をカバーしているか確認してください。
 

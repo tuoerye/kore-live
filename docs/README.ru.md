@@ -1,6 +1,6 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](../README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **Разберите песню на части.** Kore Live — настольное приложение для Windows с локальным разделением музыкальных источников в реальном времени: оно разбивает играющую песню на семь инструментальных дорожек, которые можно сразу пересводить фейдерами, приглушением и соло. Вся обработка выполняется на вашем компьютере; аудио никуда не загружается.
 
@@ -12,14 +12,14 @@
 
 | 7stems · Упрощённый китайский | 7stems · English | Erhu · Упрощённый китайский | Erhu · English |
 | --- | --- | --- | --- |
-| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="Главное окно 7stems (упрощённый китайский)"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="Главное окно 7stems (English)"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="Главное окно Erhu (упрощённый китайский)"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="Главное окно Erhu (English)"> |
+| <img src="screenshots/7stems-zh-Hans.png" width="210" alt="Главное окно 7stems (упрощённый китайский)"> | <img src="screenshots/7stems-en.png" width="210" alt="Главное окно 7stems (English)"> | <img src="screenshots/erhu-zh-Hans.png" width="210" alt="Главное окно Erhu (упрощённый китайский)"> | <img src="screenshots/erhu-en.png" width="210" alt="Главное окно Erhu (English)"> |
 
 <details>
 <summary>Показать развёрнутую панель пространственного звука 7stems (упрощённый китайский / English)</summary>
 
 | Упрощённый китайский | English |
 | --- | --- |
-| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="Пространственный звук 7stems (упрощённый китайский)"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="Пространственный звук 7stems (English)"> |
+| <img src="screenshots/spatial-zh-Hans.png" width="360" alt="Пространственный звук 7stems (упрощённый китайский)"> | <img src="screenshots/spatial-en.png" width="360" alt="Пространственный звук 7stems (English)"> |
 
 </details>
 
@@ -46,7 +46,7 @@
 
 ## Сборка из исходного кода
 
-Веса моделей отсутствуют в репозитории. Перед сборкой получите файлы `.gguf` в соответствии с лицензией и поместите их в `models/` (имена, размеры и SHA-256 указаны в [models/README.md](models/README.md)). Среда и шаги сборки: [windows/README.md](windows/README.md).
+Веса моделей отсутствуют в репозитории. Перед сборкой получите файлы `.gguf` в соответствии с лицензией и поместите их в `models/` (имена, размеры и SHA-256 указаны в [models/README.md](../models/README.md)). Среда и шаги сборки: [windows/README.md](../windows/README.md).
 
 ```powershell
 .\windows\publish.ps1
@@ -58,9 +58,9 @@
 
 | Компонент | Лицензия | Примечания |
 | --- | --- | --- |
-| Исходный код приложения, адаптация движка, скрипты сборки | [MIT](LICENSE) | Сохраняется уведомление об авторских правах Separatit (© 2026 Yihui Xiong); свободное использование, изменение, распространение и коммерческое применение |
-| Сторонние компоненты в готовом установщике | Собственные лицензии | См. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) и `windows/licenses/` |
-| Веса моделей Kore Live 7stems / Erhu / SCNet | Kore Community Model License 1.0 | **Не открытая лицензия**; приоритет имеет китайский текст. Бесплатно для частных лиц (включая рекламу на платформах, донаты, подписки и долю дохода); организациям и коммерческому использованию требуется письменное разрешение; запрещены распространение весов, онлайн-сервисы разделения и обучение конкурирующих моделей. Полный текст в `licenses/models/zh-Hans.txt` и 10 переводах |
+| Исходный код приложения, адаптация движка, скрипты сборки | [MIT](../LICENSE) | Сохраняется уведомление об авторских правах Separatit (© 2026 Yihui Xiong); свободное использование, изменение, распространение и коммерческое применение |
+| Сторонние компоненты в готовом установщике | Собственные лицензии | См. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) и `../windows/licenses/` |
+| Веса моделей Kore Live 7stems / Erhu / SCNet | Kore Community Model License 1.0 | **Не открытая лицензия**; приоритет имеет китайский текст. Бесплатно для частных лиц (включая рекламу на платформах, донаты, подписки и долю дохода); организациям и коммерческому использованию требуется письменное разрешение; запрещены распространение весов, онлайн-сервисы разделения и обучение конкурирующих моделей. Полный текст в `../licenses/models/zh-Hans.txt` и 10 переводах |
 
 Лицензия на модели и лицензия на код независимы; прежде чем использовать проект в коммерческом продукте или сервисе, убедитесь, что обе покрывают ваш случай.
 

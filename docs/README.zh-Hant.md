@@ -1,6 +1,6 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](../README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **把歌拆開聽。** Kore Live 是面向 Windows 的本機即時音源分離桌面應用程式：把正在播放的歌曲拆成七軌樂器，用推桿、靜音和獨奏即時重混；所有推論都在本機完成，不上傳音訊。
 
@@ -12,14 +12,14 @@
 
 | 7stems · 簡體中文 | 7stems · English | Erhu · 簡體中文 | Erhu · English |
 | --- | --- | --- | --- |
-| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="7stems 主畫面（簡體中文）"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="7stems 主畫面（English）"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="Erhu 主畫面（簡體中文）"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="Erhu 主畫面（English）"> |
+| <img src="screenshots/7stems-zh-Hans.png" width="210" alt="7stems 主畫面（簡體中文）"> | <img src="screenshots/7stems-en.png" width="210" alt="7stems 主畫面（English）"> | <img src="screenshots/erhu-zh-Hans.png" width="210" alt="Erhu 主畫面（簡體中文）"> | <img src="screenshots/erhu-en.png" width="210" alt="Erhu 主畫面（English）"> |
 
 <details>
 <summary>展開查看 7stems 空間音訊面板（簡體中文 / English）</summary>
 
 | 簡體中文 | English |
 | --- | --- |
-| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="7stems 空間音訊（簡體中文）"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="7stems 空間音訊（English）"> |
+| <img src="screenshots/spatial-zh-Hans.png" width="360" alt="7stems 空間音訊（簡體中文）"> | <img src="screenshots/spatial-en.png" width="360" alt="7stems 空間音訊（English）"> |
 
 </details>
 
@@ -46,7 +46,7 @@
 
 ## 從原始碼建置
 
-模型權重不在倉庫內。從原始碼建置前，需要依授權自行準備 `.gguf` 檔案放到 `models/`（檔案名稱、大小、SHA-256 見 [models/README.md](models/README.md)）。建置環境與步驟見 [windows/README.md](windows/README.md)。
+模型權重不在倉庫內。從原始碼建置前，需要依授權自行準備 `.gguf` 檔案放到 `models/`（檔案名稱、大小、SHA-256 見 [models/README.md](../models/README.md)）。建置環境與步驟見 [windows/README.md](../windows/README.md)。
 
 ```powershell
 .\windows\publish.ps1
@@ -58,9 +58,9 @@
 
 | 內容 | 授權 | 說明 |
 | --- | --- | --- |
-| 應用程式原始碼、引擎適配程式碼、建置腳本 | [MIT](LICENSE) | 保留上游 Separatit（© 2026 Yihui Xiong）著作權聲明；可自由使用、修改、再散布、商用 |
-| 預編譯安裝包內包含的第三方元件 | 各自授權 | 見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 與 `windows/licenses/` |
-| Kore Live 7stems / Erhu / SCNet 等模型權重 | 《Kore 社群模型授權協議 1.0》 | **非開源授權**，以中文為準；個人免費（含平台廣告/打賞/會員/流量分成），商業機構及商業使用須書面授權；不得再散布權重或用於線上服務/訓練競品。全文見 `licenses/models/zh-Hans.txt` 與其他 10 種譯本 |
+| 應用程式原始碼、引擎適配程式碼、建置腳本 | [MIT](../LICENSE) | 保留上游 Separatit（© 2026 Yihui Xiong）著作權聲明；可自由使用、修改、再散布、商用 |
+| 預編譯安裝包內包含的第三方元件 | 各自授權 | 見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 與 `../windows/licenses/` |
+| Kore Live 7stems / Erhu / SCNet 等模型權重 | 《Kore 社群模型授權協議 1.0》 | **非開源授權**，以中文為準；個人免費（含平台廣告/打賞/會員/流量分成），商業機構及商業使用須書面授權；不得再散布權重或用於線上服務/訓練競品。全文見 `../licenses/models/zh-Hans.txt` 與其他 10 種譯本 |
 
 模型授權與程式碼授權相互獨立；將本專案用於商業產品或服務前，請先確認兩項授權分別涵蓋你的使用方式。
 

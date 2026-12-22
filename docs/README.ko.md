@@ -1,6 +1,6 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](../README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **노래를 트랙으로 나눠 듣기.** Kore Live는 Windows용 로컬 실시간 음원 분리 데스크톱 앱입니다. 재생 중인 곡을 7개 악기 트랙으로 분리하고 페이더, 음소거, 솔로로 즉시 리믹스할 수 있습니다. 모든 추론은 로컬에서 실행되며 오디오를 업로드하지 않습니다.
 
@@ -12,14 +12,14 @@
 
 | 7stems · 중국어 간체 | 7stems · English | Erhu · 중국어 간체 | Erhu · English |
 | --- | --- | --- | --- |
-| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="7stems 메인 화면(중국어 간체)"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="7stems 메인 화면(English)"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="Erhu 메인 화면(중국어 간체)"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="Erhu 메인 화면(English)"> |
+| <img src="screenshots/7stems-zh-Hans.png" width="210" alt="7stems 메인 화면(중국어 간체)"> | <img src="screenshots/7stems-en.png" width="210" alt="7stems 메인 화면(English)"> | <img src="screenshots/erhu-zh-Hans.png" width="210" alt="Erhu 메인 화면(중국어 간체)"> | <img src="screenshots/erhu-en.png" width="210" alt="Erhu 메인 화면(English)"> |
 
 <details>
 <summary>7stems 공간 오디오 패널 펼쳐 보기(중국어 간체 / English)</summary>
 
 | 중국어 간체 | English |
 | --- | --- |
-| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="7stems 공간 오디오(중국어 간체)"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="7stems 공간 오디오(English)"> |
+| <img src="screenshots/spatial-zh-Hans.png" width="360" alt="7stems 공간 오디오(중국어 간체)"> | <img src="screenshots/spatial-en.png" width="360" alt="7stems 공간 오디오(English)"> |
 
 </details>
 
@@ -46,7 +46,7 @@
 
 ## 소스에서 빌드
 
-모델 가중치는 저장소에 없습니다. 빌드 전에 라이선스에 따라 `.gguf` 파일을 준비해 `models/`에 넣으세요(파일 이름, 크기, SHA-256은 [models/README.md](models/README.md) 참고). 빌드 환경과 절차는 [windows/README.md](windows/README.md)를 참고하세요.
+모델 가중치는 저장소에 없습니다. 빌드 전에 라이선스에 따라 `.gguf` 파일을 준비해 `models/`에 넣으세요(파일 이름, 크기, SHA-256은 [models/README.md](../models/README.md) 참고). 빌드 환경과 절차는 [windows/README.md](../windows/README.md)를 참고하세요.
 
 ```powershell
 .\windows\publish.ps1
@@ -58,9 +58,9 @@ Visual Studio 2022 이상(Desktop development with C++), CMake, .NET 8 SDK, Vulk
 
 | 항목 | 라이선스 | 설명 |
 | --- | --- | --- |
-| 애플리케이션 소스 코드, 엔진 적응 코드, 빌드 스크립트 | [MIT](LICENSE) | 업스트림 Separatit(© 2026 Yihui Xiong) 저작권 표시 유지. 자유로운 사용, 수정, 재배포, 상업적 이용 가능 |
-| 사전 빌드된 설치 프로그램에 포함된 제3자 구성 요소 | 각자의 라이선스 | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 및 `windows/licenses/` 참고 |
-| Kore Live 7stems / Erhu / SCNet 등 모델 가중치 | Kore 커뮤니티 모델 라이선스 1.0 | **오픈소스 라이선스가 아닙니다**. 중국어 원문이 우선합니다. 개인은 무료(플랫폼 광고, 후원, 멤버십, 수익 배분 포함), 법인 및 상업적 사용은 서면 허가가 필요합니다. 가중치 재배포, 온라인 분리 서비스, 경쟁 모델 학습은 금지됩니다. 전문은 `licenses/models/zh-Hans.txt` 및 기타 10개 언어 번역 참고 |
+| 애플리케이션 소스 코드, 엔진 적응 코드, 빌드 스크립트 | [MIT](../LICENSE) | 업스트림 Separatit(© 2026 Yihui Xiong) 저작권 표시 유지. 자유로운 사용, 수정, 재배포, 상업적 이용 가능 |
+| 사전 빌드된 설치 프로그램에 포함된 제3자 구성 요소 | 각자의 라이선스 | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 및 `../windows/licenses/` 참고 |
+| Kore Live 7stems / Erhu / SCNet 등 모델 가중치 | Kore 커뮤니티 모델 라이선스 1.0 | **오픈소스 라이선스가 아닙니다**. 중국어 원문이 우선합니다. 개인은 무료(플랫폼 광고, 후원, 멤버십, 수익 배분 포함), 법인 및 상업적 사용은 서면 허가가 필요합니다. 가중치 재배포, 온라인 분리 서비스, 경쟁 모델 학습은 금지됩니다. 전문은 `../licenses/models/zh-Hans.txt` 및 기타 10개 언어 번역 참고 |
 
 모델 라이선스와 코드 라이선스는 서로 독립적입니다. 상업용 제품이나 서비스에 사용하기 전에 두 라이선스가 각각 해당 용도를 포함하는지 확인하세요.
 

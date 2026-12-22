@@ -1,6 +1,6 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](../README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **Ein Lied auseinandernehmen.** Kore Live ist eine Windows-Desktop-App für lokale Echtzeit-Musikquellentrennung: Sie zerlegt den laufenden Song in sieben Instrumentenspuren, die sich mit Fadern, Stummschaltung und Solo sofort neu abmischen lassen. Die gesamte Inferenz läuft auf Ihrem Rechner; Audio wird nie hochgeladen.
 
@@ -12,14 +12,14 @@ Die Oberfläche im hellen Design. Design und Oberflächensprache lassen sich in 
 
 | 7stems · Vereinfachtes Chinesisch | 7stems · English | Erhu · Vereinfachtes Chinesisch | Erhu · English |
 | --- | --- | --- | --- |
-| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="7stems-Hauptfenster (Vereinfachtes Chinesisch)"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="7stems-Hauptfenster (English)"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="Erhu-Hauptfenster (Vereinfachtes Chinesisch)"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="Erhu-Hauptfenster (English)"> |
+| <img src="screenshots/7stems-zh-Hans.png" width="210" alt="7stems-Hauptfenster (Vereinfachtes Chinesisch)"> | <img src="screenshots/7stems-en.png" width="210" alt="7stems-Hauptfenster (English)"> | <img src="screenshots/erhu-zh-Hans.png" width="210" alt="Erhu-Hauptfenster (Vereinfachtes Chinesisch)"> | <img src="screenshots/erhu-en.png" width="210" alt="Erhu-Hauptfenster (English)"> |
 
 <details>
 <summary>Erweitertes 7stems-Raumklang-Panel anzeigen (Vereinfachtes Chinesisch / English)</summary>
 
 | Vereinfachtes Chinesisch | English |
 | --- | --- |
-| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="7stems-Raumklang (Vereinfachtes Chinesisch)"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="7stems-Raumklang (English)"> |
+| <img src="screenshots/spatial-zh-Hans.png" width="360" alt="7stems-Raumklang (Vereinfachtes Chinesisch)"> | <img src="screenshots/spatial-en.png" width="360" alt="7stems-Raumklang (English)"> |
 
 </details>
 
@@ -46,7 +46,7 @@ Offizielle Website: <https://www.korepocket.com/> · Kontakt: <support@korepocke
 
 ## Aus dem Quellcode bauen
 
-Modellgewichte sind nicht im Repository. Besorgen Sie vor dem Bau die `.gguf`-Dateien gemäß der Lizenz und legen Sie sie in `models/` ab (Dateinamen, Größen und SHA-256 in [models/README.md](models/README.md)). Build-Umgebung und Schritte: [windows/README.md](windows/README.md).
+Modellgewichte sind nicht im Repository. Besorgen Sie vor dem Bau die `.gguf`-Dateien gemäß der Lizenz und legen Sie sie in `models/` ab (Dateinamen, Größen und SHA-256 in [models/README.md](../models/README.md)). Build-Umgebung und Schritte: [windows/README.md](../windows/README.md).
 
 ```powershell
 .\windows\publish.ps1
@@ -58,9 +58,9 @@ Erfordert Visual Studio 2022+ (Desktop development with C++), CMake, .NET 8 SDK,
 
 | Komponente | Lizenz | Hinweise |
 | --- | --- | --- |
-| Anwendungsquellcode, Engine-Anpassungen, Build-Skripte | [MIT](LICENSE) | Behält den Copyright-Hinweis von Separatit (© 2026 Yihui Xiong) bei; freie Nutzung, Änderung, Weitergabe und kommerzielle Nutzung |
-| In der vorkompilierten Installation enthaltene Drittanbieter-Komponenten | Jeweilige Lizenzen | Siehe [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) und `windows/licenses/` |
-| Modellgewichte von Kore Live 7stems / Erhu / SCNet | Kore Community Model License 1.0 | **Keine Open-Source-Lizenz**; maßgeblich ist die chinesische Fassung. Für Privatpersonen kostenlos (einschließlich Plattformwerbung, Trinkgelder, Mitgliedschaften und Einnahmenbeteiligung); Organisationen und kommerzielle Nutzung benötigen eine schriftliche Genehmigung; Weitergabe der Gewichte, Online-Trenndienste und Training konkurrierender Modelle sind untersagt. Volltext in `licenses/models/zh-Hans.txt` und 10 weiteren Übersetzungen |
+| Anwendungsquellcode, Engine-Anpassungen, Build-Skripte | [MIT](../LICENSE) | Behält den Copyright-Hinweis von Separatit (© 2026 Yihui Xiong) bei; freie Nutzung, Änderung, Weitergabe und kommerzielle Nutzung |
+| In der vorkompilierten Installation enthaltene Drittanbieter-Komponenten | Jeweilige Lizenzen | Siehe [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) und `../windows/licenses/` |
+| Modellgewichte von Kore Live 7stems / Erhu / SCNet | Kore Community Model License 1.0 | **Keine Open-Source-Lizenz**; maßgeblich ist die chinesische Fassung. Für Privatpersonen kostenlos (einschließlich Plattformwerbung, Trinkgelder, Mitgliedschaften und Einnahmenbeteiligung); Organisationen und kommerzielle Nutzung benötigen eine schriftliche Genehmigung; Weitergabe der Gewichte, Online-Trenndienste und Training konkurrierender Modelle sind untersagt. Volltext in `../licenses/models/zh-Hans.txt` und 10 weiteren Übersetzungen |
 
 Modelllizenz und Codelizenz sind unabhängig; prüfen Sie vor einer kommerziellen Nutzung, ob beide Ihren Anwendungsfall abdecken.
 

@@ -1,10 +1,10 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](README.md) | [繁體中文](docs/README.zh-Hant.md) | [English](docs/README.en.md) | [日本語](docs/README.ja.md) | [한국어](docs/README.ko.md) | [Español](docs/README.es.md) | [Français](docs/README.fr.md) | [Deutsch](docs/README.de.md) | [Русский](docs/README.ru.md) | [Português](docs/README.pt-BR.md) | [العربية](docs/README.ar.md)
 
 **把歌拆开听。** Kore Live 是面向 Windows 的本地实时音源分离桌面应用：把正在播放的歌曲拆成七轨乐器，用推子、静音和独奏即时重混；所有推理在本机完成，不上传音频。
 
-> 源代码采用 MIT 许可；**模型权重不在仓库内，且不采用 MIT**，适用《Kore 社区模型许可协议 1.0》（个人免费、商业使用须授权）。详见 [MODEL_LICENSE.md](MODEL_LICENSE.md)。
+> 源代码采用 MIT 许可；**模型权重不在仓库内，且不采用 MIT**，适用《Kore 社区模型许可协议 1.0》（个人免费、商业使用须授权）。详见 [MODEL_LICENSE.md](docs/MODEL_LICENSE.md)。
 
 ## 界面预览
 
@@ -59,7 +59,7 @@
 | 内容 | 许可 | 说明 |
 | --- | --- | --- |
 | 应用程序源代码、引擎适配代码、构建脚本 | [MIT](LICENSE) | 保留上游 Separatit（© 2026 Yihui Xiong）版权声明；可自由使用、修改、再分发、商用 |
-| 预编译安装包内包含的第三方组件 | 各自许可 | 见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 `windows/licenses/` |
+| 预编译安装包内包含的第三方组件 | 各自许可 | 见 [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md) 与 `windows/licenses/` |
 | Kore Live 7stems / Erhu / SCNet 等模型权重 | 《Kore 社区模型许可协议 1.0》 | **非开源许可**，中文为准；个人免费（含平台广告/打赏/会员/流量分成），商业机构及商业使用须书面授权；不得再分发权重或用于在线服务/训练竞品。全文见 `licenses/models/zh-Hans.txt` 与其他 10 种译本 |
 
 模型许可与代码许可相互独立；将本项目用于商业产品或服务前，请先确认两项许可分别覆盖你的使用方式。
