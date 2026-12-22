@@ -1,10 +1,27 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português (Brasil)](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **Séparez une chanson pour l'écouter autrement.** Kore Live est une application de bureau Windows de séparation de sources musicales locale et en temps réel : elle décompose la chanson en cours de lecture en sept pistes instrumentales, à remixer instantanément avec faders, mute et solo. Toute l'inférence s'exécute sur votre machine ; aucun audio n'est envoyé en ligne.
 
 > Le code source est sous licence MIT. **Les poids des modèles ne sont pas inclus dans ce dépôt et ne sont pas sous licence MIT** ; ils relèvent de la Kore Community Model License 1.0 (gratuit pour un usage personnel, usage commercial soumis à autorisation). Voir [MODEL_LICENSE.md](MODEL_LICENSE.md).
+
+## Aperçus
+
+Interface en thème clair. Le thème et la langue de l’interface peuvent être modifiés dans l’application ou suivre le système.
+
+| 7stems · Chinois simplifié | 7stems · English | Erhu · Chinois simplifié | Erhu · English |
+| --- | --- | --- | --- |
+| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="Fenêtre principale 7stems (chinois simplifié)"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="Fenêtre principale 7stems (English)"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="Fenêtre principale Erhu (chinois simplifié)"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="Fenêtre principale Erhu (English)"> |
+
+<details>
+<summary>Afficher le panneau Audio spatial 7stems déployé (chinois simplifié / English)</summary>
+
+| Chinois simplifié | English |
+| --- | --- |
+| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="Audio spatial 7stems (chinois simplifié)"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="Audio spatial 7stems (English)"> |
+
+</details>
 
 ## Version actuelle
 

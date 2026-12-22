@@ -1,10 +1,27 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português (Brasil)](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **Take a song apart.** Kore Live is a local, real-time music source separation desktop app for Windows. It splits the song that is playing into seven instrument stems, and you can remix them instantly with faders, mute and solo. All inference runs on your own machine; audio is never uploaded.
 
 > The source code is licensed under MIT. **Model weights are not included in this repository and are not MIT-licensed**; they are governed by the Kore Community Model License 1.0 (free for personal use; commercial use requires authorization). See [MODEL_LICENSE.md](MODEL_LICENSE.md).
+
+## Screenshots
+
+Light theme shown; the theme and interface language can both be changed in the app or set to follow the system.
+
+| 7stems · Simplified Chinese | 7stems · English | Erhu · Simplified Chinese | Erhu · English |
+| --- | --- | --- | --- |
+| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="7stems main window (Simplified Chinese)"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="7stems main window (English)"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="Erhu main window (Simplified Chinese)"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="Erhu main window (English)"> |
+
+<details>
+<summary>Show the expanded 7stems Spatial Audio panel (Simplified Chinese / English)</summary>
+
+| Simplified Chinese | English |
+| --- | --- |
+| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="7stems Spatial Audio (Simplified Chinese)"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="7stems Spatial Audio (English)"> |
+
+</details>
 
 ## Current version
 

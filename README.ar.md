@@ -1,10 +1,27 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português (Brasil)](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **افصل الأغنية لتسمعها مقطعًا مقطعًا.** Kore Live تطبيق سطح مكتب لنظام Windows لفصل مصادر الموسيقى محليًا وفي الوقت الحقيقي: يفصل الأغنية التي تعمل إلى سبعة مسارات آلات، ويمكنك إعادة مزجها فورًا باستخدام المُنزلقات وكتم الصوت والعزل الفردي. تتم كل عمليات الاستدلال على جهازك؛ ولا يُرفع الصوت إلى الإنترنت.
 
 > يُرخَّص الكود المصدري بموجب MIT. **أوزان النماذج غير مضمّنة في هذا المستودع وليست مرخّصة بموجب MIT**؛ تخضع لترخيص نماذج Kore المجتمعية 1.0 (مجاني للاستخدام الشخصي، والاستخدام التجاري يتطلب إذنًا). راجع [MODEL_LICENSE.md](MODEL_LICENSE.md).
+
+## لقطات الشاشة
+
+الواجهة بالسمة الفاتحة. يمكن تغيير السمة ولغة الواجهة من التطبيق، أو جعلهما تتبعان النظام.
+
+| 7stems · الصينية المبسطة | 7stems · English | Erhu · الصينية المبسطة | Erhu · English |
+| --- | --- | --- | --- |
+| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="النافذة الرئيسية لـ 7stems (الصينية المبسطة)"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="النافذة الرئيسية لـ 7stems (English)"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="النافذة الرئيسية لـ Erhu (الصينية المبسطة)"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="النافذة الرئيسية لـ Erhu (English)"> |
+
+<details>
+<summary>عرض لوحة الصوت المكاني لـ 7stems موسّعة (الصينية المبسطة / English)</summary>
+
+| الصينية المبسطة | English |
+| --- | --- |
+| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="الصوت المكاني لـ 7stems (الصينية المبسطة)"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="الصوت المكاني لـ 7stems (English)"> |
+
+</details>
 
 ## الإصدار الحالي
 

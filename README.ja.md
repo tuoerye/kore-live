@@ -1,10 +1,27 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português (Brasil)](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **曲を分けて聴く。** Kore Live は Windows 向けのローカル・リアルタイム音源分離デスクトップアプリです。再生中の曲を 7 つの楽器トラックに分け、フェーダー、ミュート、ソロで即座にリミックスできます。推論はすべて端末上で完結し、音声はアップロードされません。
 
 > ソースコードは MIT ライセンスです。**モデルの重みはこのリポジトリに含まれず、MIT ライセンスでもありません**。『Kore コミュニティモデルライセンス 1.0』（個人利用は無料、商用利用は許諾が必要）が適用されます。詳しくは [MODEL_LICENSE.md](MODEL_LICENSE.md) をご覧ください。
+
+## 画面プレビュー
+
+ライトテーマの画面です。テーマと表示言語はアプリ内で切り替えられ、システム設定に追従させることもできます。
+
+| 7stems · 簡体字中国語 | 7stems · English | Erhu · 簡体字中国語 | Erhu · English |
+| --- | --- | --- | --- |
+| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="7stems メイン画面（簡体字中国語）"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="7stems メイン画面（English）"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="Erhu メイン画面（簡体字中国語）"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="Erhu メイン画面（English）"> |
+
+<details>
+<summary>7stems の空間オーディオパネルを展開して表示（簡体字中国語 / English）</summary>
+
+| 簡体字中国語 | English |
+| --- | --- |
+| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="7stems 空間オーディオ（簡体字中国語）"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="7stems 空間オーディオ（English）"> |
+
+</details>
 
 ## 現在のバージョン
 

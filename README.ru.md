@@ -1,10 +1,27 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português (Brasil)](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **Разберите песню на части.** Kore Live — настольное приложение для Windows с локальным разделением музыкальных источников в реальном времени: оно разбивает играющую песню на семь инструментальных дорожек, которые можно сразу пересводить фейдерами, приглушением и соло. Вся обработка выполняется на вашем компьютере; аудио никуда не загружается.
 
 > Исходный код распространяется по лицензии MIT. **Веса моделей не входят в репозиторий и не лицензируются по MIT**; на них действует лицензия Kore Community Model License 1.0 (бесплатно для личного использования, коммерческое использование требует разрешения). См. [MODEL_LICENSE.md](MODEL_LICENSE.md).
+
+## Скриншоты
+
+Интерфейс в светлой теме. Тему и язык интерфейса можно менять в приложении или привязать к настройкам системы.
+
+| 7stems · Упрощённый китайский | 7stems · English | Erhu · Упрощённый китайский | Erhu · English |
+| --- | --- | --- | --- |
+| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="Главное окно 7stems (упрощённый китайский)"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="Главное окно 7stems (English)"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="Главное окно Erhu (упрощённый китайский)"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="Главное окно Erhu (English)"> |
+
+<details>
+<summary>Показать развёрнутую панель пространственного звука 7stems (упрощённый китайский / English)</summary>
+
+| Упрощённый китайский | English |
+| --- | --- |
+| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="Пространственный звук 7stems (упрощённый китайский)"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="Пространственный звук 7stems (English)"> |
+
+</details>
 
 ## Текущая версия
 

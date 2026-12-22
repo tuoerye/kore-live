@@ -1,10 +1,27 @@
 # Kore Live
 
-[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português (Brasil)](README.pt-BR.md) | [العربية](README.ar.md)
+[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português](README.pt-BR.md) | [العربية](README.ar.md)
 
 **把歌拆開聽。** Kore Live 是面向 Windows 的本機即時音源分離桌面應用程式：把正在播放的歌曲拆成七軌樂器，用推桿、靜音和獨奏即時重混；所有推論都在本機完成，不上傳音訊。
 
 > 原始碼採用 MIT 授權；**模型權重不在倉庫內，且不採用 MIT**，適用《Kore 社群模型授權協議 1.0》（個人免費、商業使用須授權）。詳見 [MODEL_LICENSE.md](MODEL_LICENSE.md)。
+
+## 介面預覽
+
+以下為淺色主題介面；主題與介面語言均可在軟體內切換，也可跟隨系統。
+
+| 7stems · 簡體中文 | 7stems · English | Erhu · 簡體中文 | Erhu · English |
+| --- | --- | --- | --- |
+| <img src="docs/screenshots/7stems-zh-Hans.png" width="210" alt="7stems 主畫面（簡體中文）"> | <img src="docs/screenshots/7stems-en.png" width="210" alt="7stems 主畫面（English）"> | <img src="docs/screenshots/erhu-zh-Hans.png" width="210" alt="Erhu 主畫面（簡體中文）"> | <img src="docs/screenshots/erhu-en.png" width="210" alt="Erhu 主畫面（English）"> |
+
+<details>
+<summary>展開查看 7stems 空間音訊面板（簡體中文 / English）</summary>
+
+| 簡體中文 | English |
+| --- | --- |
+| <img src="docs/screenshots/spatial-zh-Hans.png" width="360" alt="7stems 空間音訊（簡體中文）"> | <img src="docs/screenshots/spatial-en.png" width="360" alt="7stems 空間音訊（English）"> |
+
+</details>
 
 ## 目前版本
 
