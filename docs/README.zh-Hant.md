@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | Windows 10 1809+ / 11 · x64 | **7stems** 七軌 · **Erhu** 二胡 / 伴奏 | 本機推論 · Vulkan GPU 或 CPU · 音訊不上傳 | 程式碼 MIT · 模型權重社群授權 1.0 |
 
-模型清單 [models/models.json](../models/models.json) · 權重與校驗值 [models/README.md](../models/README.md) · 從原始碼建置 [windows/README.md](../windows/README.md) · 模型授權 [MODEL_LICENSE.md](MODEL_LICENSE.md)
+代理指南 [AGENTS.md](../AGENTS.md) · 機器摘要 [llms.txt](../llms.txt) · 模型清單 [models/models.json](../models/models.json) · 權重與校驗值 [models/README.md](../models/README.md) · 從原始碼建置 [windows/README.md](../windows/README.md) · 模型授權 [MODEL_LICENSE.md](MODEL_LICENSE.md)
 
 > 原始碼採用 MIT 授權；模型權重適用《Kore 社群模型授權協議 1.0》（個人免費、商業使用須授權），詳見 [MODEL_LICENSE.md](MODEL_LICENSE.md)。
 

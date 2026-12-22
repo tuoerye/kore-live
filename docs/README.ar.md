@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | Windows 10 1809+ / 11 · x64 | **7stems** (7 مسارات) · **Erhu** (الإرهو / المصاحبة) | استدلال محلي · GPU عبر Vulkan أو CPU · لا يُرفع الصوت | الكود MIT · الأوزان بموجب ترخيص النماذج المجتمعية 1.0 |
 
-قائمة النماذج [models/models.json](../models/models.json) · الأوزان ومجاميع التحقق [models/README.md](../models/README.md) · البناء من المصدر [windows/README.md](../windows/README.md) · ترخيص النماذج [MODEL_LICENSE.md](MODEL_LICENSE.md)
+دليل الوكلاء [AGENTS.md](../AGENTS.md) · ملخص قابل للقراءة آليًا [llms.txt](../llms.txt) · قائمة النماذج [models/models.json](../models/models.json) · الأوزان ومجاميع التحقق [models/README.md](../models/README.md) · البناء من المصدر [windows/README.md](../windows/README.md) · ترخيص النماذج [MODEL_LICENSE.md](MODEL_LICENSE.md)
 
 > يُرخَّص الكود المصدري بموجب MIT. تخضع أوزان النماذج لترخيص نماذج Kore المجتمعية 1.0 (مجاني للاستخدام الشخصي، والاستخدام التجاري يتطلب إذنًا). راجع [MODEL_LICENSE.md](MODEL_LICENSE.md).
 

@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | Windows 10 1809+ / 11 · x64 | **7stems** 七轨 · **Erhu** 二胡 / 伴奏 | 本机推理 · Vulkan GPU 或 CPU · 音频不上传 | 代码 MIT · 模型权重社区许可 1.0 |
 
-模型清单 [models/models.json](models/models.json) · 权重与校验值 [models/README.md](models/README.md) · 源码构建 [windows/README.md](windows/README.md) · 模型许可 [docs/MODEL_LICENSE.md](docs/MODEL_LICENSE.md)
+智能体指南 [AGENTS.md](AGENTS.md) · 机器摘要 [llms.txt](llms.txt) · 模型清单 [models/models.json](models/models.json) · 权重与校验值 [models/README.md](models/README.md) · 源码构建 [windows/README.md](windows/README.md) · 模型许可 [docs/MODEL_LICENSE.md](docs/MODEL_LICENSE.md)
 
 > 源代码采用 MIT 许可；模型权重适用《Kore 社区模型许可协议 1.0》（个人免费、商业使用须授权），详见 [MODEL_LICENSE.md](docs/MODEL_LICENSE.md)。
 

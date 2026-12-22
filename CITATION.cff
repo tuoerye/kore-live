@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use Kore Live in research, teaching or published work, please cite it as below."
+title: "Kore Live"
+version: 1.0.0
+date-released: 2026-12-22
+authors:
+  - name: "承艺之作（杭州）科技发展有限公司"
+repository-code: "https://github.com/tuoerye/kore-live"
+url: "https://www.korepocket.com/"
+license: MIT
+keywords:
+  - audio source separation
+  - stem separation
+  - vocal remover
+  - local inference
+  - Vulkan
+  - ggml
+  - GGUF
+  - Windows
+  - erhu
+abstract: >-
+  Kore Live is a local, real-time audio source separation desktop application
+  for Windows. It splits music into seven instrument stems or an Erhu/backing
+  split using offline Vulkan GPU or CPU inference without uploading audio. The
+  application source code is MIT-licensed; the bundled model weights are not
+  MIT and are governed separately by the Kore Community Model License 1.0
+  (free for personal use; commercial use requires written authorization).

@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | Windows 10 1809+ / 11 · x64 | **7stems** (7 Spuren) · **Erhu** (Erhu / Begleitung) | Lokale Inferenz · Vulkan-GPU oder CPU · kein Audio-Upload | Code MIT · Modellgewichte unter Community-Modelllizenz 1.0 |
 
-Modellliste [models/models.json](../models/models.json) · Gewichte und Prüfsummen [models/README.md](../models/README.md) · Aus Quellcode bauen [windows/README.md](../windows/README.md) · Modelllizenz [MODEL_LICENSE.md](MODEL_LICENSE.md)
+Agenten-Leitfaden [AGENTS.md](../AGENTS.md) · Maschinenlesbare Zusammenfassung [llms.txt](../llms.txt) · Modellliste [models/models.json](../models/models.json) · Gewichte und Prüfsummen [models/README.md](../models/README.md) · Aus Quellcode bauen [windows/README.md](../windows/README.md) · Modelllizenz [MODEL_LICENSE.md](MODEL_LICENSE.md)
 
 > Der Quellcode steht unter MIT-Lizenz. Modellgewichte unterliegen der Kore Community Model License 1.0 (für Privatpersonen kostenlos, gewerbliche Nutzung nur mit Genehmigung). Siehe [MODEL_LICENSE.md](MODEL_LICENSE.md).
 

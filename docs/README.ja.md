@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | Windows 10 1809 以降 / 11 · x64 | **7stems**（7 トラック） · **Erhu**（二胡／伴奏） | 端末内推論 · Vulkan GPU または CPU · 音声はアップロードしません | コード MIT · モデル重みはコミュニティモデルライセンス 1.0 |
 
-モデル一覧 [models/models.json](../models/models.json) · 重みとチェックサム [models/README.md](../models/README.md) · ソースからビルド [windows/README.md](../windows/README.md) · モデルライセンス [MODEL_LICENSE.md](MODEL_LICENSE.md)
+エージェント向けガイド [AGENTS.md](../AGENTS.md) · 機械可読要約 [llms.txt](../llms.txt) · モデル一覧 [models/models.json](../models/models.json) · 重みとチェックサム [models/README.md](../models/README.md) · ソースからビルド [windows/README.md](../windows/README.md) · モデルライセンス [MODEL_LICENSE.md](MODEL_LICENSE.md)
 
 > ソースコードは MIT ライセンスです。モデルの重みには『Kore コミュニティモデルライセンス 1.0』（個人利用は無料、商用利用は許諾が必要）が適用されます。詳しくは [MODEL_LICENSE.md](MODEL_LICENSE.md) をご覧ください。
 

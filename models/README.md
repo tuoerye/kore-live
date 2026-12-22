@@ -1,6 +1,6 @@
 # 模型权重
 
-本目录包含 `models.json` 清单与以下 `.gguf` 权重文件。`.gguf` 权重适用《Kore 社区模型许可协议 1.0》（见 `../docs/MODEL_LICENSE.md` 与 `../licenses/models/zh-Hans.txt`），不是 MIT 开源内容；官方安装包也会将这些权重直接打入 EXE。
+本目录包含 `models.json` 清单与以下 `.gguf` 权重文件。`.gguf` 权重适用《Kore 社区模型许可协议 1.0》（见 `../docs/MODEL_LICENSE.md` 与 `../licenses/models/zh-Hans.txt`），不是 MIT 开源内容；官方安装包也会将这些权重直接打入 EXE。四个文件的 SHA-256 校验值另见 [SHA256SUMS.txt](SHA256SUMS.txt)。
 
 | 文件 | 作用 | 大小（字节） | SHA-256 |
 | --- | --- | ---: | --- |

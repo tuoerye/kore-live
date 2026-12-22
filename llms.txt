@@ -1,0 +1,74 @@
+# Kore Live
+
+> Kore Live is a local, real-time audio source separation desktop app for Windows. It splits playing music into seven instrument stems, or an Erhu/backing split, and lets users remix instantly with faders, mute and solo. Inference runs entirely on the local machine with Vulkan GPU or CPU; audio is never uploaded.
+
+Canonical repository: https://github.com/tuoerye/kore-live
+Official website: https://www.korepocket.com/
+Contact: support@korepocket.com
+Current release: v1.0.0
+
+## Quick facts
+
+- Product name: Kore Live (Windows executable: `Kore Live.exe`).
+- Platform: Windows 10 1809 (build 17763) or later, and Windows 11; x64.
+- Stack: WPF on .NET 8 with a native streaming inference engine (ggml / SubRoformer / SCNet ABI).
+- Separation models: **7stems** (vocals, bass, drums, other instruments, electric guitar, acoustic guitar, piano) and **Erhu** (erhu / backing).
+- Runtime modes: GPU via Vulkan for 7stems and Erhu; CPU mode uses lightweight SCNet companion models for both.
+- Privacy: fully local/offline inference; no audio upload and no online separation service.
+- UI: 11 languages, dark/light theme (follow system), follow-system language.
+- First launch: About page opens and the user must tick the consent checkbox for the Kore Community Model License 1.0 before entering the main window. Settings always exposes the license viewer.
+- CPU minimum: recent x64 processor with AVX2 and FMA, 8 cores / 16 threads class or higher (Intel Core i7-12700 / AMD Ryzen 7 5800X or newer; laptops: i7-12700H / Ryzen 7 6800H or newer). Memory: 8 GB minimum, 16 GB recommended.
+- GPU: a discrete Vulkan-capable graphics card with current vendor drivers.
+
+## Install
+
+- Latest release page: https://github.com/tuoerye/kore-live/releases/latest
+- Direct installer (v1.0.0): https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe
+- Installer SHA-256 (v1.0.0, 251,472,430 bytes): `7de2dbf1f94e93e1e86e396df322c685da7f0f1e5ffd559ede097fbdde451668`
+- The installer bundles the self-contained .NET runtime, a copy of the VB-CABLE virtual audio driver installer (installed only when the driver is absent), and the four licensed model weights.
+
+## Models and checksums
+
+- Machine-readable model manifest: https://github.com/tuoerye/kore-live/blob/main/models/models.json
+- Model details: https://github.com/tuoerye/kore-live/blob/main/models/README.md
+- SHA-256 checksums: https://github.com/tuoerye/kore-live/blob/main/models/SHA256SUMS.txt
+- The four weights are tracked in `models/` and also attached inside the installer:
+  - `sprime7_350000_f16.gguf` (58,131,456 bytes) — 7stems, GPU/Vulkan.
+  - `scnet7_500000.gguf` (42,609,728 bytes) — 7stems hidden CPU companion (SCNet, seven sources).
+  - `erhu_v350000_f16.gguf` (58,031,936 bytes) — Erhu, GPU/Vulkan.
+  - `scnet_erhu_180000.gguf` (42,538,784 bytes) — Erhu hidden CPU companion (SCNet, single source).
+
+## Licensing summary
+
+- Application source code, engine adaptation code and build scripts: **MIT License**; retain upstream Separatit (© 2026 Yihui Xiong) and third-party copyright notices.
+- Model weights (`.gguf` files) are **not MIT**. They are licensed under the **Kore Community Model License 1.0**: free for personal use (including platform ads, tips, memberships and revenue sharing), commercial use and organizations require prior written authorization; redistribution of weights, online separation services and training competing models are prohibited.
+- The Chinese text of the model license is authoritative; 11 language versions are in `licenses/models/`.
+- Full code license: https://github.com/tuoerye/kore-live/blob/main/LICENSE
+- Model license overview: https://github.com/tuoerye/kore-live/blob/main/docs/MODEL_LICENSE.md
+- Authoritative Chinese model license: https://github.com/tuoerye/kore-live/blob/main/licenses/models/zh-Hans.txt
+- Third-party notices: https://github.com/tuoerye/kore-live/blob/main/docs/THIRD_PARTY_NOTICES.md
+
+## Repository and documentation
+
+- README (Chinese): https://github.com/tuoerye/kore-live/blob/main/README.md
+- English README: https://github.com/tuoerye/kore-live/blob/main/docs/README.en.md
+- Windows build and packaging: https://github.com/tuoerye/kore-live/blob/main/windows/README.md
+- Engine architecture and ABI: https://github.com/tuoerye/kore-live/blob/main/engine/README.md
+- Agent guide: https://github.com/tuoerye/kore-live/blob/main/AGENTS.md
+
+## Source build
+
+- Requirements: Visual Studio 2022+ (Desktop development with C++), CMake 3.21+, .NET 8 SDK, Vulkan SDK, Inno Setup 6.
+- Primary build command from the repository root: `.\windows\publish.ps1`
+- App-only build: `dotnet build .\windows\Separatit\Separatit.csproj -c Release -p:SeparatitNativeDll="C:\Path\To\separatit_native.dll"`
+
+## Boundaries
+
+- This project is not a cloud or online audio-separation service and does not accept audio uploads.
+- Model weights are not open source and must not be redistributed separately, used for online separation services, or used to train competing models; commercial use requires written authorization from the licensor.
+- The Windows desktop app is the only supported target in this repository; `engine/virtual-audio/` is retained for a potential future macOS version and is not used by Windows builds.
+
+## Optional
+
+- Official website (mobile instrument-separation apps for vocals, guitar, bass, drums, piano, dizi, erhu, guzheng, guqin, pipa, hulusi, suona, xiao, yangqin, saxophone, accordion, clarinet, handpan, harmonica, harp, trumpet and flute): https://www.korepocket.com/
+- Maintainer contact for commercial licensing: support@korepocket.com
