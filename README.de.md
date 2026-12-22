@@ -1,0 +1,54 @@
+# Kore Live
+
+[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português (Brasil)](README.pt-BR.md) | [العربية](README.ar.md)
+
+**Ein Lied auseinandernehmen.** Kore Live ist eine Windows-Desktop-App für lokale Echtzeit-Musikquellentrennung: Sie zerlegt den laufenden Song in sieben Instrumentenspuren, die sich mit Fadern, Stummschaltung und Solo sofort neu abmischen lassen. Die gesamte Inferenz läuft auf Ihrem Rechner; Audio wird nie hochgeladen.
+
+> Der Quellcode steht unter MIT-Lizenz. **Modellgewichte sind nicht im Repository enthalten und nicht MIT-lizenziert**; sie unterliegen der Kore Community Model License 1.0 (für Privatpersonen kostenlos, gewerbliche Nutzung nur mit Genehmigung). Siehe [MODEL_LICENSE.md](MODEL_LICENSE.md).
+
+## Aktuelle Version
+
+- Windows x64 (Windows 10 1809 oder neuer / Windows 11), WPF (.NET 8) + lokale native Inferenz-Engine (GPU über Vulkan / CPU).
+- Verfügbare Modelle: **7stems** (Gesang, Bass, Schlagzeug, sonstige Instrumente, E-Gitarre, Akustikgitarre, Klavier) und **Erhu** (Erhu / Begleitung).
+- Der GPU-Modus nutzt die Modelle 7stems und Erhu. Der CPU-Modus nutzt das leichte begleitende SCNet-Modell mit sieben Spuren für 7stems; die Klangqualität ist etwas geringer und die Geschwindigkeit niedriger, daher empfiehlt die Einstellungsseite die GPU. Das begleitende SCNet-Modell für Erhu wird noch trainiert und in einer späteren Version ergänzt.
+- Oberfläche in 11 Sprachen, helles/dunkles Design (systemabhängig) und systemsprachige Oberfläche; Bestätigung der Modelllizenz beim ersten Start und Lizenzanzeige in den Einstellungen; Hinweise auf offizielle Website und mobile Apps am Ende der Einstellungen.
+- Dieses Repository enthält derzeit nur **Quellcode**. Der offizielle Installer mit den in die EXE eingebetteten Modellgewichten wird nach Abschluss des Trainings unter **Releases** veröffentlicht; Gewichte werden nicht separat verteilt.
+
+## Systemanforderungen
+
+- Windows 10 1809 (Build 17763) oder neuer / Windows 11, x64.
+- Für die GPU-Nutzung über Vulkan wird der Treiber des Grafikkartenherstellers benötigt; die hochwertigen Modelle 7stems und Erhu sind für diskrete Vulkan-fähige GPUs gedacht.
+- Der CPU-Modus benötigt keine diskrete GPU, aber eine einigermaßen aktuelle Mehrkern-x64-CPU; das aktuelle CPU-Modell mit sieben Spuren ersetzt 7stems nur im CPU-Modus.
+- Arbeitsspeicher: mindestens 8 GB empfohlen; die tatsächliche Nutzbarkeit hängt von GPU/Treiber und dem gewählten Modell ab.
+
+## Download und Verwendung
+
+Nach Veröffentlichung des offiziellen Installers laden Sie `KoreLive-Windows-x64-Setup.exe` von GitHub Releases herunter. Der Installer enthält die Laufzeitumgebung, eine Kopie des VB-CABLE-Treiberinstallers (wird nur installiert, wenn dieser virtuelle Audiotreiber fehlt) sowie lizenzierte Modellgewichte; beim ersten Start müssen Sie die Modelllizenz lesen und akzeptieren. Oberfläche, Verknüpfungen und die Hauptprogrammdatei heißen Kore Live (`Kore Live.exe`).
+
+Offizielle Website: <https://www.korepocket.com/> · Kontakt: <support@korepocket.com>
+
+## Aus dem Quellcode bauen
+
+Modellgewichte sind nicht im Repository. Besorgen Sie vor dem Bau die `.gguf`-Dateien gemäß der Lizenz und legen Sie sie in `models/` ab (Dateinamen, Größen und SHA-256 in [models/README.md](models/README.md)). Build-Umgebung und Schritte: [windows/README.md](windows/README.md).
+
+```powershell
+.\windows\publish.ps1
+```
+
+Erfordert Visual Studio 2022+ (Desktop development with C++), CMake, .NET 8 SDK, Vulkan SDK und Inno Setup 6. Das Build-Skript lädt VB-CABLE, Eigen, OpenBLAS und weitere Abhängigkeiten von offiziellen Quellen herunter und prüft sie; Modelldateien müssen vorab bereitgestellt werden.
+
+## Lizenz und Grenzen
+
+| Komponente | Lizenz | Hinweise |
+| --- | --- | --- |
+| Anwendungsquellcode, Engine-Anpassungen, Build-Skripte | [MIT](LICENSE) | Behält den Copyright-Hinweis von Separatit (© 2026 Yihui Xiong) bei; freie Nutzung, Änderung, Weitergabe und kommerzielle Nutzung |
+| In der vorkompilierten Installation enthaltene Drittanbieter-Komponenten | Jeweilige Lizenzen | Siehe [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) und `windows/licenses/` |
+| Modellgewichte von Kore Live 7stems / Erhu / SCNet | Kore Community Model License 1.0 | **Keine Open-Source-Lizenz**; maßgeblich ist die chinesische Fassung. Für Privatpersonen kostenlos (einschließlich Plattformwerbung, Trinkgelder, Mitgliedschaften und Einnahmenbeteiligung); Organisationen und kommerzielle Nutzung benötigen eine schriftliche Genehmigung; Weitergabe der Gewichte, Online-Trenndienste und Training konkurrierender Modelle sind untersagt. Volltext in `licenses/models/zh-Hans.txt` und 10 weiteren Übersetzungen |
+
+Modelllizenz und Codelizenz sind unabhängig; prüfen Sie vor einer kommerziellen Nutzung, ob beide Ihren Anwendungsfall abdecken.
+
+## Danksagung
+
+- [Separatit](https://github.com/open-string/Separatit) (© 2026 Yihui Xiong, MIT) sowie die vorgelagerten Projekte [SubRoformer](https://github.com/ArchiMickey/SubRoformer), [ggml](https://github.com/ggml-org/ggml), [SCNet](https://github.com/starrytong/SCNet) und weitere Open-Source-Arbeiten.
+- VB-CABLE von [VB-Audio](https://vb-audio.com/).
+- Alle Modelle wurden von diesem Projekt selbst trainiert/angepasst; Trainingsdaten und Gewichte werden nicht mit dem Repository verteilt.

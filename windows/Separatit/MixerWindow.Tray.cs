@@ -32,7 +32,7 @@ public partial class MixerWindow
         }
         if (notification is null)
         {
-            using var image = Application.GetResourceStream(new Uri("/Separatit;component/Assets/Kore.ico", UriKind.Relative))!.Stream;
+            using var image = Application.GetResourceStream(new Uri("Assets/Kore.ico", UriKind.Relative))!.Stream;
             using var original = new Drawing.Icon(image, 32, 32);
             idleIcon = (Drawing.Icon)original.Clone();
             activeIcon = RunningIcon(original, Drawing.Color.FromArgb(55, 211, 105));

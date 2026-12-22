@@ -8,7 +8,8 @@
     <ApplicationIcon>Assets/Kore.ico</ApplicationIcon>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <AssemblyName>Separatit</AssemblyName>
+    <AssemblyName>Kore Live</AssemblyName>
+    <RootNamespace>Separatit</RootNamespace>
     <AssemblyTitle>Kore Live</AssemblyTitle>
     <Product>Kore Live</Product>
     <ApplicationManifest>app.manifest</ApplicationManifest>

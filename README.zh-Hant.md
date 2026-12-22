@@ -1,0 +1,54 @@
+# Kore Live
+
+[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português (Brasil)](README.pt-BR.md) | [العربية](README.ar.md)
+
+**把歌拆開聽。** Kore Live 是面向 Windows 的本機即時音源分離桌面應用程式：把正在播放的歌曲拆成七軌樂器，用推桿、靜音和獨奏即時重混；所有推論都在本機完成，不上傳音訊。
+
+> 原始碼採用 MIT 授權；**模型權重不在倉庫內，且不採用 MIT**，適用《Kore 社群模型授權協議 1.0》（個人免費、商業使用須授權）。詳見 [MODEL_LICENSE.md](MODEL_LICENSE.md)。
+
+## 目前版本
+
+- Windows x64（Windows 10 1809+ / Windows 11），WPF (.NET 8) + 本機原生推論引擎（Vulkan GPU / CPU）。
+- 可分離模型：**7stems**（七軌：人聲、貝斯、鼓、其他樂器、電吉他、木吉他、鋼琴）與 **Erhu**（二胡 / 伴奏）。
+- GPU 模式執行 7stems 與 Erhu 模型；CPU 模式執行 7stems 的輕量 SCNet 七軌伴生模型，音質略低、速度較慢，設定頁會提示優先使用 GPU。二胡的 SCNet 伴生模型仍在訓練中，將於後續版本加入。
+- 介面支援 11 種語言、深色/淺色主題（跟隨系統）、跟隨系統語言；內建首次啟動模型授權確認及設定頁授權查閱；官網與行動端 App 指引位於設定頁底部。
+- 本倉庫目前是**原始碼**倉庫；含模型權重的正式安裝包將在模型完成後發布於本倉庫 **Releases**，權重不單獨分發。
+
+## 系統需求
+
+- Windows 10 1809（build 17763）或更新版本 / Windows 11，x64。
+- 透過 Vulkan 使用 GPU 時，需要安裝顯示卡廠商驅動；高品質 7stems 與 Erhu 模型面向支援 Vulkan 的獨立顯示卡。
+- CPU 模式不要求獨顯，但需要較新的多核 x64 CPU；目前七軌 CPU 模型僅在 CPU 模式下替代 7stems。
+- 記憶體：建議 8 GB 以上；實際可用性取決於顯示卡/驅動與所選模型。
+
+## 下載與使用
+
+正式安裝包發布後，從 GitHub Releases 下載 `KoreLive-Windows-x64-Setup.exe`。安裝包已內建執行階段、虛擬音效卡驅動的安裝副本（僅在系統缺少該驅動時安裝）與獲授權的模型權重；首次啟動需閱讀並同意模型授權。軟體介面、捷徑和主程式檔案名稱均為 Kore Live（`Kore Live.exe`）。
+
+官網：<https://www.korepocket.com/> · 聯絡：<support@korepocket.com>
+
+## 從原始碼建置
+
+模型權重不在倉庫內。從原始碼建置前，需要依授權自行準備 `.gguf` 檔案放到 `models/`（檔案名稱、大小、SHA-256 見 [models/README.md](models/README.md)）。建置環境與步驟見 [windows/README.md](windows/README.md)。
+
+```powershell
+.\windows\publish.ps1
+```
+
+需要 Visual Studio 2022+（Desktop development with C++）、CMake、.NET 8 SDK、Vulkan SDK、Inno Setup 6。建置腳本會從官方位址下載並校驗 VB-CABLE 壓縮檔、Eigen、OpenBLAS 等相依套件；模型檔案需預先自備。
+
+## 授權與邊界
+
+| 內容 | 授權 | 說明 |
+| --- | --- | --- |
+| 應用程式原始碼、引擎適配程式碼、建置腳本 | [MIT](LICENSE) | 保留上游 Separatit（© 2026 Yihui Xiong）著作權聲明；可自由使用、修改、再散布、商用 |
+| 預編譯安裝包內包含的第三方元件 | 各自授權 | 見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 與 `windows/licenses/` |
+| Kore Live 7stems / Erhu / SCNet 等模型權重 | 《Kore 社群模型授權協議 1.0》 | **非開源授權**，以中文為準；個人免費（含平台廣告/打賞/會員/流量分成），商業機構及商業使用須書面授權；不得再散布權重或用於線上服務/訓練競品。全文見 `licenses/models/zh-Hans.txt` 與其他 10 種譯本 |
+
+模型授權與程式碼授權相互獨立；將本專案用於商業產品或服務前，請先確認兩項授權分別涵蓋你的使用方式。
+
+## 致謝
+
+- [Separatit](https://github.com/open-string/Separatit)（© 2026 Yihui Xiong，MIT）與其上游 [SubRoformer](https://github.com/ArchiMickey/SubRoformer)、[ggml](https://github.com/ggml-org/ggml)、[SCNet](https://github.com/starrytong/SCNet) 等開源工作。
+- [VB-Audio](https://vb-audio.com/) 的 VB-CABLE。
+- 所有模型為本專案自行訓練/適配，訓練資料與權重不隨倉庫分發。

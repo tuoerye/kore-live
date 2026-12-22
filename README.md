@@ -1,5 +1,7 @@
 # Kore Live
 
+[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português (Brasil)](README.pt-BR.md) | [العربية](README.ar.md)
+
 **把歌拆开听。** Kore Live 是面向 Windows 的本地实时音源分离桌面应用：把正在播放的歌曲拆成七轨乐器，用推子、静音和独奏即时重混；所有推理在本机完成，不上传音频。
 
 > 源代码采用 MIT 许可；**模型权重不在仓库内，且不采用 MIT**，适用《Kore 社区模型许可协议 1.0》（个人免费、商业使用须授权）。详见 [MODEL_LICENSE.md](MODEL_LICENSE.md)。
@@ -10,7 +12,7 @@
 - 可分离模型：**7stems**（七轨：人声、贝斯、鼓、其他乐器、电吉他、木吉他、钢琴）与 **Erhu**（二胡 / 伴奏）。
 - GPU 模式运行 7stems 与 Erhu 模型；CPU 模式运行 7stems 的轻量 SCNet 七轨伴生模型，音质略低、速度较慢，设置页会提示优先使用 GPU。二胡的 SCNet 伴生模型尚在训练中，将在后续版本加入。
 - 界面支持 11 种语言、深色/浅色主题（跟随系统）、跟随系统语言；内置首次启动模型许可确认及设置页许可查阅；官网与移动端 App 指引位于设置页底部。
-- 本仓库当前是**源码**仓库；带模型权重的正式安装包将在模型完成后发布于本仓库 **Releases**，不另行单独分发权重文件。
+- 本仓库当前是**源码**仓库；带模型权重的正式安装包将在模型完成后发布于本仓库 **Releases**，权重不单独分发。
 
 ## 系统要求
 
@@ -21,7 +23,7 @@
 
 ## 下载与使用
 
-正式安装包发布后，从 GitHub Releases 下载 `KoreLive-Windows-x64-Setup.exe`。安装包已内置运行时、虚拟声卡驱动安装包与获授权的模型权重；首次启动需阅读并同意模型许可。安装包名称中的来源方可能显示为 Openstring（沿用上游安装器标识），软件界面与快捷方式名称为 Kore Live，主程序文件名为 `Separatit.exe`。
+正式安装包发布后，从 GitHub Releases 下载 `KoreLive-Windows-x64-Setup.exe`。安装包已内置运行时、虚拟声卡驱动的安装副本（仅在系统缺少该驱动时安装）与获授权的模型权重；首次启动需阅读并同意模型许可。软件界面、快捷方式和主程序文件名均为 Kore Live（`Kore Live.exe`）。
 
 官网：<https://www.korepocket.com/> · 联系：<support@korepocket.com>
 
@@ -49,4 +51,4 @@
 
 - [Separatit](https://github.com/open-string/Separatit)（© 2026 Yihui Xiong，MIT）与其上游 [SubRoformer](https://github.com/ArchiMickey/SubRoformer)、[ggml](https://github.com/ggml-org/ggml)、[SCNet](https://github.com/starrytong/SCNet) 等开源工作。
 - [VB-Audio](https://vb-audio.com/) 的 VB-CABLE。
-- 所有模型为本项目自行训练/适配，训练数据与权重不随仓库分发；许可方：承艺之作（杭州）科技发展有限公司。
+- 所有模型为本项目自行训练/适配，训练数据与权重不随仓库分发。

@@ -4,7 +4,7 @@ AppName=Kore Live
 AppVersion={#AppVersion}
 AppVerName=Kore Live {#AppVersion}
 VersionInfoVersion={#AppFileVersion}
-AppPublisher=Openstring
+AppPublisher=Kore Live
 DefaultDirName={autopf}\Kore Live
 DisableProgramGroupPage=yes
 DisableWelcomePage=no
@@ -15,7 +15,7 @@ MinVersion=10.0.17763
 OutputDir={#OutputDir}
 OutputBaseFilename=KoreLive-Windows-x64-Setup
 SetupIconFile=Separatit\Assets\Kore.ico
-UninstallDisplayIcon={app}\Separatit.exe
+UninstallDisplayIcon={app}\Kore Live.exe
 UninstallDisplayName=Kore Live
 Compression=lzma2/fast
 SolidCompression=yes
@@ -37,14 +37,19 @@ Source: "{#VbCableDir}\*"; DestDir: "{tmp}\VBCABLE"; Flags: deleteafterinstall r
 Type: files; Name: "{autoprograms}\Separatit.lnk"
 Type: files; Name: "{userprograms}\Separatit.lnk"
 Type: files; Name: "{autodesktop}\Separatit.lnk"
+Type: files; Name: "{app}\Separatit.exe"
+Type: files; Name: "{app}\Separatit.dll"
+Type: files; Name: "{app}\Separatit.pdb"
+Type: files; Name: "{app}\Separatit.deps.json"
+Type: files; Name: "{app}\Separatit.runtimeconfig.json"
 
 [Icons]
-Name: "{autoprograms}\Kore Live"; Filename: "{app}\Separatit.exe"; WorkingDir: "{app}"
-Name: "{autodesktop}\Kore Live"; Filename: "{app}\Separatit.exe"; WorkingDir: "{app}"; Check: WantDesktopIcon
+Name: "{autoprograms}\Kore Live"; Filename: "{app}\Kore Live.exe"; WorkingDir: "{app}"
+Name: "{autodesktop}\Kore Live"; Filename: "{app}\Kore Live.exe"; WorkingDir: "{app}"; Check: WantDesktopIcon
 
 [Run]
 Filename: "{tmp}\VBCABLE\VBCABLE_Setup_x64.exe"; Parameters: "-i -h"; StatusMsg: "正在安装虚拟声卡（VB-CABLE）..."; Flags: waituntilterminated runhidden; Check: NeedDriver
-Filename: "{app}\Separatit.exe"; Description: "{cm:LaunchProgram,Kore Live}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\Kore Live.exe"; Description: "{cm:LaunchProgram,Kore Live}"; Flags: nowait postinstall skipifsilent
 
 [Code]
 var

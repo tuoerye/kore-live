@@ -1,0 +1,54 @@
+# Kore Live
+
+[简体中文](README.md) | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Português (Brasil)](README.pt-BR.md) | [العربية](README.ar.md)
+
+**曲を分けて聴く。** Kore Live は Windows 向けのローカル・リアルタイム音源分離デスクトップアプリです。再生中の曲を 7 つの楽器トラックに分け、フェーダー、ミュート、ソロで即座にリミックスできます。推論はすべて端末上で完結し、音声はアップロードされません。
+
+> ソースコードは MIT ライセンスです。**モデルの重みはこのリポジトリに含まれず、MIT ライセンスでもありません**。『Kore コミュニティモデルライセンス 1.0』（個人利用は無料、商用利用は許諾が必要）が適用されます。詳しくは [MODEL_LICENSE.md](MODEL_LICENSE.md) をご覧ください。
+
+## 現在のバージョン
+
+- Windows x64（Windows 10 1809 以降 / Windows 11）、WPF (.NET 8) + ローカルネイティブ推論エンジン（Vulkan GPU / CPU）。
+- 利用可能なモデル：**7stems**（ボーカル、ベース、ドラム、その他楽器、エレキギター、アコースティックギター、ピアノの 7 トラック）と **Erhu**（二胡／伴奏）。
+- GPU モードでは 7stems と Erhu モデルを実行します。CPU モードでは 7stems 用の軽量な SCNet 7 トラック付随モデルを実行し、音質はやや低く速度も遅いため、設定画面で GPU 優先を案内しています。二胡用 SCNet 付随モデルは現在学習中で、今後のバージョンで追加予定です。
+- UI は 11 言語、ダーク／ライトテーマ（システム連動）、システム言語への追従に対応。初回起動時のモデルライセンス確認と設定画面からのライセンス閲覧、公式サイトおよびモバイルアプリへの案内を設定画面下部に搭載しています。
+- 本リポジトリは現在**ソースコード**のみです。モデルの重みを同梱した正式インストーラーは、モデル学習の完了後に本リポジトリの **Releases** で公開予定です。重みの単体配布は行いません。
+
+## 動作環境
+
+- Windows 10 1809（build 17763）以降 / Windows 11、x64。
+- Vulkan で GPU を使うにはグラフィックドライバーが必要です。高品質な 7stems と Erhu モデルは Vulkan 対応のディスクリート GPU を対象としています。
+- CPU モードはディスクリート GPU を必要としませんが、比較的新しいマルチコア x64 CPU が必要です。現在の 7 トラック CPU モデルは CPU モードでのみ 7stems の代わりに使われます。
+- メモリ：8 GB 以上推奨。実際の動作は GPU／ドライバーと選択したモデルによって異なります。
+
+## ダウンロードと使い方
+
+正式インストーラーの公開後、GitHub Releases から `KoreLive-Windows-x64-Setup.exe` をダウンロードしてください。インストーラーにはランタイム、VB-CABLE ドライバーのインストール用コピー（その仮想オーディオドライバーが未導入のときのみインストール）、および許諾済みのモデルの重みが含まれます。初回起動時にモデルライセンスを読み、同意する必要があります。UI、ショートカット、メイン実行ファイルの名前はすべて Kore Live（`Kore Live.exe`）です。
+
+公式サイト：<https://www.korepocket.com/> · お問い合わせ：<support@korepocket.com>
+
+## ソースからビルド
+
+モデルの重みはリポジトリに含まれません。ビルド前に、ライセンスに従って `.gguf` ファイルを用意し `models/` に配置してください（ファイル名、サイズ、SHA-256 は [models/README.md](models/README.md) を参照）。ビルド環境と手順は [windows/README.md](windows/README.md) をご覧ください。
+
+```powershell
+.\windows\publish.ps1
+```
+
+Visual Studio 2022 以降（Desktop development with C++）、CMake、.NET 8 SDK、Vulkan SDK、Inno Setup 6 が必要です。ビルドスクリプトは VB-CABLE、Eigen、OpenBLAS などの依存関係を公式配布元からダウンロードして検証します。モデルファイルは事前に用意してください。
+
+## ライセンスと範囲
+
+| 対象 | ライセンス | 説明 |
+| --- | --- | --- |
+| アプリのソースコード、エンジン適応コード、ビルドスクリプト | [MIT](LICENSE) | 上流 Separatit（© 2026 Yihui Xiong）の著作権表示を保持。自由な使用、改変、再配布、商用利用が可能 |
+| ビルド済みインストーラーに含まれる第三者コンポーネント | それぞれのライセンス | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) と `windows/licenses/` を参照 |
+| Kore Live 7stems / Erhu / SCNet などのモデルの重み | Kore コミュニティモデルライセンス 1.0 | **オープンソースライセンスではありません**。中国語版が優先。個人は無料（プラットフォーム広告、投げ銭、会員、収益分配を含む）、法人および商用利用は書面による許諾が必要。重みの再配布、オンライン分離サービス、競合モデルの学習は禁止。全文は `licenses/models/zh-Hans.txt` と他 10 言語の翻訳を参照 |
+
+モデルライセンスとコードライセンスは独立しています。商用製品やサービスに利用する前に、両方のライセンスがその用途をカバーしているか確認してください。
+
+## 謝辞
+
+- [Separatit](https://github.com/open-string/Separatit)（© 2026 Yihui Xiong、MIT）および上流の [SubRoformer](https://github.com/ArchiMickey/SubRoformer)、[ggml](https://github.com/ggml-org/ggml)、[SCNet](https://github.com/starrytong/SCNet) などのオープンソース活動。
+- [VB-Audio](https://vb-audio.com/) の VB-CABLE。
+- すべてのモデルは本プロジェクトが自ら学習／適応したもので、学習データと重みはリポジトリに含まれません。

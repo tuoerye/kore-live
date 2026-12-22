@@ -6,7 +6,7 @@ Windows x64 客户端（WPF / .NET 8），使用 WASAPI 采集、本地分离引
 
 | 路径 | 内容 |
 | --- | --- |
-| `Separatit/` | WPF 应用源码（AssemblyName 与主程序文件名沿用 `Separatit`，界面品牌为 Kore Live） |
+| `Separatit/` | WPF 应用源码（程序集与主程序文件名为 `Kore Live`，源码目录沿用 `Separatit`） |
 | `native/` | Windows 原生库桥接（CMake，构建 `separatit_native.dll`） |
 | `licenses/` | 随包分发的第三方许可文本 |
 | `KoreLive.iss` | Inno Setup 安装脚本（安装模型、VB-CABLE 并创建 Kore Live 快捷方式） |
@@ -59,7 +59,7 @@ dotnet build .\windows\Separatit\Separatit.csproj -c Release -p:SeparatitNativeD
 
 ## 安装器行为
 
-- 安装到当前用户的 `Program Files\Kore Live`（`{autopf}`，需要管理员权限），清理旧版 `Separatit.lnk`，创建 `Kore Live` 快捷方式。
+- 安装到当前用户的 `Program Files\Kore Live`（`{autopf}`，需要管理员权限），清理旧版 `Separatit.lnk` 与旧 `Separatit.exe` 等文件，创建指向 `Kore Live.exe` 的 `Kore Live` 快捷方式。
 - 将随包的 VB-CABLE 安装副本释放到临时目录；若系统没有 `VBAudioVACMME` 驱动则静默执行安装，完成页提示重启 Windows。
 - 不修改系统全局配置；卸载时保留用户设置和模型许可同意记录在 `%LOCALAPPDATA%\Separatit\` 下。
 

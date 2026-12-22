@@ -27,7 +27,7 @@ public partial class App : Application
 
         // The same event arbitrates first launch and remembers a reopen request
         // arriving before the first window is ready. Plugin probes stay independent.
-        showMixer = new EventWaitHandle(false, EventResetMode.AutoReset, @"Local\Openstring.Separatit.ShowMixer", out bool first);
+        showMixer = new EventWaitHandle(false, EventResetMode.AutoReset, @"Local\Openstring.KoreLive.ShowMixer", out bool first);
         if (!first)
         {
             showMixer.Set();
