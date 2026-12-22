@@ -25,7 +25,8 @@
       ],
       "residual": true,
       "gpuOnly": true,
-      "label": "Erhu"
+      "label": "Erhu",
+      "cpuFile": "scnet_erhu_180000.gguf"
     }
   ]
 }

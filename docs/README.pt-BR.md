@@ -27,8 +27,8 @@ Interface no tema claro. O tema e o idioma da interface podem ser alterados no a
 
 - Windows x64 (Windows 10 1809 ou posterior / Windows 11), WPF (.NET 8) + mecanismo de inferência nativo local (GPU via Vulkan / CPU).
 - Modelos disponíveis: **7stems** (vocal, baixo, bateria, outros instrumentos, guitarra elétrica, violão, piano) e **Erhu** (erhu / acompanhamento).
-- O modo GPU executa os modelos 7stems e Erhu. O modo CPU executa o modelo complementar leve SCNet de sete faixas para 7stems; a qualidade é um pouco menor e a velocidade mais lenta, e as configurações recomendam usar a GPU. O modelo complementar SCNet para Erhu ainda está em treinamento e será adicionado em uma versão futura.
-- Interface em 11 idiomas, tema claro/escuro (segue o sistema) e idioma que segue o sistema; confirmação da licença dos modelos na primeira execução e visualizador de licenças nas configurações; links para o site oficial e aplicativos móveis no rodapé das configurações.
+- O modo GPU executa os modelos 7stems e Erhu. O modo CPU executa os modelos complementares leves SCNet para 7stems e Erhu; a qualidade é um pouco menor e a velocidade mais lenta, e as configurações recomendam usar a GPU.
+- Interface em 11 idiomas, tema claro/escuro (segue o sistema) e idioma que segue o sistema; a página Sobre abre na primeira execução e o visualizador de licenças fica nas configurações; links para o site oficial e aplicativos móveis no rodapé das configurações.
 - Este repositório contém atualmente apenas **código-fonte**. O instalador oficial com os pesos dos modelos embutidos no EXE será publicado em **Releases** após o término do treinamento; os pesos não são distribuídos separadamente.
 
 ## Requisitos do sistema
@@ -41,7 +41,7 @@ Interface no tema claro. O tema e o idioma da interface podem ser alterados no a
 
 ## Download e uso
 
-Baixe `KoreLive-Windows-x64-Setup.exe` em GitHub Releases. O instalador inclui o runtime, uma cópia do instalador do driver VB-CABLE (instalado somente se esse driver de áudio virtual estiver ausente) e os pesos dos modelos licenciados; na primeira execução é preciso ler e aceitar a licença dos modelos. Há mais separação de instrumentos para celular (vocais, guitarra, baixo, bateria, piano, dizi, erhu, guzheng, guqin, pipa, hulusi, suona, xiao, yangqin, saxofone, acordeão, clarinete, handpan, gaita, harpa, trompete, flauta) disponível no nosso site oficial.
+Baixe `KoreLive-Windows-x64-Setup.exe` em GitHub Releases. O instalador inclui o runtime, uma cópia do instalador do driver VB-CABLE (instalado somente se esse driver de áudio virtual estiver ausente) e os pesos dos modelos licenciados. Há mais separação de instrumentos para celular (vocais, guitarra, baixo, bateria, piano, dizi, erhu, guzheng, guqin, pipa, hulusi, suona, xiao, yangqin, saxofone, acordeão, clarinete, handpan, gaita, harpa, trompete, flauta) disponível no nosso site oficial.
 
 Site oficial: <https://www.korepocket.com/> · Contato: <support@korepocket.com>
 
