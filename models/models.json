@@ -1,0 +1,31 @@
+{
+  "note": "Separation models this install can run. Tracks lists the faders the model fills (vocals, bass, drums, other, electric_guitar, acoustic_guitar, piano for a seven-stem model; instrument, backing for one instrument). Residual means the last fader is the dry signal minus the instrument. A .gguf file dropped in without an entry is added here as a single-instrument model.",
+  "models": [
+    {
+      "file": "sprime7_350000_f16.gguf",
+      "name": "7stems",
+      "tracks": [
+        "vocals",
+        "bass",
+        "drums",
+        "other",
+        "electric_guitar",
+        "acoustic_guitar",
+        "piano"
+      ],
+      "gpuOnly": true,
+      "cpuFile": "scnet7_500000.gguf"
+    },
+    {
+      "file": "erhu_v350000_f16.gguf",
+      "name": "Erhu",
+      "tracks": [
+        "instrument",
+        "backing"
+      ],
+      "residual": true,
+      "gpuOnly": true,
+      "label": "Erhu"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+Kore Community-Modelllizenz 1.0
+
+Version: 1.0
+Inkrafttreten: 2026-12-20
+Lizenzgeber: Chengyi Zhizuo (Hangzhou) Technology Development Co., Ltd. (承艺之作（杭州）科技发展有限公司), nachfolgend „Lizenzgeber“ oder „wir“
+Website: www.korepocket.com
+Kontakt-E-Mail: support@korepocket.com
+Geltende Modelle: das Kore Live-Modell zur Trennung in sieben Spuren sowie andere Modellgewichtungsdateien, die der Lizenzgeber ausdrücklich als unter diese Lizenz fallend kennzeichnet (zusammen das „Modell“).
+
+Wichtiger Hinweis
+
+1. Diese Lizenz **gilt ausschließlich für Modellgewichtungsdateien** und nicht für den Quellcode der Anwendung Kore Live. Der Quellcode der Anwendung steht unter der MIT-Lizenz im Repository; beide Regelungen sind voneinander unabhängig.
+2. Diese Lizenz **ist keine Open-Source-Lizenz**. Das Modell steht Privatnutzern unentgeltlich zur Verfügung; gewerbliche Einrichtungen und gewerbliche Nutzungen müssen jedoch eine gesonderte **schriftliche Genehmigung** des Lizenzgebers einholen.
+3. Mit dem Herunterladen, Installieren, Kopieren, Ausführen oder sonstigen Nutzen dieses Modells erklären Sie, dass Sie diese Lizenz gelesen und verstanden haben und sich damit einverstanden erklären, an sie gebunden zu sein. Wenn Sie damit nicht einverstanden sind, dürfen Sie dieses Modell nicht herunterladen oder nutzen.
+
+————————————————————————————————
+
+1. Definitionen
+
+1.1 Modell: die vom Lizenzgeber veröffentlichten Machine-Learning-Modelle, die in Form von Modellgewichtungsdateien bereitgestellt werden, samt den dazugehörigen Konfigurationsdateien, Parameterdateien und Begleitdokumentationen; ausgenommen sind der Quellcode der Anwendung, Trainingsdaten sowie Komponenten Dritter.
+
+1.2 Abgeleitete Produkte: Modellgewichte und zugehörige Dateien, die durch Bearbeitung, Feintuning, Weitertraining, Destillation, Pruning, Quantisierung, Zusammenführung, Formatkonvertierung oder in sonstiger Weise aus den Gewichten des Modells ganz oder teilweise abgeleitet werden.
+
+1.3 Privatnutzer: eine natürliche Person, die das Modell für persönliche Zwecke im eigenen Namen nutzt und zwar weder im Namen einer Organisation, noch auf Weisung oder im Auftrag einer Organisation, noch zur Erbringung entgeltlicher Dienstleistungen für Dritte.
+
+1.4 Gewerbliche Einrichtungen: jede Einrichtung, die keine natürliche Person ist, einschließlich, aber nicht beschränkt auf Kapitalgesellschaften, Unternehmen, Personengesellschaften, Einzelunternehmer, öffentliche Einrichtungen, Vereine, Behörden, Schulen, Forschungsinstitute, Teams und sonstige Organisationen; ferner natürliche Personen, die das Modell zum Betrieb eines Gewerbes, zur Gewinnerzielung, gegen Entgelt für Aufträge oder zu anderen kommerziellen Zwecken nutzen (zusammen „gewerbliche Nutzer“). Zur Klarstellung: Veröffentlicht ein Privatnutzer eigene Werke auf Inhalteplattformen und erzielt er dadurch nach den Plattformregeln Einnahmen aus Werbung, Trinkgeldern, Mitgliedschaften oder Erlösbeteiligungen, liegt keine „gewerbliche Nutzung“ vor.
+
+1.5 Gewerbliche Nutzung: die unmittelbare oder mittelbare Nutzung zum Zweck der Gewinnerzielung, des Gewerbebetriebs, der Entgeltlichkeit, der Erlangung kommerzieller Vorteile, der Senkung gewerblicher Kosten oder der Ersetzung gewerblicher Arbeitskräfte, einschließlich, aber nicht beschränkt auf:
+- die Nutzung innerhalb einer gewerblichen Einrichtung für Produktion, Forschung und Entwicklung, Tests, Vorführungen oder den Geschäftsbetrieb;
+- die Verwendung des Modells oder seiner Ausgaben in kommerzieller Software, kommerzieller Hardware, Fahrzeuginformationssystemen, Plattformen, Online-Diensten oder Anwendungen;
+- die Bereitstellung von entgeltlicher Audio-Trennung, Audiodatenverarbeitung, APIs, Cloud-Diensten oder Schulungsleistungen für Dritte;
+- die Nutzung in kostenpflichtigen Kursen, kostenpflichtiger Lehre, gewerblicher Schulung oder gewerblichen Livestreams;
+- die massenhafte Verarbeitung fremder Audiodateien gegen Entgelt;
+- den Weiterverkauf, die Unterlizenzierung oder den Vertrieb des Modells oder abgeleiteter Produkte.
+
+1.6 Ausgaben: die durch die Verarbeitung von Eingabeaudiodaten mit dem Modell erzeugten getrennten Audiodateien, Zwischenergebnisse und abgeleiteten Daten.
+
+1.7 Vertrieb: jede Form der Bereitstellung des Modells oder abgeleiteter Produkte für Dritte, einschließlich Verkauf, Vermietung, Lizenzierung, öffentlichem Download, Teilen über Cloud-Speicher, Hochladen auf Modell-Hosting-Plattformen sowie der Bereitstellung als Software- oder Hardwarezubehör.
+
+————————————————————————————————
+
+2. Unentgeltliche Lizenz (persönliches Lernen und persönliches Schaffen)
+
+Unter der Voraussetzung der Einhaltung sämtlicher Bestimmungen dieser Lizenz gewährt der Lizenzgeber dem Privatnutzer eine begrenzte, nicht ausschließliche, nicht übertragbare, nicht unterlizenzierbare und widerrufliche unentgeltliche Lizenz, das Modell für folgende Zwecke zu nutzen:
+
+1. zum Herunterladen, Installieren, Kopieren und Ausführen des Modells auf persönlichen Geräten zum persönlichen Lernen, Forschen, Testen, Üben, für Hobbys und sonstige nicht kommerzielle Nutzungen;
+2. zum Erstellen, Speichern, öffentlichen Teilen oder Veröffentlichen von Ausgaben, die auf der Grundlage selbst eingegebener Audiodateien erzeugt wurden, sowie zum Erzielen persönlicher Einnahmen aus Werbung, Trinkgeldern, Mitgliedschaften oder Erlösbeteiligungen nach den Regeln von Inhalteplattformen;
+3. zum Anfertigen der erforderlichen Sicherungskopien für die Nutzung auf den eigenen, mehreren Geräten.
+
+Konkreter Umfang der unentgeltlichen privaten Kreation:
+- Die Verwendung der getrennten Ausgaben für persönliche Videos, Musikübungen, Lehrvorführungen, Coverversionen, Mixwerke und Ähnliches sowie der Bezug von Werbeeinnahmen, Trinkgeldern oder Erlösbeteiligungen auf Plattformen: unentgeltlich;
+- Folgende Fälle fallen jedoch nicht unter die unentgeltliche private Nutzung und erfordern eine gewerbliche Lizenz:
+  - Der Verkauf der Trennung selbst oder von Werkzeugen mit Trennfunktion als entgeltliche Dienstleistung, als entgeltlicher Kurs oder als nach Nutzung abgerechnetes Produkt;
+  - Die Erstellung von Inhalten oder die gewerbliche Bewerbung im Auftrag von Unternehmen, Marken oder Einrichtungen;
+  - Die entgeltliche Erbringung von Produktions-, Schulungs- oder Verarbeitungsleistungen für Kunden als Einzelunternehmer, Studio oder Freiberufler;
+  - Die Nutzung des Modells innerhalb gewerblicher Einrichtungen oder zu gewerblichen Zwecken.
+
+Gemeinnützige Schulen und Forschungseinrichtungen können für nicht kommerzielle Forschung und Unterricht im Klassenzimmer vorab einen schriftlichen Antrag beim Lizenzgeber einreichen; bis zur schriftlichen Zustimmung des Lizenzgebers gelten sie nicht als unentgeltlich lizenziert.
+
+————————————————————————————————
+
+3. Gewerbliche Nutzung bedarf einer Lizenz
+
+1. Gewerbliche Einrichtungen und gewerbliche Nutzer müssen für jede Form gewerblicher Nutzung vorab eine gewerbliche Lizenz beim Lizenzgeber beantragen und die entsprechenden Gebühren entrichten. Lizenzgeber und gewerblicher Nutzer schließen gesondert eine schriftliche gewerbliche Lizenzvereinbarung (die unter anderem Lizenzumfang, Laufzeit, Geräteanzahl, Gebiet, Vertriebswege, Gebühren, Support und Vertraulichkeitsbestimmungen umfassen kann).
+2. Diese Lizenz stellt keine Genehmigung für gewerbliche Nutzungen dar und enthält auch keine ausdrückliche oder stillschweigende Zusage einer gewerblichen Lizenz.
+3. Die gewerbliche Nutzung ohne gewerbliche Lizenz stellt einen Verstoß gegen diese Lizenz und eine Verletzung der Rechte des Lizenzgebers dar; der Lizenzgeber ist berechtigt, Ihre Nutzungslizenz mit sofortiger Wirkung zu beenden und von Ihnen die Einstellung der Nutzung, die Löschung aller Modellkopien sowie die Übernahme der entsprechenden Haftung zu verlangen.
+4. Kontakt für gewerbliche Lizenzen: support@korepocket.com.
+
+————————————————————————————————
+
+4. Nutzungsbeschränkungen (gilt für alle Nutzer)
+
+Ohne gesonderte schriftliche Zustimmung des Lizenzgebers dürfen Sie nicht:
+
+1. das Modell weitervertreiben: das Modell oder abgeleitete Produkte an Dritte verkaufen, weiterverkaufen, vermieten, lizenzieren, unterlizenzieren, verschenken, öffentlich hochladen oder in sonstiger Weise vertreiben; das Modell darf nicht in öffentliche Modellbibliotheken, als Release-Assets auf öffentliche Code-Hosting-Plattformen, in Cloud-Speicher oder Foren oder auf sonstige öffentlich zugängliche Wege hochgeladen werden.
+2. Online-Dienste bereitstellen: das Modell oder abgeleitete Produkte als Webdienst, Cloud-API, SaaS, Trennplattform oder als sonstigen Dienst betreiben, der Dritten die Nutzung der Trennfunktionen aus der Ferne ermöglicht.
+3. gewerbliche Einbettung: das Modell oder seine Ausgaben in kommerzielle Software, kommerzielle Hardware, Fahrzeuginformationssysteme, Audiogeräte, Browser-Plug-ins oder sonstige kommerzielle Produkte einbetten.
+4. gewerbliche Nutzung abgeleiteter Produkte: nach Feintuning, Destillation, Weitertraining oder sonstiger Änderung des Modells abgeleitete Produkte für gewerbliche Zwecke zu nutzen, die diese Lizenz nicht erlaubt, oder an Dritte zu vertreiben.
+5. konkurrierende Modelle trainieren: das Modell, die Modellgewichte oder seine Ausgaben zum Trainieren, Destillieren oder Feintunen von Audio-Trennmodellen oder verwandten Modellen, die mit Modellen des Lizenzgebers konkurrieren, oder zu deren Entwicklung zu nutzen.
+6. Rechtehinweise entfernen: Urheberrechtsvermerke, Lizenzangaben oder sonstige Rechtehinweise in Modelldateien oder Dokumentationen zu löschen, zu ändern oder zu verbergen.
+7. Beschränkungen umgehen: die Nutzungsbeschränkungen dieser Lizenz durch Aufteilen von Dateien, Formatkonvertierung, Umpacken, Verschlüsselung oder sonstige Mittel zu umgehen.
+8. rechtswidrige oder rechtsverletzende Nutzung: gegen geltende Gesetze und Vorschriften zu verstoßen oder Audiodateien zu verarbeiten, zu deren Verarbeitung Sie nicht berechtigt sind; Streitigkeiten mit Dritten wegen Urheberrechten, Leistungsschutzrechten oder sonstigen Rechten, die aus der Nutzung des Modells entstehen, tragen Sie selbst.
+
+————————————————————————————————
+
+5. Ausgaben und Rechte an geistigem Eigentum
+
+1. Eigentum am Modell: Urheberrechte, Eigentumsrechte und sonstige Rechte an geistigem Eigentum am Modell und an abgeleiteten Produkten stehen dem Lizenzgeber oder den rechtmäßigen Berechtigten zu. Diese Lizenz gewährt lediglich ein Nutzungsrecht und überträgt keinerlei Eigentum.
+2. Nutzereingaben und Ausgaben: An den von Ihnen hochgeladenen oder eingegebenen Audiodateien und an den mit dem Modell unmittelbar erzeugten getrennten Ausgaben behalten Sie die Rechte, die Ihnen nach Gesetz und aus bestehenden Rechten zustehen. Der Lizenzgeber erhebt kein Eigentum an Ihren eingegebenen Audiodateien oder Ausgaben und beansprucht keine Beteiligung an den Einnahmen aus Ihrer persönlichen Schöpfung.
+3. Rechte Dritter: Diese Lizenz gewährt Ihnen keine Urheberrechte oder Leistungsschutzrechte an Musik, Tonaufnahmen, Liedtexten, Kompositionen oder sonstigen Inhalten Dritter. Sie müssen selbst sicherstellen, dass Sie an den eingegebenen Audiodateien und deren Nutzung in den Ausgaben die erforderlichen Rechte besitzen, und die Urheberrechtsbestimmungen der jeweiligen Plattformen und Regionen einhalten.
+4. Rechtevorbehalt: Alle Rechte, die durch diese Lizenz nicht ausdrücklich gewährt werden, bleiben dem Lizenzgeber vorbehalten.
+
+————————————————————————————————
+
+6. Marken und Identität
+
+1. Diese Lizenz gewährt Ihnen keinerlei Recht zur Nutzung der Bezeichnungen „Kore“ und „Kore Live“, von Logos, Symbolen, Produktnamen, Domains oder sonstigen Markenkennzeichen.
+2. Sie dürfen weder andeuten noch behaupten, der Lizenzgeber unterstütze, sponsere oder zertifiziere Ihr Produkt; Sie dürfen Ihre abgeleiteten Produkte oder Dienste nicht mit Marken des Lizenzgebers benennen.
+3. Sie dürfen wahrheitsgemäß angeben, dass „dieses Produkt oder dieser Inhalt das Kore Community-Modell verwendet“, jedoch dürfen Sie offizielle Logos und Symbole nicht als Kennzeichen Ihres Produkts verwenden, keine offizielle Anerkennung andeuten und „Kore“ sowie „Kore Live“ nicht als Bestandteil Ihres Produktnamens verwenden.
+
+————————————————————————————————
+
+7. Laufzeit und Beendigung
+
+1. Diese Lizenz tritt mit dem Tag in Kraft, an dem Sie das Modell herunterladen, installieren oder erstmals nutzen, und gilt bis zu ihrer Beendigung nach Maßgabe dieser Lizenz.
+2. Verstoßen Sie gegen eine Bestimmung dieser Lizenz, ist der Lizenzgeber berechtigt, sämtliche unter dieser Lizenz gewährten Rechte mit sofortiger Wirkung ohne gesonderte Mitteilung zu beenden; Sie müssen die Nutzung unverzüglich einstellen und alle Kopien des Modells und abgeleiteter Produkte löschen.
+3. Die Beendigung dieser Lizenz berührt nicht:
+   - das Recht des Lizenzgebers, wegen des Verstoßes Haftung geltend zu machen;
+   - Ziffer 4 (Nutzungsbeschränkungen), Ziffer 5 (Ausgaben und Rechte an geistigem Eigentum), Ziffer 6 (Marken und Identität), Ziffer 8 (Haftungsausschluss und Haftungsbeschränkung), Ziffer 10 (Anwendbares Recht und Streitbeilegung) und sonstige Bestimmungen, die ihrer Natur nach fortgelten;
+   - die Wirksamkeit der zwischen Ihnen und dem Lizenzgeber gesondert geschlossenen gewerblichen Lizenzvereinbarung (sofern sie geschlossen wurde, sind deren Bestimmungen maßgeblich).
+4. Nach Ablauf oder Beendigung der gewerblichen Lizenz muss der gewerbliche Nutzer die Nutzung unverzüglich einstellen und alle Modellkopien löschen, sofern die gewerbliche Vereinbarung nichts anderes vorsieht.
+
+————————————————————————————————
+
+8. Haftungsausschluss und Haftungsbeschränkung
+
+1. Das Modell wird in der vorliegenden Form („as is“) bereitgestellt; der Lizenzgeber gewährleistet nicht, dass das Modell unterbrechungsfrei, fehlerfrei und frei von Schwachstellen ist, Ihren besonderen Zweck erreicht oder für bestimmte Szenarien geeignet ist.
+2. Im größtmöglichen Umfang des anwendbaren Rechts haftet der Lizenzgeber nicht für unmittelbare, mittelbare, beiläufige, besondere, exemplarische oder Folgeschäden aus der Nutzung oder Nichtnutzbarkeit des Modells, einschließlich entgangenen Gewinns, Datenverlusts oder Ansprüchen Dritter.
+3. Die unentgeltliche Lizenz begründet keinerlei ausdrückliche oder stillschweigende Gewährleistung, einschließlich, aber nicht beschränkt auf Marktgängigkeit, Eignung für einen bestimmten Zweck und Nichtverletzung von Rechten.
+4. Für gewerbliche Lizenzen richten sich Haftungsbeschränkungen nach der von den Parteien geschlossenen gewerblichen Vereinbarung; im Übrigen bleiben zwingende gesetzliche Vorschriften unberührt.
+
+————————————————————————————————
+
+9. Rechte des Lizenzgebers und Aktualisierung der Lizenz
+
+1. Der Lizenzgeber behält sich das Recht vor, jederzeit Modellaktualisierungen, verbesserte Versionen oder kommerzielle Versionen zu veröffentlichen oder die Bereitstellung des Modells einzustellen; er ist nicht verpflichtet, Privatnutzern Aktualisierungen, Wartung oder technischen Support bereitzustellen.
+2. Der Lizenzgeber kann neue Versionen der Community-Modelllizenz veröffentlichen; die neue Version gilt für Modelle, die nach ihrer Veröffentlichung neu heruntergeladen oder weiterhin genutzt werden. Rechtmäßig erworbene Modelle älterer Versionen dürfen Sie weiterhin nach der zum Zeitpunkt des Erwerbs geltenden Lizenz nutzen.
+3. Wenn Sie die aktualisierte Lizenz nicht akzeptieren, müssen Sie die Nutzung der neuen Version einstellen und Kopien der neuen Version löschen.
+
+————————————————————————————————
+
+10. Anwendbares Recht und Streitbeilegung
+
+1. Für den Abschluss, die Wirksamkeit, die Auslegung und die Erfüllung dieser Lizenz gilt das Recht der Volksrepublik China (unter Ausschluss der Kollisionsnormen).
+2. Streitigkeiten aus dieser Lizenz sind zunächst durch gütliche Verhandlungen zwischen den Parteien beizulegen; kommt eine Einigung nicht zustande, kann jede Partei Klage beim Volksgericht des Bezirks Xihu in Hangzhou erheben.
+
+————————————————————————————————
+
+11. Sonstiges
+
+1. Sollte eine Bestimmung dieser Lizenz für unwirksam oder nicht durchsetzbar erklärt werden, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.
+2. Die Nichtausübung oder verspätete Ausübung von Rechten aus dieser Lizenz durch den Lizenzgeber stellt keinen Verzicht auf diese Rechte dar.
+3. Diese Lizenz bildet die vollständige Vereinbarung zwischen den Parteien über die unentgeltliche Nutzung des Modells; für die gewerbliche Nutzung ist die gesondert geschlossene gewerbliche Lizenzvereinbarung maßgeblich.
+4. Mitteilungen, Anträge auf gewerbliche Lizenzen und Meldungen von Rechtsverletzungen richten Sie bitte an: support@korepocket.com.
+
+————————————————————————————————
+
+Anhang A: Schnellübersicht der Anwendungsfälle
+
+• Persönliches Lernen, Forschen, Testen und Musizieren für sich selbst → Gewerbliche Lizenz erforderlich: Nein. Unentgeltliche private Nutzung
+• Veröffentlichung eigener Werke durch Privatnutzer auf Video-/Audioplattformen und Bezug von Werbeeinnahmen, Trinkgeldern oder Erlösbeteiligungen → Gewerbliche Lizenz erforderlich: Nein. Persönliche Einnahmen aus eigener Schöpfung sind unentgeltlich; die Trennung selbst darf nicht als entgeltliche Dienstleistung verkauft werden
+• Entgeltliche Mix-, Produktions- oder Verarbeitungsaufträge von Privatnutzern oder Studios für Kunden → Gewerbliche Lizenz erforderlich: Ja. Gewerbliche Nutzung; eine gewerbliche Lizenz kann beantragt werden
+• Entgeltliche Lehre oder kostenpflichtige Kurse durch Privatnutzer oder Einrichtungen → Gewerbliche Lizenz erforderlich: Ja. Gewerbliche Lehre bedarf einer Lizenz; gemeinnützige Schulen können gesondert schriftlich einen Antrag stellen
+• Interne Nutzung in Unternehmen, Einrichtungen oder Teams (auch ohne unmittelbare Entgelterhebung) → Gewerbliche Lizenz erforderlich: Ja. Produktion, Tests und Vorführungen innerhalb gewerblicher Einrichtungen bedürfen einer Lizenz
+• Einbettung des Modells in Apps, Hardware, Fahrzeuginformationssysteme, Plug-ins oder Plattformen → Gewerbliche Lizenz erforderlich: Ja. Zentraler Fall der gewerblichen Lizenzierung
+• Bereitstellung von Online-Trennung, API, SaaS oder Cloud-Verarbeitung → Gewerbliche Lizenz erforderlich: Ja. Zusätzlich zur gewerblichen Lizenz ist eine gesonderte Vereinbarung zu beachten
+• Hochladen von Modellgewichten in öffentliche Modellbibliotheken oder Cloud-Speicher oder Weiterverkauf → Gewerbliche Lizenz erforderlich: Verboten. Kein Nutzer darf weitervertreiben
+• Training konkurrierender Modelle mit dem Modell oder seinen Ausgaben → Gewerbliche Lizenz erforderlich: Verboten. Die Beschränkung gilt für alle Nutzer
+• Private Nutzung und Verwendung in Open-Source-Projekten zu nicht kommerziellen Zwecken → Gewerbliche Lizenz erforderlich: Nein. Quellenangabe erforderlich; Weiterverkauf oder Bereitstellung von Trennservices untersagt

@@ -1,0 +1,52 @@
+# Kore Live
+
+**把歌拆开听。** Kore Live 是面向 Windows 的本地实时音源分离桌面应用：把正在播放的歌曲拆成七轨乐器，用推子、静音和独奏即时重混；所有推理在本机完成，不上传音频。
+
+> 源代码采用 MIT 许可；**模型权重不在仓库内，且不采用 MIT**，适用《Kore 社区模型许可协议 1.0》（个人免费、商业使用须授权）。详见 [MODEL_LICENSE.md](MODEL_LICENSE.md)。
+
+## 当前版本
+
+- Windows x64（Windows 10 1809+ / Windows 11），WPF (.NET 8) + 本地原生推理引擎（Vulkan GPU / CPU）。
+- 可分离模型：**7stems**（七轨：人声、贝斯、鼓、其他乐器、电吉他、木吉他、钢琴）与 **Erhu**（二胡 / 伴奏）。
+- GPU 模式运行 7stems 与 Erhu 模型；CPU 模式运行 7stems 的轻量 SCNet 七轨伴生模型，音质略低、速度较慢，设置页会提示优先使用 GPU。二胡的 SCNet 伴生模型尚在训练中，将在后续版本加入。
+- 界面支持 11 种语言、深色/浅色主题（跟随系统）、跟随系统语言；内置首次启动模型许可确认及设置页许可查阅；官网与移动端 App 指引位于设置页底部。
+- 本仓库当前是**源码**仓库；带模型权重的正式安装包将在模型完成后发布于本仓库 **Releases**，不另行单独分发权重文件。
+
+## 系统要求
+
+- Windows 10 1809（build 17763）或更高 / Windows 11，x64。
+- 通过 Vulkan 使用 GPU 时，需要安装显卡厂商驱动；高质量 7stems 与 Erhu 模型面向支持 Vulkan 的独立显卡。
+- CPU 模式不要求独显，但需要较新的多核 x64 CPU；当前七轨 CPU 模型仅在 CPU 模式下替代 7stems。
+- 内存：建议 8 GB 以上；实际可用性取决于显卡/驱动与所选模型。
+
+## 下载与使用
+
+正式安装包发布后，从 GitHub Releases 下载 `KoreLive-Windows-x64-Setup.exe`。安装包已内置运行时、虚拟声卡驱动安装包与获授权的模型权重；首次启动需阅读并同意模型许可。安装包名称中的来源方可能显示为 Openstring（沿用上游安装器标识），软件界面与快捷方式名称为 Kore Live，主程序文件名为 `Separatit.exe`。
+
+官网：<https://www.korepocket.com/> · 联系：<support@korepocket.com>
+
+## 从源码构建
+
+模型权重不在仓库内。源码构建前，需要按许可自行准备 `.gguf` 文件放到 `models/`（文件名、大小、SHA-256 见 [models/README.md](models/README.md)）。构建环境与步骤见 [windows/README.md](windows/README.md)。
+
+```powershell
+.\windows\publish.ps1
+```
+
+需要 Visual Studio 2022+（Desktop development with C++）、CMake、.NET 8 SDK、Vulkan SDK、Inno Setup 6。构建脚本会从官方地址下载并校验 VB-CABLE 压缩包、Eigen、OpenBLAS 等依赖；模型文件需预先自备。
+
+## 许可与边界
+
+| 内容 | 许可 | 说明 |
+| --- | --- | --- |
+| 应用程序源代码、引擎适配代码、构建脚本 | [MIT](LICENSE) | 保留上游 Separatit（© 2026 Yihui Xiong）版权声明；可自由使用、修改、再分发、商用 |
+| 预编译安装包内包含的第三方组件 | 各自许可 | 见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 `windows/licenses/` |
+| Kore Live 7stems / Erhu / SCNet 等模型权重 | 《Kore 社区模型许可协议 1.0》 | **非开源许可**，中文为准；个人免费（含平台广告/打赏/会员/流量分成），商业机构及商业使用须书面授权；不得再分发权重或用于在线服务/训练竞品。全文见 `licenses/models/zh-Hans.txt` 与其他 10 种译本 |
+
+模型许可与代码许可相互独立；将本项目用于商业产品或服务前，请先确认两项许可分别覆盖你的使用方式。
+
+## 致谢
+
+- [Separatit](https://github.com/open-string/Separatit)（© 2026 Yihui Xiong，MIT）与其上游 [SubRoformer](https://github.com/ArchiMickey/SubRoformer)、[ggml](https://github.com/ggml-org/ggml)、[SCNet](https://github.com/starrytong/SCNet) 等开源工作。
+- [VB-Audio](https://vb-audio.com/) 的 VB-CABLE。
+- 所有模型为本项目自行训练/适配，训练数据与权重不随仓库分发；许可方：承艺之作（杭州）科技发展有限公司。

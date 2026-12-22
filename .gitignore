@@ -1,0 +1,19 @@
+.DS_Store
+.build/
+__pycache__/
+build/
+dist/
+*.log
+*.tmp
+*.user
+.vs/
+.vscode/
+windows/**/bin/
+windows/**/obj/
+.idea/
+.secrets/
+# model weights are licensed separately and never committed
+models/*.gguf
+models/*.bin
+models/*.pth
+models/*.pt

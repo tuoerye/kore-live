@@ -1,0 +1,55 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>Assets/Kore.ico</ApplicationIcon>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Separatit</AssemblyName>
+    <AssemblyTitle>Kore Live</AssemblyTitle>
+    <Product>Kore Live</Product>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.31</FileVersion>
+    <InformationalVersion>1.0.0</InformationalVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Separatit.WindowsSmoke" />
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <Resource Include="Assets/Kore.ico" />
+    <Content Include="Assets/Blank.ico" CopyToOutputDirectory="PreserveNewest"
+      CopyToPublishDirectory="PreserveNewest" />
+    <EmbeddedResource Include="Assets/Strings.json" />
+    <EmbeddedResource Include="Assets/License/*.txt" />
+    <EmbeddedResource Include="Assets/VBCable.json" />
+    <PackageReference Include="NAudio" Version="2.2.1" GeneratePathProperty="true" />
+    <Content Include="../../LICENSE" CopyToPublishDirectory="PreserveNewest" Link="licenses/KoreLive-MIT.txt" />
+    <Content Include="../../engine/ggml_custom/LICENSE" CopyToPublishDirectory="PreserveNewest" Link="licenses/ggml.txt" />
+    <Content Include="../../engine/plugins/vendor/vst3/LICENSE.txt" CopyToPublishDirectory="PreserveNewest" Link="licenses/VST3.txt" />
+    <Content Include="../OpenBLAS-NOTICE.txt" CopyToPublishDirectory="PreserveNewest" Link="licenses/OpenBLAS.txt" />
+    <Content Include="../../MODEL_LICENSE.md" CopyToPublishDirectory="PreserveNewest" Link="licenses/Model-License.md" />
+    <Content Include="../../licenses/models/*.txt" CopyToPublishDirectory="PreserveNewest" Link="licenses/models/%(Filename)%(Extension)" />
+    <Content Include="../licenses/*.txt" CopyToPublishDirectory="PreserveNewest" Link="licenses/%(Filename)%(Extension)" />
+    <Content Include="$(PkgNAudio)/license.txt" CopyToPublishDirectory="PreserveNewest" Link="licenses/NAudio-LICENSE.txt" />
+    <Content Include="$([System.IO.Path]::GetDirectoryName('$(SeparatitNativeDll)'))/libopenblas.dll" Condition="'$(SeparatitNativeDll)' != ''"
+      CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="libopenblas.dll" />
+    <Content Include="$(SeparatitNativeDll)" Condition="'$(SeparatitNativeDll)' != ''"
+      CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="separatit_native.dll" />
+  </ItemGroup>
+  <Target Name="IncludeRuntimeLicenseNotices" AfterTargets="ComputeFilesToPublish" Condition="'$(SelfContained)' == 'true'">
+    <PropertyGroup>
+      <CoreRuntimePackage>@(ResolvedRuntimePack->WithMetadataValue('NuGetPackageId', 'Microsoft.NETCore.App.Runtime.$(RuntimeIdentifier)')->'%(PackageDirectory)')</CoreRuntimePackage>
+      <DesktopRuntimePackage>@(ResolvedRuntimePack->WithMetadataValue('NuGetPackageId', 'Microsoft.WindowsDesktop.App.Runtime.$(RuntimeIdentifier)')->'%(PackageDirectory)')</DesktopRuntimePackage>
+    </PropertyGroup>
+    <Error Condition="'$(CoreRuntimePackage)' == '' or '$(DesktopRuntimePackage)' == ''" Text="Could not locate the restored .NET runtime packs to include their license notices." />
+    <ItemGroup>
+      <ResolvedFileToPublish Include="$(CoreRuntimePackage)/LICENSE.TXT" RelativePath="licenses/dotNET-LICENSE.txt" CopyToPublishDirectory="PreserveNewest" />
+      <ResolvedFileToPublish Include="$(CoreRuntimePackage)/THIRD-PARTY-NOTICES.TXT" RelativePath="licenses/dotNET-THIRD-PARTY-NOTICES.txt" CopyToPublishDirectory="PreserveNewest" />
+      <ResolvedFileToPublish Include="$(DesktopRuntimePackage)/LICENSE" RelativePath="licenses/WindowsDesktop-LICENSE.txt" CopyToPublishDirectory="PreserveNewest" />
+    </ItemGroup>
+  </Target>
+</Project>

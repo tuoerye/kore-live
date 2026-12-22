@@ -1,0 +1,14 @@
+module CSprime {
+    header "include/srf_stream.h"
+    export *
+}
+
+module CStemPlugins {
+    header "include/stem_plugins.h"
+    export *
+}
+
+module CSynthDrums {
+    header "include/synth_drums.h"
+    export *
+}

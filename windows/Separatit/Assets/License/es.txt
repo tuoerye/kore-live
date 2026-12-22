@@ -1,0 +1,159 @@
+Licencia comunitaria de modelos de Kore 1.0
+
+Versión: 1.0
+Fecha de entrada en vigor: 2026-12-20
+Licenciante: Chengyi Zhizuo (Hangzhou) Technology Development Co., Ltd. (承艺之作（杭州）科技发展有限公司) (en adelante, «el Licenciante» o «nosotros»)
+Sitio web: www.korepocket.com
+Correo de contacto: support@korepocket.com
+Modelos aplicables: el modelo de separación de siete pistas Kore Live y otros archivos de pesos de modelos respecto de los cuales el Licenciante indique expresamente la aplicación de esta Licencia (conjuntamente, los «Modelos»).
+
+Aviso importante
+
+1. Esta Licencia **se aplica únicamente a los archivos de pesos de modelos** y no se aplica al código fuente de la aplicación Kore Live. El código fuente de la aplicación se concede bajo la licencia MIT contenida en el repositorio y ambos son independientes entre sí.
+2. Esta Licencia **no es una licencia de código abierto**. Los Modelos están disponibles de forma gratuita para los usuarios individuales, pero las entidades comerciales y los usos comerciales deben obtener previamente una **autorización por escrito** del Licenciante.
+3. El hecho de descargar, instalar, copiar, ejecutar o utilizar los Modelos de cualquier otro modo implica que usted ha leído y comprendido esta Licencia y que acepta quedar vinculado por ella. Si no está de acuerdo, no descargue ni utilice los Modelos.
+
+————————————————————————————————
+
+1. Definiciones
+
+1.1 Modelo: se refiere al modelo de aprendizaje automático publicado por el Licenciante y puesto a disposición en forma de archivos de pesos del modelo, junto con los archivos de configuración, los archivos de parámetros y la documentación que lo acompañan, con exclusión del código fuente de la aplicación, los datos de entrenamiento y los componentes de terceros.
+
+1.2 Producto derivado: se refiere al modelo de pesos y a los archivos conexos obtenidos mediante la modificación, el ajuste fino, el reentrenamiento, la destilación, la poda, la cuantización, la combinación, la conversión de formato u otras formas de derivación de la totalidad o de parte de los pesos del Modelo.
+
+1.3 Usuario individual: se refiere a la persona física que utiliza los Modelos para fines personales y en su propio nombre, siempre que dicho uso no se realice en representación de organización alguna, ni bajo la dirección o el empleo de una organización, ni para prestar servicios remunerados a terceros.
+
+1.4 Entidad comercial: se refiere a cualquier sujeto distinto de una persona física, incluidos, entre otros, sociedades, empresas, sociedades colectivas, empresarios individuales, instituciones públicas, asociaciones, órganos gubernamentales, escuelas, instituciones de investigación, equipos u otras organizaciones; así como a la persona física que utilice los Modelos con fines de explotación, lucro, prestación de servicios remunerados u otros fines comerciales (conjuntamente, los «usuarios comerciales»). Para evitar dudas, la publicación por un usuario individual de obras propias en plataformas de contenido y la obtención de ingresos por publicidad, propinas, suscripciones o reparto de tráfico conforme a las normas de la plataforma no constituyen «uso comercial».
+
+1.5 Uso comercial: se refiere al uso directo o indirecto con fines de lucro, explotación, cobro, obtención de beneficios comerciales, reducción de costos comerciales o sustitución de mano de obra comercial, incluidos, entre otros:
+- El uso dentro de una entidad comercial para producción, investigación y desarrollo, pruebas, demostraciones u operaciones comerciales;
+- El uso de los Modelos o de sus resultados en software comercial, hardware comercial, sistemas de vehículos, plataformas, servicios en línea o aplicaciones;
+- La prestación a terceros de servicios remunerados de separación de audio, procesamiento, API, servicios en la nube o capacitación;
+- El uso en cursos de pago, enseñanza de pago, capacitación comercial o transmisiones comerciales en directo;
+- El procesamiento por lotes de audio de terceros a cambio de una contraprestación;
+- La reventa, la sublicitación o la distribución de los Modelos o de productos derivados.
+
+1.6 Resultados: se refiere al audio separado, los resultados intermedios y los datos derivados generados al procesar el audio de entrada mediante los Modelos.
+
+1.7 Distribución: se refiere a la puesta a disposición de terceros de los Modelos o de productos derivados por cualquier medio, incluidos la venta, el alquiler, la concesión de licencias, la descarga pública, el uso compartido en servicios de almacenamiento en la nube, la carga en plataformas de alojamiento de modelos o la provisión como complemento de software o hardware.
+
+————————————————————————————————
+
+2. Licencia gratuita (aprendizaje personal y creación personal)
+
+Sin perjuicio del cumplimiento de todas las disposiciones de esta Licencia, el Licenciante otorga al usuario individual una licencia gratuita limitada, no exclusiva, intransferible, no sublicenciable y revocable para utilizar los Modelos con los siguientes fines:
+
+1. Descargar, instalar, copiar y ejecutar los Modelos en dispositivos personales para el aprendizaje, la investigación, las pruebas, la práctica personal, las aficiones y otros usos no comerciales;
+2. Crear, conservar, compartir públicamente o publicar resultados obtenidos a partir de audio de entrada propio y percibir ingresos por creación personal conforme a las normas de las plataformas de contenido, como publicidad, propinas, suscripciones o reparto de tráfico;
+3. Realizar las copias de seguridad necesarias para el uso personal en varios dispositivos propios.
+
+Alcance concreto de la creación personal gratuita:
+- El uso de los resultados de la separación en videos personales, práctica musical, demostraciones didácticas, versiones propias (covers), mezclas y obras similares, así como la obtención de ingresos por publicidad, propinas o reparto de tráfico en la plataforma: gratuito;
+- No obstante, los siguientes supuestos no están comprendidos en el ámbito personal gratuito y requieren autorización comercial:
+  - Vender la separación en sí misma o herramientas con funciones de separación como servicios de pago, cursos de pago o productos con pago por uso;
+  - Elaborar contenidos o realizar promociones comerciales por encargo de empresas, marcas o instituciones;
+  - Prestar servicios remunerados de producción, capacitación o procesamiento a clientes en calidad de empresario individual, estudio o profesional autónomo;
+  - Utilizar los Modelos dentro de una entidad comercial o con fines comerciales.
+
+Escuelas e instituciones de investigación sin ánimo de lucro: quienes los utilicen para investigación no comercial y enseñanza presencial podrán presentar previamente una solicitud por escrito al Licenciante; hasta obtener la autorización por escrito del Licenciante, no se considerará otorgada la licencia gratuita.
+
+————————————————————————————————
+
+3. El uso comercial requiere autorización
+
+1. Las entidades comerciales y los usuarios comerciales que realicen uso comercial en cualquier forma deberán solicitar previamente al Licenciante una autorización comercial y abonar la tarifa correspondiente. El Licenciante y el usuario comercial suscribirán por separado un acuerdo escrito de autorización comercial (que podrá incluir el alcance de la autorización, la vigencia, el número de dispositivos, el territorio, los canales, las tarifas, el soporte y las cláusulas de confidencialidad).
+2. Esta Licencia no constituye una autorización para uso comercial alguno ni un compromiso de licencia comercial, expreso o implícito.
+3. El uso comercial sin haber obtenido la autorización comercial constituye un incumplimiento de esta Licencia y una vulneración de los derechos e intereses legítimos del Licenciante; el Licenciante tendrá derecho a rescindir de inmediato su licencia de uso y a exigirle el cese del uso, la eliminación de todas las copias de los Modelos y la asunción de la responsabilidad legal correspondiente.
+4. Contacto para autorizaciones comerciales: support@korepocket.com.
+
+————————————————————————————————
+
+4. Restricciones de uso (aplicables a todos los usuarios)
+
+Salvo que obtenga el consentimiento previo y por escrito del Licenciante, usted no podrá:
+
+1. Redistribuir los Modelos: vender, revender, alquilar, licenciar, sublicenciar, regalar, cargar públicamente o distribuir de cualquier otra forma los Modelos o productos derivados a terceros; tampoco cargar los Modelos en repositorios públicos de modelos, en los recursos publicados en plataformas públicas de alojamiento de código, en servicios de almacenamiento en la nube, foros u otros canales de acceso público.
+2. Prestar servicios en línea: desplegar los Modelos o productos derivados como servicios de red, API en la nube, SaaS, plataformas de separación o cualquier servicio que permita a terceros invocar capacidades de separación de forma remota.
+3. Integración comercial: incorporar los Modelos o sus resultados en cualquier software comercial, hardware comercial, sistema de vehículos, dispositivo de audio, extensión de navegador u otro producto comercial.
+4. Uso comercial de derivados: utilizar productos derivados, tras ajustar, destilar, reentrenar o modificar de otro modo los Modelos, para fines comerciales no permitidos en esta Licencia o distribuirlos a terceros.
+5. Entrenar modelos competidores: utilizar los Modelos, los pesos del modelo o sus resultados para entrenar, destilar, ajustar o desarrollar modelos de separación de audio o modelos relacionados que compitan con los Modelos del Licenciante.
+6. Eliminar avisos de derechos: suprimir, modificar u ocultar los avisos de derechos de autor, las licencias u otras indicaciones de derechos contenidos en los archivos o la documentación de los Modelos.
+7. Eludir restricciones: eludir las restricciones de uso de esta Licencia mediante la división de archivos, la conversión de formato, el renombrado o reempaquetado, el cifrado u otros medios.
+8. Uso ilícito o infractor: infringir la legislación aplicable o procesar contenidos de audio respecto de los cuales no tenga derecho a actuar; cualquier controversia con terceros por derechos de autor, derechos conexos u otros derechos derivada del uso de los Modelos será responsabilidad exclusiva de usted.
+
+————————————————————————————————
+
+5. Resultados y propiedad intelectual
+
+1. Titularidad de los Modelos: los derechos de autor, la propiedad y demás derechos de propiedad intelectual sobre los Modelos y sus productos derivados pertenecen al Licenciante o a los titulares legítimos. Esta Licencia solo concede un derecho de uso y no transfiere titularidad alguna.
+2. Entradas y resultados del usuario: usted conserva los derechos que le correspondan conforme a la ley y a sus derechos preexistentes sobre el audio que cargue o introduzca y sobre los resultados de separación generados directamente mediante los Modelos. El Licenciante no reclama la titularidad de su audio de entrada ni de los resultados, ni reclama participación alguna en los ingresos de su creación personal.
+3. Derechos de autor de terceros: esta Licencia no le otorga derecho alguno de autor o conexo sobre música, grabaciones, letras u otros contenidos de terceros. Usted deberá asegurarse por sí mismo de contar con derechos legítimos sobre el audio de entrada y el uso de los resultados, y de cumplir las normas de derechos de autor de las plataformas y jurisdicciones correspondientes.
+4. Reserva de derechos: todos los derechos no concedidos expresamente en esta Licencia quedan reservados al Licenciante.
+
+————————————————————————————————
+
+6. Marcas y identidad
+
+1. Esta Licencia no le otorga derecho alguno a utilizar los nombres «Kore» y «Kore Live», logotipos, iconos, nombres de productos, dominios u otros signos distintivos.
+2. Usted no podrá insinuar ni afirmar que el Licenciante respalda, patrocina o certifica sus productos, ni utilizar la marca del Licenciante para denominar sus productos derivados o servicios.
+3. Usted podrá declarar con veracidad que «este producto o contenido utiliza el modelo comunitario de Kore», pero no podrá utilizar los logotipos o iconos oficiales como identificación de su producto, ni insinuar un respaldo oficial, ni incluir «Kore» o «Kore Live» como parte del nombre de su producto.
+
+————————————————————————————————
+
+7. Vigencia y terminación
+
+1. Esta Licencia entra en vigor desde la fecha en que usted descarga, instala o comienza a utilizar los Modelos y permanece vigente hasta su terminación conforme a esta Licencia.
+2. Si usted incumple cualquiera de las disposiciones de esta Licencia, el Licenciante tendrá derecho a rescindir de inmediato la totalidad de las autorizaciones concedidas en virtud de esta Licencia, sin necesidad de notificación adicional; usted deberá cesar inmediatamente en el uso y eliminar todas las copias de los Modelos y de los productos derivados.
+3. La terminación de esta Licencia no afecta:
+   - Al derecho del Licenciante a exigir responsabilidades por el incumplimiento;
+   - A la vigencia de la cláusula 4 (Restricciones de uso), la cláusula 5 (Resultados y propiedad intelectual), la cláusula 6 (Marcas y identidad), la cláusula 8 (Exención de garantías y limitación de responsabilidad), la cláusula 10 (Legislación aplicable y resolución de controversias) y las demás disposiciones que por su naturaleza deban subsistir;
+   - A la eficacia del acuerdo de autorización comercial suscrito por separado entre usted y el Licenciante (que, en caso de haberse suscrito, se regirá por lo en él dispuesto).
+4. Una vez vencida o terminada la autorización comercial, el usuario comercial deberá cesar inmediatamente en el uso y eliminar todas las copias de los Modelos, salvo que el acuerdo comercial disponga lo contrario.
+
+————————————————————————————————
+
+8. Exención de garantías y limitación de responsabilidad
+
+1. Los Modelos se proporcionan «tal cual», y el Licenciante no garantiza que estén libres de interrupciones, errores o vulnerabilidades, ni que alcancen sus fines específicos o sean adecuados para escenarios concretos.
+2. En la máxima medida permitida por la legislación aplicable, el Licenciante no será responsable por pérdidas o daños directos, indirectos, incidentales, especiales, punitivos o consecuentes derivados del uso o de la imposibilidad de uso de los Modelos, incluidos la pérdida de beneficios, la pérdida de datos o las reclamaciones de terceros.
+3. La licencia gratuita no constituye garantía alguna, expresa o implícita, incluidas, entre otras, las garantías de comerciabilidad, idoneidad para un fin determinado y no infracción.
+4. En cuanto a la autorización comercial, los límites de responsabilidad se regirán por lo dispuesto en el acuerdo comercial suscrito por las partes; cuando la ley establezca normas imperativas en contrario, se aplicarán estas.
+
+————————————————————————————————
+
+9. Derechos del Licenciante y actualización de la Licencia
+
+1. El Licenciante se reserva el derecho de publicar en cualquier momento actualizaciones, versiones mejoradas o versiones comerciales de los Modelos, así como de dejar de ofrecerlos, sin obligación de proporcionar a los usuarios individuales actualizaciones, mantenimiento o soporte técnico.
+2. El Licenciante podrá publicar nuevas versiones de la Licencia comunitaria de modelos; las nuevas versiones se aplicarán a los modelos descargados con posterioridad a su publicación o cuyo uso continúe después de ella. Respecto de los modelos de versiones anteriores obtenidos lícitamente, usted podrá seguir utilizándolos conforme a la licencia vigente en el momento de su obtención.
+3. Si usted no acepta la Licencia actualizada, deberá dejar de utilizar la nueva versión y eliminar las copias de esta.
+
+————————————————————————————————
+
+10. Legislación aplicable y resolución de controversias
+
+1. La celebración, validez, interpretación y ejecución de esta Licencia se regirán por la legislación de la República Popular China (con exclusión de las normas de conflicto de leyes).
+2. Las controversias derivadas de esta Licencia se resolverán en primer lugar mediante negociación amistosa entre las partes; si esta fracasa, cualquiera de las partes podrá interponer demanda ante el Tribunal Popular del Distrito de Xihu de Hangzhou.
+
+————————————————————————————————
+
+11. Disposiciones varias
+
+1. Si alguna disposición de esta Licencia se declara inválida o inexigible, ello no afectará la validez de las demás disposiciones.
+2. El hecho de que el Licenciante no ejerza o ejerza con retraso cualquiera de sus derechos conforme a esta Licencia no constituirá renuncia a dicho derecho.
+3. Esta Licencia constituye el acuerdo íntegro entre las partes sobre el uso gratuito de los Modelos; el uso comercial se regirá por el acuerdo de autorización comercial suscrito por separado entre las partes.
+4. Las notificaciones, solicitudes de autorización comercial y denuncias de infracción deberán enviarse a: support@korepocket.com.
+
+————————————————————————————————
+
+Apéndice A: Referencia rápida de casos de uso
+
+• Aprendizaje, investigación, pruebas y práctica personal tocando y escuchando sus propias interpretaciones → ¿Requiere autorización comercial?: No. Uso personal gratuito
+• Publicar obras personales en plataformas de video o audio y obtener publicidad, propinas o reparto de tráfico → ¿Requiere autorización comercial?: No. Los ingresos por creación personal son gratuitos; no se permite vender la separación en sí misma como servicio de pago
+• Aceptar encargos como particular o estudio para mezclar, producir o procesar por cuenta de clientes y cobrar por ello → ¿Requiere autorización comercial?: Sí. Se trata de uso comercial; se puede solicitar autorización comercial
+• Impartición de enseñanza o cursos de pago por particulares o instituciones → ¿Requiere autorización comercial?: Sí. La enseñanza comercial requiere autorización; las escuelas sin ánimo de lucro pueden solicitarla por escrito por separado
+• Uso interno en empresas, instituciones o equipos (incluso sin cobro directo) → ¿Requiere autorización comercial?: Sí. La producción, las pruebas y las demostraciones dentro de entidades comerciales requieren autorización
+• Incorporar los Modelos a aplicaciones, hardware, vehículos, extensiones o plataformas → ¿Requiere autorización comercial?: Sí. Supuesto central de la autorización comercial
+• Ofrecer separación en línea, API, SaaS o procesamiento en la nube → ¿Requiere autorización comercial?: Sí. Además de la autorización comercial, debe cumplirse un acuerdo independiente
+• Cargar los pesos del modelo en repositorios públicos de modelos, servicios de almacenamiento en la nube o revenderlos → ¿Requiere autorización comercial?: Prohibido. Ningún usuario podrá redistribuirlos
+• Entrenar modelos competidores con los Modelos o sus resultados → ¿Requiere autorización comercial?: Prohibido. Todos los usuarios están sujetos a esta restricción
+• Uso personal en proyectos de código abierto no comerciales → ¿Requiere autorización comercial?: No. Debe indicarse la procedencia y no se permite revender ni prestar servicios de separación
