@@ -38,7 +38,7 @@ public partial class MixerWindow : Window
     private string? displayedStatus;
     private int displayedInputDelay = -1;
     private bool syncingSwitch;
-    private bool finishedTour;
+    private bool firstRun;
     private bool followSystemLanguage = true;
     private string? acceptedModelLicense;
     private string? outputTitle;
@@ -82,16 +82,10 @@ public partial class MixerWindow : Window
         {
             int index = i;
             var level = levels[i];
-            bool muted = level.Muted;
             level.Changed += () =>
             {
                 audio.SetTrack(index, level.Volume, level.Muted, level.Solo);
                 UpdateSoloDimming();
-                if (level.Muted != muted)
-                {
-                    muted = level.Muted;
-                    if (index == 0 || index == 2) TourAction(tracks[index].MuteButton);
-                }
             };
         }
         foreach (var track in tracks) Tracks.Children.Add(track.Row);
@@ -145,8 +139,19 @@ public partial class MixerWindow : Window
         RefreshControls();
         Loaded += async (_, _) =>
         {
-            if (!EnsureModelLicense()) return;
-            if (!finishedTour) ShowTour();
+            if (firstRun)
+            {
+                firstRun = false;
+                var consent = new AboutDialog(this, requireConsent: true);
+                if (consent.ShowDialog() != true || !consent.Consented)
+                {
+                    quitting = true;
+                    Close();
+                    return;
+                }
+                acceptedModelLicense = ModelLicense.Version;
+                SaveSettings();
+            }
             _ = audio.Preload(Engine, Tier);
             WatchAudioDevices();
             recoverPlayers.Start();
@@ -413,7 +418,6 @@ public partial class MixerWindow : Window
     private async void ToggleSeparate(object? sender, RoutedEventArgs? e)
     {
         if (changing || installingCable) return;
-        bool previous = separate;
         if (!separate && (!sendToCable || !ProcessAudio.IsSupported))
         {
             if (CaptureEndpoint is null) { if (!IsVisible) RestoreWindow(); await PickIsolation(); }
@@ -424,7 +428,6 @@ public partial class MixerWindow : Window
         {
             separate = !separate;
         });
-        if (separate != previous) TourAction(SeparateButton);
     }
 
     private bool HasIndependentOutput(string? id, string isolated)
@@ -452,7 +455,6 @@ public partial class MixerWindow : Window
             await PickKeyboard();
             return;
         }
-        bool previous = jam;
         await EditRoute(() =>
         {
             jam = !jam;
@@ -460,13 +462,11 @@ public partial class MixerWindow : Window
             else ClearHeadphones();
             if (!jam) { typing.Release(); typing.Close(); pluginWindow?.Close(); }
         });
-        if (jam != previous) TourAction(JamButton);
     }
 
     private async Task PickKeyboard()
     {
         if (changing) return;
-        bool previous = jam;
         await EditRoute(() =>
         {
             ClearHeadphones();
@@ -474,7 +474,6 @@ public partial class MixerWindow : Window
             input = null; midi = -1;
             InputButton.Content = Text("computerKeyboard");
         });
-        if (jam != previous) TourAction(JamButton);
         if (jam) typing.Show(this);
     }
 
@@ -861,7 +860,6 @@ public partial class MixerWindow : Window
         trayMaster?.Translate(Text("masterVolume"));
         UpdateSpatialLabels();
         ApplyModelLayout();
-        if (TourLayer.IsVisible) RenderTour();
     }
 
     // Fader keys of the selected model: the stems it fills, then the practice row at the end.
@@ -1105,8 +1103,6 @@ public partial class MixerWindow : Window
 
     private void Shortcut(object sender, KeyEventArgs e)
     {
-        if (e.Key == Key.F1) { if (!e.IsRepeat) ShowTour(); e.Handled = true; return; }
-        if (HandleTourKey(e)) return;
         if (Keyboard.Modifiers == (ModifierKeys.Control | ModifierKeys.Shift) && e.Key == Key.R)
         {
             if (!e.IsRepeat) ToggleRecording(null, null);
@@ -1229,24 +1225,6 @@ public partial class MixerWindow : Window
         masterTrack.ApplyTheme();
         trayMaster?.ApplyTheme();
         RefreshSpatialTheme();
-        if (TourLayer.IsVisible) RenderTour();
-    }
-
-    // The model weights are covered by a separate community license. A fresh install (or a
-    // settings file from before this agreement) must read it and agree before audio is started.
-    private bool EnsureModelLicense()
-    {
-        if (string.Equals(acceptedModelLicense, ModelLicense.Version, StringComparison.Ordinal)) return true;
-        var dialog = new ModelLicenseDialog(this, requireAcceptance: true);
-        if (dialog.ShowDialog() == true)
-        {
-            acceptedModelLicense = ModelLicense.Version;
-            SaveSettings();
-            return true;
-        }
-        quitting = true;
-        Close();
-        return false;
     }
 
     internal void ShowModelLicense() => new ModelLicenseDialog(this, requireAcceptance: false).ShowDialog();
@@ -1260,7 +1238,7 @@ public partial class MixerWindow : Window
     // Releases up to 0.1.5 used the "Seperatit" spelling for the settings folder.
     private static string LegacySettingsFile => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Seperatit", "settings.json");
     private record Preferences(string Appearance, string? Output, string? Isolation, string? Language, bool? Tray,
-        bool? SynthDrums = null, bool PreferCpu = false, bool FinishedTour = false, string? Engine = null,
+        bool? SynthDrums = null, bool PreferCpu = false, string? Engine = null,
         int? MasterVolume = null, bool MasterMuted = false, bool KeepOnTop = false, string? Tier = null, bool RecordInputOnly = false,
         bool ExclusiveAudio = false, string? Model = null, bool Spatial = false, string? SpatialPreset = null,
         string? ModelLicense = null);
@@ -1281,14 +1259,18 @@ public partial class MixerWindow : Window
     {
         try
         {
-            string file = settingsFile == DefaultSettingsFile && !File.Exists(settingsFile) ? LegacySettingsFile : settingsFile;
-            if (!File.Exists(file)) return;
+            bool isDefault = settingsFile == DefaultSettingsFile;
+            string file = isDefault && !File.Exists(settingsFile) ? LegacySettingsFile : settingsFile;
+            if (!File.Exists(file))
+            {
+                firstRun = isDefault;
+                return;
+            }
             var data = System.Text.Json.JsonSerializer.Deserialize<Preferences>(File.ReadAllText(file));
             if (data is null) return;
             appearance = data.Appearance;
             followSystemLanguage = string.IsNullOrEmpty(data.Language) || data.Language == Labels.SystemChoice || !Labels.IsSupported(data.Language);
             labels.Code = followSystemLanguage ? Labels.SystemLanguage() : data.Language!;
-            finishedTour = data.FinishedTour;
             showInTray = data.Tray ?? true;
             recordInputOnly = data.RecordInputOnly;
             exclusiveAudio = data.ExclusiveAudio;
@@ -1331,7 +1313,7 @@ public partial class MixerWindow : Window
             try
             {
                 var preferences = new Preferences(appearance, output, isolation, followSystemLanguage ? Labels.SystemChoice : labels.Code, showInTray, typing.DrumKit,
-                    Engine == EngineMode.Cpu, finishedTour, Engine.ToString(), masterLevel.Volume, masterLevel.Muted, Topmost, Tier.ToString(), recordInputOnly,
+                    Engine == EngineMode.Cpu, Engine.ToString(), masterLevel.Volume, masterLevel.Muted, Topmost, Tier.ToString(), recordInputOnly,
                     exclusiveAudio, ModelCatalog.Current.File,
                     spatialOn, spatialPreset, acceptedModelLicense);
                 File.WriteAllText(temp, System.Text.Json.JsonSerializer.Serialize(preferences));

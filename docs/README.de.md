@@ -4,7 +4,7 @@
 
 **Ein Lied auseinandernehmen.** Kore Live ist eine Windows-Desktop-App für lokale Echtzeit-Musikquellentrennung: Sie zerlegt den laufenden Song in sieben Instrumentenspuren, die sich mit Fadern, Stummschaltung und Solo sofort neu abmischen lassen. Die gesamte Inferenz läuft auf Ihrem Rechner; Audio wird nie hochgeladen.
 
-> Der Quellcode steht unter MIT-Lizenz. **Modellgewichte sind nicht im Repository enthalten und nicht MIT-lizenziert**; sie werden mit dem EXE-Installer verteilt, siehe [Releases](https://github.com/tuoerye/kore-live/releases). Modellgewichte unterliegen der Kore Community Model License 1.0 (für Privatpersonen kostenlos, gewerbliche Nutzung nur mit Genehmigung). Siehe [MODEL_LICENSE.md](MODEL_LICENSE.md).
+> Der Quellcode steht unter MIT-Lizenz. Modellgewichte unterliegen der Kore Community Model License 1.0 (für Privatpersonen kostenlos, gewerbliche Nutzung nur mit Genehmigung). Siehe [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## Screenshots
 
@@ -29,7 +29,7 @@ Die Oberfläche im hellen Design. Design und Oberflächensprache lassen sich in 
 - Verfügbare Modelle: **7stems** (Gesang, Bass, Schlagzeug, sonstige Instrumente, E-Gitarre, Akustikgitarre, Klavier) und **Erhu** (Erhu / Begleitung).
 - Der GPU-Modus nutzt die Modelle 7stems und Erhu. Der CPU-Modus nutzt die leichten begleitenden SCNet-Modelle für 7stems und Erhu; die Klangqualität ist etwas geringer und die Geschwindigkeit niedriger, daher empfiehlt die Einstellungsseite die GPU.
 - Oberfläche in 11 Sprachen, helles/dunkles Design (systemabhängig) und systemsprachige Oberfläche; beim ersten Start wird die Info-Seite geöffnet und Sie müssen das Kästchen zur Zustimmung zur Community-Modelllizenz ankreuzen, bevor das Hauptfenster geöffnet wird; die Modelllizenz ist in den Einstellungen einsehbar; Hinweise auf offizielle Website und mobile Apps am Ende der Einstellungen.
-- Dieses Repository enthält derzeit nur **Quellcode**. Der offizielle Installer mit den in die EXE eingebetteten Modellgewichten wird nach Abschluss des Trainings unter **Releases** veröffentlicht; Gewichte werden nicht separat verteilt.
+- Dieses Repository enthält den **Quellcode** und die Modellgewichte unter `models/`; der offizielle Installer mit den enthaltenen Gewichten ist unter **Releases** verfügbar.
 
 ## Systemanforderungen
 
@@ -47,13 +47,13 @@ Offizielle Website: <https://www.korepocket.com/> · Kontakt: <support@korepocke
 
 ## Aus dem Quellcode bauen
 
-Modellgewichte sind nicht im Repository. Besorgen Sie vor dem Bau die `.gguf`-Dateien gemäß der Lizenz und legen Sie sie in `models/` ab (Dateinamen, Größen und SHA-256 in [models/README.md](../models/README.md)). Build-Umgebung und Schritte: [windows/README.md](../windows/README.md).
+Stellen Sie vor dem Bau sicher, dass die `.gguf`-Dateien in `models/` enthalten sind (Dateinamen, Größen und SHA-256 in [models/README.md](../models/README.md)). Build-Umgebung und Schritte: [windows/README.md](../windows/README.md).
 
 ```powershell
 .\windows\publish.ps1
 ```
 
-Erfordert Visual Studio 2022+ (Desktop development with C++), CMake, .NET 8 SDK, Vulkan SDK und Inno Setup 6. Das Build-Skript lädt VB-CABLE, Eigen, OpenBLAS und weitere Abhängigkeiten von offiziellen Quellen herunter und prüft sie; Modelldateien müssen vorab bereitgestellt werden.
+Erfordert Visual Studio 2022+ (Desktop development with C++), CMake, .NET 8 SDK, Vulkan SDK und Inno Setup 6. Das Build-Skript lädt VB-CABLE, Eigen, OpenBLAS und weitere Abhängigkeiten von offiziellen Quellen herunter und prüft sie; der Build verwendet die im Repository enthaltenen Modelldateien.
 
 ## Lizenz und Grenzen
 
@@ -69,4 +69,4 @@ Modelllizenz und Codelizenz sind unabhängig; prüfen Sie vor einer kommerzielle
 
 - [Separatit](https://github.com/open-string/Separatit) (© 2026 Yihui Xiong, MIT) sowie die vorgelagerten Projekte [SubRoformer](https://github.com/ArchiMickey/SubRoformer), [ggml](https://github.com/ggml-org/ggml), [SCNet](https://github.com/starrytong/SCNet) und weitere Open-Source-Arbeiten.
 - VB-CABLE von [VB-Audio](https://vb-audio.com/).
-- Alle Modelle wurden von diesem Projekt selbst trainiert/angepasst; Trainingsdaten und Gewichte werden nicht mit dem Repository verteilt.
+- Alle Modelle wurden von diesem Projekt selbst trainiert/angepasst; die Gewichte werden mit dem Repository unter der Kore Community Model License 1.0 verteilt.

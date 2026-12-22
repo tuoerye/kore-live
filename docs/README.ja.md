@@ -4,7 +4,7 @@
 
 **曲を分けて聴く。** Kore Live は Windows 向けのローカル・リアルタイム音源分離デスクトップアプリです。再生中の曲を 7 つの楽器トラックに分け、フェーダー、ミュート、ソロで即座にリミックスできます。推論はすべて端末上で完結し、音声はアップロードされません。
 
-> ソースコードは MIT ライセンスです。**モデルの重みはこのリポジトリに含まれず、MIT ライセンスでもありません**。重みは EXE インストーラーとともに配布されます。[Releases](https://github.com/tuoerye/kore-live/releases) をご覧ください。モデルの重みには『Kore コミュニティモデルライセンス 1.0』（個人利用は無料、商用利用は許諾が必要）が適用されます。詳しくは [MODEL_LICENSE.md](MODEL_LICENSE.md) をご覧ください。
+> ソースコードは MIT ライセンスです。モデルの重みには『Kore コミュニティモデルライセンス 1.0』（個人利用は無料、商用利用は許諾が必要）が適用されます。詳しくは [MODEL_LICENSE.md](MODEL_LICENSE.md) をご覧ください。
 
 ## 画面プレビュー
 
@@ -29,7 +29,7 @@
 - 利用可能なモデル：**7stems**（ボーカル、ベース、ドラム、その他楽器、エレキギター、アコースティックギター、ピアノの 7 トラック）と **Erhu**（二胡／伴奏）。
 - GPU モードでは 7stems と Erhu モデルを実行します。CPU モードでは 7stems と Erhu 用の軽量な SCNet 付随モデルを実行し、音質はやや低く速度も遅いため、設定画面で GPU 優先を案内しています。
 - UI は 11 言語、ダーク／ライトテーマ（システム連動）、システム言語への追従に対応。初回起動時にはアプリ情報ページが開き、コミュニティモデルライセンスに同意するチェックを入れてからメイン画面へ進みます。設定画面からライセンスを閲覧できます。公式サイトおよびモバイルアプリへの案内を設定画面下部に搭載しています。
-- 本リポジトリは現在**ソースコード**のみです。モデルの重みを同梱した正式インストーラーは、モデル学習の完了後に本リポジトリの **Releases** で公開予定です。重みの単体配布は行いません。
+- 本リポジトリには**ソースコード**と `models/` 配下のモデルの重みが含まれます。モデルの重みを同梱した正式インストーラーは本リポジトリの **Releases** で公開済みです。
 
 ## 動作環境
 
@@ -47,13 +47,13 @@ GitHub Releases から `KoreLive-Windows-x64-Setup.exe` をダウンロードし
 
 ## ソースからビルド
 
-モデルの重みはリポジトリに含まれません。ビルド前に、ライセンスに従って `.gguf` ファイルを用意し `models/` に配置してください（ファイル名、サイズ、SHA-256 は [models/README.md](../models/README.md) を参照）。ビルド環境と手順は [windows/README.md](../windows/README.md) をご覧ください。
+ビルド前に、`models/` にリポジトリ同梱の `.gguf` ファイルがあることを確認してください（ファイル名、サイズ、SHA-256 は [models/README.md](../models/README.md) を参照）。ビルド環境と手順は [windows/README.md](../windows/README.md) をご覧ください。
 
 ```powershell
 .\windows\publish.ps1
 ```
 
-Visual Studio 2022 以降（Desktop development with C++）、CMake、.NET 8 SDK、Vulkan SDK、Inno Setup 6 が必要です。ビルドスクリプトは VB-CABLE、Eigen、OpenBLAS などの依存関係を公式配布元からダウンロードして検証します。モデルファイルは事前に用意してください。
+Visual Studio 2022 以降（Desktop development with C++）、CMake、.NET 8 SDK、Vulkan SDK、Inno Setup 6 が必要です。ビルドスクリプトは VB-CABLE、Eigen、OpenBLAS などの依存関係を公式配布元からダウンロードして検証します。ビルドにはリポジトリ同梱のモデルファイルをそのまま使用します。
 
 ## ライセンスと範囲
 
@@ -69,4 +69,4 @@ Visual Studio 2022 以降（Desktop development with C++）、CMake、.NET 8 SDK
 
 - [Separatit](https://github.com/open-string/Separatit)（© 2026 Yihui Xiong、MIT）および上流の [SubRoformer](https://github.com/ArchiMickey/SubRoformer)、[ggml](https://github.com/ggml-org/ggml)、[SCNet](https://github.com/starrytong/SCNet) などのオープンソース活動。
 - [VB-Audio](https://vb-audio.com/) の VB-CABLE。
-- すべてのモデルは本プロジェクトが自ら学習／適応したもので、学習データと重みはリポジトリに含まれません。
+- すべてのモデルは本プロジェクトが自ら学習／適応したもので、重みはリポジトリに含まれ、『Kore コミュニティモデルライセンス 1.0』に基づいて提供されます。

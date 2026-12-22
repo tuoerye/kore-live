@@ -4,7 +4,7 @@
 
 **Take a song apart.** Kore Live is a local, real-time music source separation desktop app for Windows. It splits the song that is playing into seven instrument stems, and you can remix them instantly with faders, mute and solo. All inference runs on your own machine; audio is never uploaded.
 
-> The source code is licensed under MIT. **Model weights are not included in this repository and are not MIT-licensed**; they are distributed with the EXE installer, see [Releases](https://github.com/tuoerye/kore-live/releases). Model weights are governed by the Kore Community Model License 1.0 (free for personal use; commercial use requires authorization). See [MODEL_LICENSE.md](MODEL_LICENSE.md).
+> The source code is licensed under MIT. Model weights are governed by the Kore Community Model License 1.0 (free for personal use; commercial use requires authorization). See [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## Screenshots
 
@@ -29,7 +29,7 @@ Light theme shown; the theme and interface language can both be changed in the a
 - Available models: **7stems** (vocals, bass, drums, other, electric guitar, acoustic guitar, piano) and **Erhu** (erhu / backing).
 - GPU mode runs the 7stems and Erhu models. CPU mode runs the lightweight SCNet companion models for 7stems and Erhu; audio quality is slightly lower and speed is slower, and Settings recommends GPU.
 - UI in 11 languages, dark/light theme (follow system), and follow-system language; the About page opens on first launch, and you must check the box to agree to the community model license before entering the main window; an in-app license viewer is available in Settings; links to the official website and mobile apps are at the bottom of Settings.
-- This repository currently holds **source code**. The official installer with model weights bundled inside the EXE will be published under **Releases** once model training is complete; weights are not distributed separately.
+- This repository includes the source code and the model weights under `models/`; the official installer with bundled weights is available under **Releases**.
 
 ## System requirements
 
@@ -47,13 +47,13 @@ Website: <https://www.korepocket.com/> · Contact: <support@korepocket.com>
 
 ## Build from source
 
-Model weights are not in the repository. Before building, obtain the `.gguf` files under the model license and place them in `models/` (file names, sizes and SHA-256 are listed in [models/README.md](../models/README.md)). Build environment and steps: [windows/README.md](../windows/README.md).
+Before building, note that the `.gguf` weights are included in `models/` (file names, sizes and SHA-256 are listed in [models/README.md](../models/README.md)). Build environment and steps: [windows/README.md](../windows/README.md).
 
 ```powershell
 .\windows\publish.ps1
 ```
 
-Requires Visual Studio 2022+ (Desktop development with C++), CMake, .NET 8 SDK, Vulkan SDK and Inno Setup 6. The build script downloads and verifies VB-CABLE, Eigen, OpenBLAS and other dependencies from official sources; model files must be provided beforehand.
+Requires Visual Studio 2022+ (Desktop development with C++), CMake, .NET 8 SDK, Vulkan SDK and Inno Setup 6. The build script downloads and verifies VB-CABLE, Eigen, OpenBLAS and other dependencies from official sources; the build uses the model files included in the repository.
 
 ## License and boundaries
 
@@ -69,4 +69,4 @@ The model license and the code license are independent; before using this projec
 
 - [Separatit](https://github.com/open-string/Separatit) (© 2026 Yihui Xiong, MIT) and its upstream projects [SubRoformer](https://github.com/ArchiMickey/SubRoformer), [ggml](https://github.com/ggml-org/ggml), [SCNet](https://github.com/starrytong/SCNet) and other open-source work.
 - VB-CABLE by [VB-Audio](https://vb-audio.com/).
-- All models were trained/adapted by this project; training data and weights are not distributed with the repository.
+- All models were trained/adapted by this project; weights are distributed with the repository under the Kore Community Model License 1.0.

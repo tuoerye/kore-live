@@ -4,7 +4,7 @@
 
 **노래를 트랙으로 나눠 듣기.** Kore Live는 Windows용 로컬 실시간 음원 분리 데스크톱 앱입니다. 재생 중인 곡을 7개 악기 트랙으로 분리하고 페이더, 음소거, 솔로로 즉시 리믹스할 수 있습니다. 모든 추론은 로컬에서 실행되며 오디오를 업로드하지 않습니다.
 
-> 소스 코드는 MIT 라이선스입니다. **모델 가중치는 이 저장소에 포함되지 않으며 MIT 라이선스가 아닙니다.** 모델 가중치는 EXE 설치 프로그램과 함께 배포되며 [Releases](https://github.com/tuoerye/kore-live/releases)에서 확인할 수 있습니다. 모델 가중치에는 「Kore 커뮤니티 모델 라이선스 1.0」(개인 무료, 상업적 사용은 허가 필요)이 적용됩니다. 자세한 내용은 [MODEL_LICENSE.md](MODEL_LICENSE.md)를 참고하세요.
+> 소스 코드는 MIT 라이선스입니다. 모델 가중치에는 「Kore 커뮤니티 모델 라이선스 1.0」(개인 무료, 상업적 사용은 허가 필요)이 적용됩니다. 자세한 내용은 [MODEL_LICENSE.md](MODEL_LICENSE.md)를 참고하세요.
 
 ## 화면 미리보기
 
@@ -29,7 +29,7 @@
 - 사용 가능한 모델: **7stems**(보컬, 베이스, 드럼, 기타 악기, 일렉트릭 기타, 어쿠스틱 기타, 피아노의 7트랙) 및 **Erhu**(얼후 / 반주).
 - GPU 모드에서는 7stems와 Erhu 모델을 실행합니다. CPU 모드에서는 7stems와 Erhu용 경량 SCNet 동반 모델을 실행하며, 음질이 약간 낮고 속도가 느려 설정 화면에서 GPU 사용을 권장합니다.
 - 11개 언어 UI, 다크/라이트 테마(시스템 연동), 시스템 언어 따르기 지원. 첫 실행 시 정보 페이지가 열리며, 커뮤니티 모델 라이선스에 동의하는 체크박스를 선택해야 메인 화면으로 들어갈 수 있고, 설정 화면에서 라이선스를 열람할 수 있으며, 공식 웹사이트와 모바일 앱 안내가 설정 화면 하단에 있습니다.
-- 이 저장소는 현재 **소스 코드**만 포함합니다. 모델 가중치가 내장된 공식 설치 프로그램은 모델 학습 완료 후 이 저장소의 **Releases**에 게시할 예정이며, 가중치를 따로 배포하지 않습니다.
+- 이 저장소에는 **소스 코드**와 `models/` 아래의 모델 가중치가 포함되어 있습니다. 모델 가중치가 내장된 공식 설치 프로그램은 이 저장소의 **Releases**에 게시되어 있습니다.
 
 ## 시스템 요구 사항
 
@@ -47,13 +47,13 @@ GitHub Releases에서 `KoreLive-Windows-x64-Setup.exe`를 다운로드하세요.
 
 ## 소스에서 빌드
 
-모델 가중치는 저장소에 없습니다. 빌드 전에 라이선스에 따라 `.gguf` 파일을 준비해 `models/`에 넣으세요(파일 이름, 크기, SHA-256은 [models/README.md](../models/README.md) 참고). 빌드 환경과 절차는 [windows/README.md](../windows/README.md)를 참고하세요.
+빌드 전에 `models/`에 저장소에 포함된 `.gguf` 파일이 있는지 확인하세요(파일 이름, 크기, SHA-256은 [models/README.md](../models/README.md) 참고). 빌드 환경과 절차는 [windows/README.md](../windows/README.md)를 참고하세요.
 
 ```powershell
 .\windows\publish.ps1
 ```
 
-Visual Studio 2022 이상(Desktop development with C++), CMake, .NET 8 SDK, Vulkan SDK, Inno Setup 6가 필요합니다. 빌드 스크립트는 VB-CABLE, Eigen, OpenBLAS 등 종속 항목을 공식 배포처에서 다운로드해 검증합니다. 모델 파일은 미리 준비해야 합니다.
+Visual Studio 2022 이상(Desktop development with C++), CMake, .NET 8 SDK, Vulkan SDK, Inno Setup 6가 필요합니다. 빌드 스크립트는 VB-CABLE, Eigen, OpenBLAS 등 종속 항목을 공식 배포처에서 다운로드해 검증합니다. 빌드에는 저장소에 포함된 모델 파일을 그대로 사용합니다.
 
 ## 라이선스와 범위
 
@@ -69,4 +69,4 @@ Visual Studio 2022 이상(Desktop development with C++), CMake, .NET 8 SDK, Vulk
 
 - [Separatit](https://github.com/open-string/Separatit)(© 2026 Yihui Xiong, MIT) 및 업스트림 [SubRoformer](https://github.com/ArchiMickey/SubRoformer), [ggml](https://github.com/ggml-org/ggml), [SCNet](https://github.com/starrytong/SCNet) 등의 오픈소스 작업.
 - [VB-Audio](https://vb-audio.com/)의 VB-CABLE.
-- 모든 모델은 이 프로젝트가 직접 학습/적응한 것이며, 학습 데이터와 가중치는 저장소에 포함되지 않습니다.
+- 모든 모델은 이 프로젝트가 직접 학습/적응한 것이며, 가중치는 저장소에 포함되어 「Kore 커뮤니티 모델 라이선스 1.0」에 따라 제공됩니다.

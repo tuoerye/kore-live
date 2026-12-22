@@ -157,3 +157,6 @@ Annexe A: Référence rapide des cas d'utilisation
 • Téléversement des poids du Modèle sur une bibliothèque publique de modèles, un stockage en ligne ou revente → Autorisation commerciale requise : interdit. Aucun utilisateur ne peut redistribuer
 • Entraînement de modèles concurrents avec le Modèle ou ses sorties → Autorisation commerciale requise : interdit. Tous les utilisateurs sont soumis à cette restriction
 • Utilisation personnelle dans le cadre d'un projet open source non commercial → Autorisation commerciale requise : non. La source doit être mentionnée ; revente et fourniture de services de séparation interdites
+
+———
+La version chinoise du présent Accord fait foi. Les traductions dans d'autres langues sont fournies uniquement pour faciliter la lecture ; en cas de divergence, la version chinoise prévaut.

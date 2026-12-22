@@ -32,12 +32,12 @@ internal sealed class ModelLicenseDialog : Window
     private bool atEnd;
     private bool syncingBar;
 
-    internal ModelLicenseDialog(MixerWindow owner, bool requireAcceptance)
+    internal ModelLicenseDialog(MixerWindow owner, bool requireAcceptance, Window? dialogOwner = null)
     {
         this.owner = owner;
         this.requireAcceptance = requireAcceptance;
         this.language = owner.LanguageCode;
-        Owner = owner;
+        Owner = dialogOwner ?? owner;
         Title = Text("license.title");
         // Never wider than the main mixer window.
         Width = Math.Min(600, owner.Width);

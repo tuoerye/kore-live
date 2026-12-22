@@ -157,3 +157,6 @@ Apéndice A: Referencia rápida de casos de uso
 • Cargar los pesos del modelo en repositorios públicos de modelos, servicios de almacenamiento en la nube o revenderlos → ¿Requiere autorización comercial?: Prohibido. Ningún usuario podrá redistribuirlos
 • Entrenar modelos competidores con los Modelos o sus resultados → ¿Requiere autorización comercial?: Prohibido. Todos los usuarios están sujetos a esta restricción
 • Uso personal en proyectos de código abierto no comerciales → ¿Requiere autorización comercial?: No. Debe indicarse la procedencia y no se permite revender ni prestar servicios de separación
+
+———
+Prevalece la versión en chino del presente Acuerdo. Las traducciones a otros idiomas se ofrecen únicamente para facilitar la lectura; en caso de discrepancia, prevalecerá la versión en chino.

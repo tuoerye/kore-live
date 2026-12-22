@@ -662,6 +662,94 @@
     </Setter.Value>
    </Setter>
   </Style>
+  <!-- First-run About consent: custom checkbox, license row and danger action. -->
+  <Style x:Key="ConsentCheck" TargetType="CheckBox">
+   <Setter Property="Cursor" Value="Hand" />
+   <Setter Property="Foreground" Value="{DynamicResource DlgText}" />
+   <Setter Property="FontSize" Value="11.6" />
+   <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+   <Setter Property="Template">
+    <Setter.Value>
+     <ControlTemplate TargetType="CheckBox">
+      <StackPanel Orientation="Horizontal" Background="Transparent" VerticalAlignment="Center">
+       <Border x:Name="Box" Width="16" Height="16" CornerRadius="5" BorderThickness="1.5"
+               BorderBrush="#5D5D5D" Background="#202020" VerticalAlignment="Center">
+        <Path x:Name="Tick" Data="M 2.4,5.4 L 4.4,7.4 L 7.8,3.6" Stretch="Uniform" Width="10" Height="10"
+              Stroke="#1B1510" StrokeThickness="2" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"
+              Opacity="0" HorizontalAlignment="Center" VerticalAlignment="Center" />
+       </Border>
+       <ContentPresenter Margin="8,0,0,0" VerticalAlignment="Center" />
+      </StackPanel>
+      <ControlTemplate.Triggers>
+       <Trigger Property="IsChecked" Value="True">
+        <Setter TargetName="Box" Property="Background" Value="{DynamicResource DlgWarm}" />
+        <Setter TargetName="Box" Property="BorderBrush" Value="{DynamicResource DlgWarm}" />
+        <Setter TargetName="Tick" Property="Opacity" Value="1" />
+       </Trigger>
+       <Trigger Property="IsMouseOver" Value="True">
+        <Setter TargetName="Box" Property="BorderBrush" Value="{DynamicResource DlgWarmSoft}" />
+       </Trigger>
+       <Trigger Property="IsKeyboardFocused" Value="True">
+        <Setter TargetName="Box" Property="BorderBrush" Value="{DynamicResource DlgWarmSoft}" />
+       </Trigger>
+       <Trigger Property="IsEnabled" Value="False">
+        <Setter Property="Opacity" Value="0.45" />
+       </Trigger>
+      </ControlTemplate.Triggers>
+     </ControlTemplate>
+    </Setter.Value>
+   </Setter>
+  </Style>
+  <Style x:Key="ConsentDocRow" TargetType="Button">
+   <Setter Property="Height" Value="51" />
+   <Setter Property="Cursor" Value="Hand" />
+   <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+   <Setter Property="Background" Value="Transparent" />
+   <Setter Property="Template">
+    <Setter.Value>
+     <ControlTemplate TargetType="Button">
+      <Grid x:Name="Root" Background="Transparent">
+       <Border x:Name="Face" CornerRadius="11" Background="{DynamicResource TileBg}"
+               BorderBrush="{DynamicResource DlgLine}" BorderThickness="1" />
+       <Border x:Name="Shade" CornerRadius="11" Background="{DynamicResource DlgHover}" Opacity="0" />
+       <ContentPresenter Margin="10,0" VerticalAlignment="Center" HorizontalAlignment="Stretch" />
+      </Grid>
+      <ControlTemplate.Triggers>
+       <Trigger Property="IsMouseOver" Value="True">
+        <Setter TargetName="Shade" Property="Opacity" Value="1" />
+        <Setter TargetName="Face" Property="BorderBrush" Value="{DynamicResource DlgWarmEdge}" />
+       </Trigger>
+       <Trigger Property="IsPressed" Value="True"><Setter TargetName="Root" Property="Opacity" Value="0.8" /></Trigger>
+      </ControlTemplate.Triggers>
+     </ControlTemplate>
+    </Setter.Value>
+   </Setter>
+  </Style>
+  <Style x:Key="DlgDanger" TargetType="Button">
+   <Setter Property="Height" Value="34" />
+   <Setter Property="Padding" Value="16,0" />
+   <Setter Property="FontSize" Value="12" />
+   <Setter Property="FontWeight" Value="SemiBold" />
+   <Setter Property="Cursor" Value="Hand" />
+   <Setter Property="Foreground" Value="{DynamicResource Record}" />
+   <Setter Property="Background" Value="{DynamicResource RecordFill}" />
+   <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+   <Setter Property="Template">
+    <Setter.Value>
+     <ControlTemplate TargetType="Button">
+      <Grid x:Name="Root" Background="Transparent">
+       <Border CornerRadius="17" Background="{TemplateBinding Background}"
+               BorderBrush="{DynamicResource Record}" BorderThickness="1" />
+       <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" Margin="{TemplateBinding Padding}" />
+      </Grid>
+      <ControlTemplate.Triggers>
+       <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Root" Property="Opacity" Value="0.88" /></Trigger>
+       <Trigger Property="IsPressed" Value="True"><Setter TargetName="Root" Property="Opacity" Value="0.68" /></Trigger>
+      </ControlTemplate.Triggers>
+     </ControlTemplate>
+    </Setter.Value>
+   </Setter>
+  </Style>
   <!-- About / model license redesign: ivory paper primary pill, ghost text action, glass row. -->
   <Style x:Key="PaperPill" TargetType="Button">
    <Setter Property="Height" Value="34" />
@@ -1107,6 +1195,5 @@
     Foreground="{DynamicResource Secondary}" />
   </DockPanel>
  </StackPanel>
- <Canvas x:Name="TourLayer" Visibility="Collapsed" ClipToBounds="True" />
  </Grid>
 </Window>

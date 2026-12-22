@@ -4,7 +4,7 @@
 
 **把歌拆開聽。** Kore Live 是面向 Windows 的本機即時音源分離桌面應用程式：把正在播放的歌曲拆成七軌樂器，用推桿、靜音和獨奏即時重混；所有推論都在本機完成，不上傳音訊。
 
-> 原始碼採用 MIT 授權；**模型權重不在倉庫內，且不採用 MIT**，隨 EXE 安裝包分發，請查閱 [Releases](https://github.com/tuoerye/kore-live/releases)。模型權重適用《Kore 社群模型授權協議 1.0》（個人免費、商業使用須授權），詳見 [MODEL_LICENSE.md](MODEL_LICENSE.md)。
+> 原始碼採用 MIT 授權；模型權重適用《Kore 社群模型授權協議 1.0》（個人免費、商業使用須授權），詳見 [MODEL_LICENSE.md](MODEL_LICENSE.md)。
 
 ## 介面預覽
 
@@ -29,7 +29,7 @@
 - 可分離模型：**7stems**（七軌：人聲、貝斯、鼓、其他樂器、電吉他、木吉他、鋼琴）與 **Erhu**（二胡 / 伴奏）。
 - GPU 模式執行 7stems 與 Erhu 模型；CPU 模式執行 7stems 與 Erhu 的輕量 SCNet 伴生模型，音質略低、速度較慢，設定頁會提示優先使用 GPU。
 - 介面支援 11 種語言、深色/淺色主題（跟隨系統）、跟隨系統語言；首次啟動會開啟關於頁，須勾選同意社群模型授權協議後進入主介面，設定頁內建模型授權查閱；官網與行動端 App 指引位於設定頁底部。
-- 本倉庫目前是**原始碼**倉庫；含模型權重的正式安裝包將在模型完成後發布於本倉庫 **Releases**，權重不單獨分發。
+- 本倉庫包含原始碼與 `models/` 目錄下的模型權重；含模型權重的正式安裝包已發布於本倉庫 **Releases**。
 
 ## 系統需求
 
@@ -47,13 +47,13 @@
 
 ## 從原始碼建置
 
-模型權重不在倉庫內。從原始碼建置前，需要依授權自行準備 `.gguf` 檔案放到 `models/`（檔案名稱、大小、SHA-256 見 [models/README.md](../models/README.md)）。建置環境與步驟見 [windows/README.md](../windows/README.md)。
+從原始碼建置前，請確認 `models/` 中已有倉庫附帶的 `.gguf` 權重（檔案名稱、大小、SHA-256 見 [models/README.md](../models/README.md)）。建置環境與步驟見 [windows/README.md](../windows/README.md)。
 
 ```powershell
 .\windows\publish.ps1
 ```
 
-需要 Visual Studio 2022+（Desktop development with C++）、CMake、.NET 8 SDK、Vulkan SDK、Inno Setup 6。建置腳本會從官方位址下載並校驗 VB-CABLE 壓縮檔、Eigen、OpenBLAS 等相依套件；模型檔案需預先自備。
+需要 Visual Studio 2022+（Desktop development with C++）、CMake、.NET 8 SDK、Vulkan SDK、Inno Setup 6。建置腳本會從官方位址下載並校驗 VB-CABLE 壓縮檔、Eigen、OpenBLAS 等相依套件；建置直接使用倉庫自帶的模型檔案。
 
 ## 授權與邊界
 
@@ -69,4 +69,4 @@
 
 - [Separatit](https://github.com/open-string/Separatit)（© 2026 Yihui Xiong，MIT）與其上游 [SubRoformer](https://github.com/ArchiMickey/SubRoformer)、[ggml](https://github.com/ggml-org/ggml)、[SCNet](https://github.com/starrytong/SCNet) 等開源工作。
 - [VB-Audio](https://vb-audio.com/) 的 VB-CABLE。
-- 所有模型為本專案自行訓練/適配，訓練資料與權重不隨倉庫分發。
+- 所有模型為本專案自行訓練/適配，權重隨倉庫分發並依《Kore 社群模型授權協議 1.0》授權。

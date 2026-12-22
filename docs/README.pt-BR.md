@@ -4,7 +4,7 @@
 
 **Separe a música para ouvir por partes.** Kore Live é um aplicativo de desktop para Windows de separação de fontes musicais local e em tempo real: divide a música em reprodução em sete faixas de instrumentos e permite remixá-las na hora com faders, mudo e solo. Toda a inferência roda na sua máquina; o áudio nunca é enviado para a nuvem.
 
-> O código-fonte usa a licença MIT. **Os pesos dos modelos não estão neste repositório e não são licenciados sob MIT**; eles são distribuídos com o instalador EXE, veja [Releases](https://github.com/tuoerye/kore-live/releases). Os pesos dos modelos seguem a Licença de Modelos Comunitários Kore 1.0 (gratuita para uso pessoal; uso comercial exige autorização). Veja [MODEL_LICENSE.md](MODEL_LICENSE.md).
+> O código-fonte usa a licença MIT. Os pesos dos modelos seguem a Licença de Modelos Comunitários Kore 1.0 (gratuita para uso pessoal; uso comercial exige autorização). Veja [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## Capturas de tela
 
@@ -29,7 +29,7 @@ Interface no tema claro. O tema e o idioma da interface podem ser alterados no a
 - Modelos disponíveis: **7stems** (vocal, baixo, bateria, outros instrumentos, guitarra elétrica, violão, piano) e **Erhu** (erhu / acompanhamento).
 - O modo GPU executa os modelos 7stems e Erhu. O modo CPU executa os modelos complementares leves SCNet para 7stems e Erhu; a qualidade é um pouco menor e a velocidade mais lenta, e as configurações recomendam usar a GPU.
 - Interface em 11 idiomas, tema claro/escuro (segue o sistema) e idioma que segue o sistema; a página Sobre abre na primeira execução e é preciso marcar a caixa para concordar com a licença comunitária dos modelos antes de entrar na janela principal; o visualizador de licenças fica nas configurações; links para o site oficial e aplicativos móveis no rodapé das configurações.
-- Este repositório contém atualmente apenas **código-fonte**. O instalador oficial com os pesos dos modelos embutidos no EXE será publicado em **Releases** após o término do treinamento; os pesos não são distribuídos separadamente.
+- Este repositório inclui o **código-fonte** e os pesos dos modelos em `models/`; o instalador oficial com os pesos incluídos está disponível em **Releases**.
 
 ## Requisitos do sistema
 
@@ -47,13 +47,13 @@ Site oficial: <https://www.korepocket.com/> · Contato: <support@korepocket.com>
 
 ## Compilar a partir do código-fonte
 
-Os pesos dos modelos não estão no repositório. Antes de compilar, obtenha os arquivos `.gguf` conforme a licença e coloque-os em `models/` (nomes, tamanhos e SHA-256 em [models/README.md](../models/README.md)). Ambiente e passos de compilação: [windows/README.md](../windows/README.md).
+Antes de compilar, verifique se os pesos `.gguf` estão incluídos em `models/` (nomes, tamanhos e SHA-256 em [models/README.md](../models/README.md)). Ambiente e passos de compilação: [windows/README.md](../windows/README.md).
 
 ```powershell
 .\windows\publish.ps1
 ```
 
-Requer Visual Studio 2022+ (Desktop development with C++), CMake, .NET 8 SDK, Vulkan SDK e Inno Setup 6. O script baixa e verifica VB-CABLE, Eigen, OpenBLAS e outras dependências das fontes oficiais; os arquivos de modelo precisam ser fornecidos antecipadamente.
+Requer Visual Studio 2022+ (Desktop development with C++), CMake, .NET 8 SDK, Vulkan SDK e Inno Setup 6. O script baixa e verifica VB-CABLE, Eigen, OpenBLAS e outras dependências das fontes oficiais; a compilação usa os arquivos de modelo incluídos no repositório.
 
 ## Licença e limites
 
@@ -69,4 +69,4 @@ A licença dos modelos e a licença do código são independentes; antes de usar
 
 - [Separatit](https://github.com/open-string/Separatit) (© 2026 Yihui Xiong, MIT) e seus projetos upstream [SubRoformer](https://github.com/ArchiMickey/SubRoformer), [ggml](https://github.com/ggml-org/ggml), [SCNet](https://github.com/starrytong/SCNet) e outros trabalhos de código aberto.
 - VB-CABLE da [VB-Audio](https://vb-audio.com/).
-- Todos os modelos foram treinados/adaptados por este projeto; dados de treinamento e pesos não são distribuídos com o repositório.
+- Todos os modelos foram treinados/adaptados por este projeto; os pesos são distribuídos com o repositório sob a Licença de Modelos Comunitários Kore 1.0.

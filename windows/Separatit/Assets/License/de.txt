@@ -157,3 +157,6 @@ Anhang A: Schnellübersicht der Anwendungsfälle
 • Hochladen von Modellgewichten in öffentliche Modellbibliotheken oder Cloud-Speicher oder Weiterverkauf → Gewerbliche Lizenz erforderlich: Verboten. Kein Nutzer darf weitervertreiben
 • Training konkurrierender Modelle mit dem Modell oder seinen Ausgaben → Gewerbliche Lizenz erforderlich: Verboten. Die Beschränkung gilt für alle Nutzer
 • Private Nutzung und Verwendung in Open-Source-Projekten zu nicht kommerziellen Zwecken → Gewerbliche Lizenz erforderlich: Nein. Quellenangabe erforderlich; Weiterverkauf oder Bereitstellung von Trennservices untersagt
+
+———
+Maßgeblich ist die chinesischsprachige Fassung dieses Abkommens. Übersetzungen in andere Sprachen dienen nur der Information; bei Abweichungen geht die chinesische Fassung vor.

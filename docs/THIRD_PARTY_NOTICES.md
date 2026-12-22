@@ -1,6 +1,6 @@
 # Third-party notices
 
-Kore Live 的应用程序源代码采用 [MIT License](../LICENSE)；引擎中包含的第三方组件和随安装包分发的第三方二进制按其各自许可证授权。模型权重适用单独的《Kore 社区模型许可协议 1.0》（见 [MODEL_LICENSE.md](MODEL_LICENSE.md)），不随本源码仓库分发。VB-CABLE 不存入源码仓库，只在官方安装包构建/分发时按 VB-Audio 的条款附带。
+Kore Live 的应用程序源代码采用 [MIT License](../LICENSE)；引擎中包含的第三方组件和随安装包分发的第三方二进制按其各自许可证授权。模型权重位于仓库 `models/` 目录，适用单独的《Kore 社区模型许可协议 1.0》（见 [MODEL_LICENSE.md](MODEL_LICENSE.md)）。VB-CABLE 不存入源码仓库，只在官方安装包构建/分发时按 VB-Audio 的条款附带。
 
 | 组件 | 位置 / 用途 | 许可证与声明 |
 | --- | --- | --- |

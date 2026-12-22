@@ -26,4 +26,4 @@ Windows 构建由 `windows/publish.ps1` 调用 `windows/native` 完成（Vulkan 
 
 ## 许可
 
-引擎源码整体按 MIT 许可；其中 ggml、SCNet 适配、VST3 头文件、SubRoformer 评测代码等第三方组件的版权与许可见仓库根目录 `THIRD_PARTY_NOTICES.md` 及各子目录内的 LICENSE 文件。模型权重另行适用《Kore 社区模型许可协议 1.0》，不随本仓库分发。
+引擎源码整体按 MIT 许可；其中 ggml、SCNet 适配、VST3 头文件、SubRoformer 评测代码等第三方组件的版权与许可见仓库根目录 `THIRD_PARTY_NOTICES.md` 及各子目录内的 LICENSE 文件。模型权重随本仓库 `models/` 分发，另行适用《Kore 社区模型许可协议 1.0》。

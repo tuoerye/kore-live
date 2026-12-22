@@ -1,6 +1,6 @@
 # Kore Live for Windows
 
-Windows x64 客户端（WPF / .NET 8），使用 WASAPI 采集、本地分离引擎（Vulkan GPU 或 CPU）和 NAudio 播放/路由。支持 7stems 七轨模型和 Erhu 二胡模型，模型权重按《Kore 社区模型许可协议 1.0》单独授权，不包含在本仓库中。
+Windows x64 客户端（WPF / .NET 8），使用 WASAPI 采集、本地分离引擎（Vulkan GPU 或 CPU）和 NAudio 播放/路由。支持 7stems 七轨模型和 Erhu 二胡模型，模型权重按《Kore 社区模型许可协议 1.0》单独授权，随本仓库 `models/` 分发。
 
 ## 目录
 
@@ -22,13 +22,14 @@ Windows x64 客户端（WPF / .NET 8），使用 WASAPI 采集、本地分离引
 - Inno Setup 6（将 `ISCC.exe` 加入 PATH，或通过 `INNO_SETUP_COMPILER` 指定）
 - Git（仅下载源码用）
 
-## 准备模型
+## 模型
 
-模型文件不随仓库分发。请先取得许可并准备以下文件放入仓库根目录的 `models/`：
+仓库的 `models/` 目录已包含以下 `.gguf` 权重文件（适用《Kore 社区模型许可协议 1.0》）：
 
 - `sprime7_350000_f16.gguf`
 - `scnet7_500000.gguf`
 - `erhu_v350000_f16.gguf`
+- `scnet_erhu_180000.gguf`
 
 `models/models.json` 已包含所需清单，无需改动（如果更换文件名需同步修改）。文件的大小与 SHA-256 见 [../models/README.md](../models/README.md)。
 

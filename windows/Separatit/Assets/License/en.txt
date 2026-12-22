@@ -157,3 +157,6 @@ Appendix A: Quick reference for use cases
 • Uploading model weights to public model repositories or cloud drives, or reselling them → Commercial authorization required: Prohibited. No user may redistribute
 • Using the Models or their Output to train competing models → Commercial authorization required: Prohibited. All users are subject to this restriction
 • Personal use in open-source non-commercial projects → Commercial authorization required: No. Source must be attributed; resale and separation services are not permitted
+
+———
+Governing language: the Chinese version of this Agreement shall prevail. Translations into other languages are provided for convenience only and, in case of any discrepancy, the Chinese version shall govern.

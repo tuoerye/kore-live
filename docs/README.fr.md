@@ -4,7 +4,7 @@
 
 **Séparez une chanson pour l'écouter autrement.** Kore Live est une application de bureau Windows de séparation de sources musicales locale et en temps réel : elle décompose la chanson en cours de lecture en sept pistes instrumentales, à remixer instantanément avec faders, mute et solo. Toute l'inférence s'exécute sur votre machine ; aucun audio n'est envoyé en ligne.
 
-> Le code source est sous licence MIT. **Les poids des modèles ne sont pas inclus dans ce dépôt et ne sont pas sous licence MIT** ; ils sont distribués avec l'installateur EXE, voir [Releases](https://github.com/tuoerye/kore-live/releases). Les poids des modèles relèvent de la Kore Community Model License 1.0 (gratuit pour un usage personnel, usage commercial soumis à autorisation). Voir [MODEL_LICENSE.md](MODEL_LICENSE.md).
+> Le code source est sous licence MIT. Les poids des modèles relèvent de la Kore Community Model License 1.0 (gratuit pour un usage personnel, usage commercial soumis à autorisation). Voir [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## Aperçus
 
@@ -29,7 +29,7 @@ Interface en thème clair. Le thème et la langue de l’interface peuvent être
 - Modèles disponibles : **7stems** (voix, basse, batterie, autres instruments, guitare électrique, guitare acoustique, piano) et **Erhu** (erhu / accompagnement).
 - Le mode GPU exécute les modèles 7stems et Erhu. Le mode CPU exécute les modèles complémentaires légers SCNet pour 7stems et Erhu ; la qualité est légèrement inférieure et la vitesse plus lente, et les paramètres recommandent d'utiliser le GPU.
 - Interface en 11 langues, thème clair/sombre (suit le système) et langue suivant le système ; la page À propos s'ouvre au premier lancement et vous devez cocher la case pour accepter la licence communautaire des modèles avant d'accéder à la fenêtre principale ; le lecteur de licence est disponible dans les paramètres ; liens vers le site officiel et les applications mobiles en bas des paramètres.
-- Ce dépôt contient actuellement le **code source**. L'installateur officiel avec les poids des modèles intégrés dans l'EXE sera publié dans **Releases** une fois l'entraînement terminé ; les poids ne sont pas distribués séparément.
+- Ce dépôt contient le **code source** et les poids des modèles dans `models/` ; l'installateur officiel avec les poids intégrés est disponible dans **Releases**.
 
 ## Configuration requise
 
@@ -47,13 +47,13 @@ Site officiel : <https://www.korepocket.com/> · Contact : <support@korepocket.c
 
 ## Compiler depuis les sources
 
-Les poids des modèles ne sont pas dans le dépôt. Avant de compiler, procurez-vous les fichiers `.gguf` conformément à la licence et placez-les dans `models/` (noms, tailles et SHA-256 dans [models/README.md](../models/README.md)). Environnement et étapes de compilation : [windows/README.md](../windows/README.md).
+Avant de compiler, vérifiez que les poids `.gguf` sont présents dans `models/` (noms, tailles et SHA-256 dans [models/README.md](../models/README.md)). Environnement et étapes de compilation : [windows/README.md](../windows/README.md).
 
 ```powershell
 .\windows\publish.ps1
 ```
 
-Nécessite Visual Studio 2022+ (Desktop development with C++), CMake, .NET 8 SDK, Vulkan SDK et Inno Setup 6. Le script télécharge et vérifie VB-CABLE, Eigen, OpenBLAS et d'autres dépendances depuis leurs sources officielles ; les fichiers de modèle doivent être fournis au préalable.
+Nécessite Visual Studio 2022+ (Desktop development with C++), CMake, .NET 8 SDK, Vulkan SDK et Inno Setup 6. Le script télécharge et vérifie VB-CABLE, Eigen, OpenBLAS et d'autres dépendances depuis leurs sources officielles ; la compilation utilise les fichiers de modèle inclus dans le dépôt.
 
 ## Licence et limites
 
@@ -69,4 +69,4 @@ La licence des modèles et celle du code sont indépendantes ; avant d'utiliser 
 
 - [Separatit](https://github.com/open-string/Separatit) (© 2026 Yihui Xiong, MIT) et ses projets amont [SubRoformer](https://github.com/ArchiMickey/SubRoformer), [ggml](https://github.com/ggml-org/ggml), [SCNet](https://github.com/starrytong/SCNet) et d'autres travaux open source.
 - VB-CABLE de [VB-Audio](https://vb-audio.com/).
-- Tous les modèles ont été entraînés/adaptés par ce projet ; les données d'entraînement et les poids ne sont pas distribués avec le dépôt.
+- Tous les modèles ont été entraînés/adaptés par ce projet ; les poids sont distribués avec le dépôt sous la Kore Community Model License 1.0.

@@ -157,3 +157,6 @@ Apêndice A: Referência rápida de casos de uso
 • Fazer upload dos pesos dos Modelos em repositórios públicos de modelos, serviços de armazenamento em nuvem ou revendê-los → Exige autorização comercial: Proibido. Nenhum usuário pode redistribuir
 • Treinar modelos concorrentes com os Modelos ou suas Saídas → Exige autorização comercial: Proibido. Restrição aplicável a todos os usuários
 • Uso pessoal em projeto de código aberto não comercial → Exige autorização comercial: Não. Exige indicação da fonte; não é permitido revender nem prestar serviços de separação
+
+———
+Prevalece a versão em chinês deste Contrato. As traduções para outros idiomas são fornecidas apenas para facilitar a leitura; em caso de divergência, prevalecerá a versão em chinês.
