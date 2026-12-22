@@ -40,7 +40,7 @@ Die Oberfläche im hellen Design. Design und Oberflächensprache lassen sich in 
 
 ## Download und Verwendung
 
-Laden Sie `KoreLive-Windows-x64-Setup.exe` von GitHub Releases herunter. Der Installer enthält die Laufzeitumgebung, eine Kopie des VB-CABLE-Treiberinstallers (wird nur installiert, wenn dieser virtuelle Audiotreiber fehlt) sowie lizenzierte Modellgewichte; beim ersten Start müssen Sie die Modelllizenz lesen und akzeptieren. Weitere mobile Instrumententrennung finden Sie auf unserer offiziellen Website.
+Laden Sie `KoreLive-Windows-x64-Setup.exe` von GitHub Releases herunter. Der Installer enthält die Laufzeitumgebung, eine Kopie des VB-CABLE-Treiberinstallers (wird nur installiert, wenn dieser virtuelle Audiotreiber fehlt) sowie lizenzierte Modellgewichte; beim ersten Start müssen Sie die Modelllizenz lesen und akzeptieren. Weitere mobile Instrumententrennung (Gesang, Gitarre, Bass, Schlagzeug, Klavier, Dizi, Erhu, Guzheng, Guqin, Pipa, Hulusi, Suona, Xiao, Yangqin, Saxofon, Akkordeon, Klarinette, Handpan, Mundharmonika, Harfe, Trompete, Flöte) finden Sie auf unserer offiziellen Website.
 
 Offizielle Website: <https://www.korepocket.com/> · Kontakt: <support@korepocket.com>
 
