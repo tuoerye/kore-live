@@ -28,7 +28,7 @@ Die Oberfläche im hellen Design. Design und Oberflächensprache lassen sich in 
 - Windows x64 (Windows 10 1809 oder neuer / Windows 11), WPF (.NET 8) + lokale native Inferenz-Engine (GPU über Vulkan / CPU).
 - Verfügbare Modelle: **7stems** (Gesang, Bass, Schlagzeug, sonstige Instrumente, E-Gitarre, Akustikgitarre, Klavier) und **Erhu** (Erhu / Begleitung).
 - Der GPU-Modus nutzt die Modelle 7stems und Erhu. Der CPU-Modus nutzt die leichten begleitenden SCNet-Modelle für 7stems und Erhu; die Klangqualität ist etwas geringer und die Geschwindigkeit niedriger, daher empfiehlt die Einstellungsseite die GPU.
-- Oberfläche in 11 Sprachen, helles/dunkles Design (systemabhängig) und systemsprachige Oberfläche; beim ersten Start wird die Info-Seite geöffnet und die Modelllizenz ist in den Einstellungen einsehbar; Hinweise auf offizielle Website und mobile Apps am Ende der Einstellungen.
+- Oberfläche in 11 Sprachen, helles/dunkles Design (systemabhängig) und systemsprachige Oberfläche; beim ersten Start wird die Info-Seite geöffnet und Sie müssen das Kästchen zur Zustimmung zur Community-Modelllizenz ankreuzen, bevor das Hauptfenster geöffnet wird; die Modelllizenz ist in den Einstellungen einsehbar; Hinweise auf offizielle Website und mobile Apps am Ende der Einstellungen.
 - Dieses Repository enthält derzeit nur **Quellcode**. Der offizielle Installer mit den in die EXE eingebetteten Modellgewichten wird nach Abschluss des Trainings unter **Releases** veröffentlicht; Gewichte werden nicht separat verteilt.
 
 ## Systemanforderungen
@@ -41,7 +41,7 @@ Die Oberfläche im hellen Design. Design und Oberflächensprache lassen sich in 
 
 ## Download und Verwendung
 
-Laden Sie `KoreLive-Windows-x64-Setup.exe` von GitHub Releases herunter. Der Installer enthält die Laufzeitumgebung, eine Kopie des VB-CABLE-Treiberinstallers (wird nur installiert, wenn dieser virtuelle Audiotreiber fehlt) sowie lizenzierte Modellgewichte. Weitere mobile Instrumententrennung (Gesang, Gitarre, Bass, Schlagzeug, Klavier, Dizi, Erhu, Guzheng, Guqin, Pipa, Hulusi, Suona, Xiao, Yangqin, Saxofon, Akkordeon, Klarinette, Handpan, Mundharmonika, Harfe, Trompete, Flöte) finden Sie auf unserer offiziellen Website.
+Laden Sie `KoreLive-Windows-x64-Setup.exe` von GitHub Releases herunter. Der Installer enthält die Laufzeitumgebung, eine Kopie des VB-CABLE-Treiberinstallers (wird nur installiert, wenn dieser virtuelle Audiotreiber fehlt) sowie lizenzierte Modellgewichte. Beim ersten Start lesen Sie die Community-Modelllizenz auf der Info-Seite und kreuzen zur Zustimmung das Kästchen an, um fortzufahren. Weitere mobile Instrumententrennung (Gesang, Gitarre, Bass, Schlagzeug, Klavier, Dizi, Erhu, Guzheng, Guqin, Pipa, Hulusi, Suona, Xiao, Yangqin, Saxofon, Akkordeon, Klarinette, Handpan, Mundharmonika, Harfe, Trompete, Flöte) finden Sie auf unserer offiziellen Website.
 
 Offizielle Website: <https://www.korepocket.com/> · Kontakt: <support@korepocket.com>
 

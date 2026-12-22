@@ -28,7 +28,7 @@ Light theme shown; the theme and interface language can both be changed in the a
 - Windows x64 (Windows 10 1809+ / Windows 11), WPF (.NET 8) + native local inference engine (Vulkan GPU / CPU).
 - Available models: **7stems** (vocals, bass, drums, other, electric guitar, acoustic guitar, piano) and **Erhu** (erhu / backing).
 - GPU mode runs the 7stems and Erhu models. CPU mode runs the lightweight SCNet companion models for 7stems and Erhu; audio quality is slightly lower and speed is slower, and Settings recommends GPU.
-- UI in 11 languages, dark/light theme (follow system), and follow-system language; the About page opens on first launch, and an in-app license viewer is available in Settings; links to the official website and mobile apps are at the bottom of Settings.
+- UI in 11 languages, dark/light theme (follow system), and follow-system language; the About page opens on first launch, and you must check the box to agree to the community model license before entering the main window; an in-app license viewer is available in Settings; links to the official website and mobile apps are at the bottom of Settings.
 - This repository currently holds **source code**. The official installer with model weights bundled inside the EXE will be published under **Releases** once model training is complete; weights are not distributed separately.
 
 ## System requirements
@@ -41,7 +41,7 @@ Light theme shown; the theme and interface language can both be changed in the a
 
 ## Download and use
 
-Download `KoreLive-Windows-x64-Setup.exe` from GitHub Releases. The installer bundles the runtime, a copy of the VB-CABLE driver installer (installed only when that virtual audio driver is missing) and licensed model weights. More mobile instrument separation is available (vocals, guitar, bass, drums, piano, dizi, erhu, guzheng, guqin, pipa, hulusi, suona, xiao, yangqin, saxophone, accordion, clarinet, handpan, harmonica, harp, trumpet, flute); visit our official website.
+Download `KoreLive-Windows-x64-Setup.exe` from GitHub Releases. The installer bundles the runtime, a copy of the VB-CABLE driver installer (installed only when that virtual audio driver is missing) and licensed model weights. On first launch, read and check the box to agree to the community model license on the About page to continue. More mobile instrument separation is available (vocals, guitar, bass, drums, piano, dizi, erhu, guzheng, guqin, pipa, hulusi, suona, xiao, yangqin, saxophone, accordion, clarinet, handpan, harmonica, harp, trumpet, flute); visit our official website.
 
 Website: <https://www.korepocket.com/> · Contact: <support@korepocket.com>
 
