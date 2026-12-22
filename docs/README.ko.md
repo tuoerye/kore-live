@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | Windows 10 1809+ / 11 · x64 | **7stems**(7트랙) · **Erhu**(얼후 / 반주) | 기기 내 추론 · Vulkan GPU 또는 CPU · 오디오 업로드 없음 | 코드 MIT · 모델 가중치 커뮤니티 모델 라이선스 1.0 |
 
-에이전트 가이드 [AGENTS.md](../AGENTS.md) · 기계 판독 요약 [llms.txt](../llms.txt) · 모델 목록 [models/models.json](../models/models.json) · 가중치 및 체크섬 [models/README.md](../models/README.md) · 소스에서 빌드 [windows/README.md](../windows/README.md) · 모델 라이선스 [MODEL_LICENSE.md](MODEL_LICENSE.md)
+에이전트 가이드 [AGENTS.md](../AGENTS.md) · 기계 판독 요약 [llms.txt](../llms.txt) · 모델 목록 [models/models.json](../models/models.json) · 가중치 및 체크섬 [models/README.md](../models/README.md) · 소스에서 빌드 [windows/README.md](../windows/README.md) · 모델 라이선스 [MODEL_LICENSE.md](MODEL_LICENSE.md) · 로컬 CLI / MCP [mcp-server.md](mcp-server.md)
 
 > 소스 코드는 MIT 라이선스입니다. 모델 가중치에는 「Kore 커뮤니티 모델 라이선스 1.0」(개인 무료, 상업적 사용은 허가 필요)이 적용됩니다. 자세한 내용은 [MODEL_LICENSE.md](MODEL_LICENSE.md)를 참고하세요.
 

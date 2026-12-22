@@ -32,7 +32,8 @@ Root files and the directories above remain available. For model metadata withou
 | `windows/native/` | Windows native bridge (`separatit_native.dll`); CMake project |
 | `engine/` | Native streaming inference engine (ggml / SubRoformer / SCNet C ABI); entry point `engine/include/srf_stream.h` |
 | `models/` | `models.json` manifest, four GGUF weights, checksums and model README |
-| `docs/` | 11-language READMEs, `MODEL_LICENSE.md`, `THIRD_PARTY_NOTICES.md`, screenshots and logo |
+| `tools/` | Headless CLI and zero-dependency stdio MCP server (`kore_core.py`, `kore_cli.py`, `kore_mcp.py`) |
+| `docs/` | 11-language READMEs, `MODEL_LICENSE.md`, `THIRD_PARTY_NOTICES.md`, `mcp-server.md`, screenshots and logo |
 | `licenses/models/` | Community Model License 1.0 texts (Chinese is authoritative); third-party notices under `windows/licenses/` |
 | `windows/KoreLive.iss`, `windows/publish.ps1` | Inno Setup script and build/packaging entry point |
 
@@ -65,6 +66,14 @@ See `windows/README.md` for full prerequisites (Visual Studio 2022+ C++ workload
 dotnet build .\windows\Separatit\Separatit.csproj -c Release -p:SeparatitNativeDll="C:\Path\To\separatit_native.dll"
 ```
 
+Python CLI/MCP helpers (no third-party dependencies):
+
+```bat
+python -m py_compile tools\kore_core.py tools\kore_cli.py tools\kore_mcp.py tools\discovery_metrics.py
+python tools\kore_cli.py models
+python tools\kore_cli.py model-info Erhu
+```
+
 On a non-Windows host the WPF app and installer cannot be built or verified. Do not claim a runtime/UI check succeeded unless it was actually run on Windows. Keep build artifacts (`bin/`, `obj/`, `build/`, `dist/`) out of commits.
 
 ## Editing rules
@@ -75,6 +84,7 @@ On a non-Windows host the WPF app and installer cannot be built or verified. Do 
 - If models are added, renamed or replaced, update `models/models.json`, `models/README.md`, `models/SHA256SUMS.txt`, `llms.txt`, and the release checksums together.
 - Do not add unrelated binaries or personal paths. `.gguf` files are intentionally tracked in this repository; do not migrate to Git LFS without maintainer approval.
 - Keep `AGENTS.md`, `llms.txt`, `models/SHA256SUMS.txt` and release metadata in sync when facts, version, model set or download links change.
+- Keep the CLI/MCP tool names, `docs/mcp-server.md`, `llms.txt` and the mandatory model-license acceptance gate (`accept_model_license`) in sync when separation behavior or license terms change.
 
 ## Release metadata
 

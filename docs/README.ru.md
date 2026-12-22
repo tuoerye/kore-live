@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | Windows 10 1809+ / 11 · x64 | **7stems** (7 дорожек) · **Erhu** (эрху / аккомпанемент) | Локальный вывод · Vulkan GPU или CPU · аудио не загружается | Код MIT · веса по общественной лицензии моделей 1.0 |
 
-Руководство для агентов [AGENTS.md](../AGENTS.md) · Машиночитаемая сводка [llms.txt](../llms.txt) · Список моделей [models/models.json](../models/models.json) · Веса и контрольные суммы [models/README.md](../models/README.md) · Сборка из исходников [windows/README.md](../windows/README.md) · Лицензия моделей [MODEL_LICENSE.md](MODEL_LICENSE.md)
+Руководство для агентов [AGENTS.md](../AGENTS.md) · Машиночитаемая сводка [llms.txt](../llms.txt) · Список моделей [models/models.json](../models/models.json) · Веса и контрольные суммы [models/README.md](../models/README.md) · Сборка из исходников [windows/README.md](../windows/README.md) · Лицензия моделей [MODEL_LICENSE.md](MODEL_LICENSE.md) · Локальные CLI / MCP [mcp-server.md](mcp-server.md)
 
 > Исходный код распространяется по лицензии MIT. На веса моделей действует лицензия Kore Community Model License 1.0 (бесплатно для личного использования, коммерческое использование требует разрешения). См. [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
