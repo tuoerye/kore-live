@@ -1,8 +1,6 @@
-# 模型权重（不随源码仓库分发）
+# 模型权重
 
-本目录在源码仓库中只保留 `models.json` 清单。`.gguf` 权重文件适用《Kore 社区模型许可协议 1.0》（见 `../docs/MODEL_LICENSE.md`），不包含在 Git 仓库中；正式安装包会把获授权的权重直接打入 EXE。
-
-从源码构建或本地运行需要自备合法权重，并放到本目录：
+本目录包含 `models.json` 清单与以下 `.gguf` 权重文件。`.gguf` 权重适用《Kore 社区模型许可协议 1.0》（见 `../docs/MODEL_LICENSE.md` 与 `../licenses/models/zh-Hans.txt`），不是 MIT 开源内容；官方安装包也会将这些权重直接打入 EXE。
 
 | 文件 | 作用 | 大小（字节） | SHA-256 |
 | --- | --- | ---: | --- |
@@ -14,5 +12,5 @@
 说明：
 
 - `models.json` 中 7stems 与 Erhu 条目的 `cpuFile` 分别指向隐藏的 SCNet 伴生权重；它们不会作为单独模型出现在模型列表里，只在对应模型 + CPU 模式时使用。
-- 模型文件不是 MIT 开源内容；请先阅读并同意 `../docs/MODEL_LICENSE.md` 与 `../licenses/models/zh-Hans.txt`。
+- 模型文件不是 MIT 开源内容；使用前请阅读并同意 `../docs/MODEL_LICENSE.md` 与 `../licenses/models/zh-Hans.txt`。
 - 修改模型文件名时须同步更新 `models.json`；文件名不同也会被自动发现为单乐器模型，但轨道布局可能不符。
