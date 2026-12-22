@@ -34,9 +34,10 @@
 ## 系统要求
 
 - Windows 10 1809（build 17763）或更高 / Windows 11，x64。
-- 通过 Vulkan 使用 GPU 时，需要安装显卡厂商驱动；高质量 7stems 与 Erhu 模型面向支持 Vulkan 的独立显卡。
-- CPU 模式不要求独显，但需要较新的多核 x64 CPU；当前七轨 CPU 模型仅在 CPU 模式下替代 7stems。
-- 内存：建议 8 GB 以上；实际可用性取决于显卡/驱动与所选模型。
+- 处理器需支持 AVX2 与 FMA 指令集。
+- GPU 模式：支持 Vulkan 的独立显卡及最新显卡驱动；高质量 7stems 与 Erhu 模型在 GPU 模式下运行。
+- CPU 模式最低：8 核 16 线程级别及以上的较新 x64 处理器（Intel Core i7-12700 / AMD Ryzen 7 5800X 或更高；笔记本对应 Intel Core i7-12700H / AMD Ryzen 7 6800H 或更高）。老款双核、四核或低电压笔记本不满足 CPU 模式的实时要求，请改用带 Vulkan 独立显卡的设备。
+- 内存：最低 8 GB，建议 16 GB；实际可用性取决于显卡/驱动与所选模型。
 
 ## 下载与使用
 

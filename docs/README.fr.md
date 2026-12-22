@@ -34,9 +34,10 @@ Interface en thème clair. Le thème et la langue de l’interface peuvent être
 ## Configuration requise
 
 - Windows 10 1809 (build 17763) ou ultérieur / Windows 11, x64.
-- L'utilisation du GPU via Vulkan nécessite le pilote du fabricant de la carte graphique ; les modèles 7stems et Erhu de haute qualité visent les GPU dédiés compatibles Vulkan.
-- Le mode CPU ne nécessite pas de GPU dédié, mais un processeur x64 multicœur assez récent ; le modèle CPU à sept pistes ne remplace 7stems qu'en mode CPU.
-- Mémoire : 8 Go ou plus recommandés ; le fonctionnement réel dépend du GPU/pilote et du modèle choisi.
+- Nécessite un processeur x64 prenant en charge AVX2 et FMA.
+- Mode GPU : carte graphique dédiée compatible Vulkan et pilotes à jour ; les modèles 7stems et Erhu de haute qualité fonctionnent en mode GPU.
+- Minimum pour le mode CPU : un processeur x64 récent de classe 8 cœurs / 16 threads ou supérieur (Intel Core i7-12700 / AMD Ryzen 7 5800X ou plus ; ordinateurs portables : Intel Core i7-12700H / AMD Ryzen 7 6800H ou plus). Les anciens ordinateurs portables double cœur, quatre cœurs ou basse consommation ne respectent pas les exigences temps réel du mode CPU ; utilisez plutôt un appareil doté d'un GPU dédié compatible Vulkan.
+- Mémoire : 8 Go minimum, 16 Go recommandés ; le fonctionnement réel dépend du GPU/pilote et du modèle choisi.
 
 ## Téléchargement et utilisation
 

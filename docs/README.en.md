@@ -34,9 +34,10 @@ Light theme shown; the theme and interface language can both be changed in the a
 ## System requirements
 
 - Windows 10 1809 (build 17763) or later / Windows 11, x64.
-- Using the GPU through Vulkan requires the graphics card vendor's driver; the high-quality 7stems and Erhu models target discrete Vulkan-capable GPUs.
-- CPU mode does not require a discrete GPU, but needs a reasonably recent multi-core x64 CPU; the current seven-stem CPU model replaces 7stems only in CPU mode.
-- Memory: 8 GB or more recommended; actual usability depends on your GPU/driver and the selected model.
+- Requires an x64 processor with AVX2 and FMA support.
+- GPU mode: a discrete Vulkan-capable graphics card with current vendor drivers; the high-quality 7stems and Erhu models run in GPU mode.
+- CPU mode minimum: a recent 8-core/16-thread-class x64 processor (Intel Core i7-12700 / AMD Ryzen 7 5800X or higher; laptops: Intel Core i7-12700H / AMD Ryzen 7 6800H or higher). Older dual-core, quad-core or low-power laptops do not meet the real-time requirement for CPU mode; use a device with a Vulkan-capable discrete GPU instead.
+- Memory: 8 GB minimum, 16 GB recommended; actual usability depends on your GPU/driver and the selected model.
 
 ## Download and use
 

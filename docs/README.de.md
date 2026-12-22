@@ -34,9 +34,10 @@ Die Oberfläche im hellen Design. Design und Oberflächensprache lassen sich in 
 ## Systemanforderungen
 
 - Windows 10 1809 (Build 17763) oder neuer / Windows 11, x64.
-- Für die GPU-Nutzung über Vulkan wird der Treiber des Grafikkartenherstellers benötigt; die hochwertigen Modelle 7stems und Erhu sind für diskrete Vulkan-fähige GPUs gedacht.
-- Der CPU-Modus benötigt keine diskrete GPU, aber eine einigermaßen aktuelle Mehrkern-x64-CPU; das aktuelle CPU-Modell mit sieben Spuren ersetzt 7stems nur im CPU-Modus.
-- Arbeitsspeicher: mindestens 8 GB empfohlen; die tatsächliche Nutzbarkeit hängt von GPU/Treiber und dem gewählten Modell ab.
+- Erfordert einen x64-Prozessor mit AVX2- und FMA-Unterstützung.
+- GPU-Modus: diskrete Vulkan-fähige Grafikkarte mit aktuellem Herstellertreiber; die hochwertigen Modelle 7stems und Erhu laufen im GPU-Modus.
+- Mindestens für den CPU-Modus: ein neuerer x64-Prozessor der Klasse 8 Kerne / 16 Threads oder höher (Intel Core i7-12700 / AMD Ryzen 7 5800X oder besser; Notebooks: Intel Core i7-12700H / AMD Ryzen 7 6800H oder besser). Ältere Dual-Core-, Quad-Core- oder stromsparende Notebooks erfüllen die Echtzeitanforderungen des CPU-Modus nicht; verwenden Sie stattdessen ein Gerät mit diskreter Vulkan-fähiger GPU.
+- Arbeitsspeicher: mindestens 8 GB, 16 GB empfohlen; die tatsächliche Nutzbarkeit hängt von GPU/Treiber und dem gewählten Modell ab.
 
 ## Download und Verwendung
 
