@@ -40,7 +40,7 @@
 
 ## 다운로드 및 사용
 
-공식 설치 프로그램이 게시되면 GitHub Releases에서 `KoreLive-Windows-x64-Setup.exe`를 다운로드하세요. 설치 프로그램에는 런타임, VB-CABLE 드라이버 설치 사본(해당 가상 오디오 드라이버가 없을 때만 설치), 라이선스가 허여된 모델 가중치가 포함됩니다. 첫 실행 시 모델 라이선스를 읽고 동의해야 합니다. UI, 바로 가기, 기본 실행 파일 이름은 모두 Kore Live(`Kore Live.exe`)입니다.
+공식 설치 프로그램이 게시되면 GitHub Releases에서 `KoreLive-Windows-x64-Setup.exe`를 다운로드하세요. 설치 프로그램에는 런타임, VB-CABLE 드라이버 설치 사본(해당 가상 오디오 드라이버가 없을 때만 설치), 라이선스가 허여된 모델 가중치가 포함됩니다. 첫 실행 시 모델 라이선스를 읽고 동의해야 합니다. 더 많은 모바일 악기 분리는 공식 웹사이트에서 이용할 수 있습니다.
 
 공식 웹사이트: <https://www.korepocket.com/> · 문의: <support@korepocket.com>
 

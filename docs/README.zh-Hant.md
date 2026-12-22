@@ -40,7 +40,7 @@
 
 ## 下載與使用
 
-正式安裝包發布後，從 GitHub Releases 下載 `KoreLive-Windows-x64-Setup.exe`。安裝包已內建執行階段、虛擬音效卡驅動的安裝副本（僅在系統缺少該驅動時安裝）與獲授權的模型權重；首次啟動需閱讀並同意模型授權。軟體介面、捷徑和主程式檔案名稱均為 Kore Live（`Kore Live.exe`）。
+正式安裝包發布後，從 GitHub Releases 下載 `KoreLive-Windows-x64-Setup.exe`。安裝包已內建執行階段、虛擬音效卡驅動的安裝副本（僅在系統缺少該驅動時安裝）與獲授權的模型權重；首次啟動需閱讀並同意模型授權。更多行動裝置樂器分離，可訪問官網獲取。
 
 官網：<https://www.korepocket.com/> · 聯絡：<support@korepocket.com>
 

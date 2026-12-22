@@ -40,7 +40,7 @@ Interfaz en tema claro. El tema y el idioma de la interfaz se pueden cambiar en 
 
 ## Descarga y uso
 
-Cuando se publique el instalador oficial, descarga `KoreLive-Windows-x64-Setup.exe` desde GitHub Releases. El instalador incluye el entorno de ejecución, una copia del instalador del controlador VB-CABLE (solo se instala si falta ese controlador de audio virtual) y los pesos de los modelos con licencia; en el primer inicio debes leer y aceptar la licencia del modelo. La interfaz, los accesos directos y el ejecutable principal se llaman Kore Live (`Kore Live.exe`).
+Cuando se publique el instalador oficial, descarga `KoreLive-Windows-x64-Setup.exe` desde GitHub Releases. El instalador incluye el entorno de ejecución, una copia del instalador del controlador VB-CABLE (solo se instala si falta ese controlador de audio virtual) y los pesos de los modelos con licencia; en el primer inicio debes leer y aceptar la licencia del modelo. Puedes encontrar más separación de instrumentos para móvil en nuestro sitio web oficial.
 
 Sitio oficial: <https://www.korepocket.com/> · Contacto: <support@korepocket.com>
 
