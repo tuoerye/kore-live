@@ -47,7 +47,7 @@ python tools\discovery_metrics.py > agent-discovery-YYYY-MM.json
 
 | 月份 | Stars | Forks | 14 天 Views(unique) | 14 天 Clones(unique) | Release 下载合计 | 提及仓库的模型数(满分 6) | Top referrer | 异常/行动项 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| 2026-12（基线） |  |  |  |  |  |  |  |  |
+| 2026-12（基线，12-23） | 1 | 0 | 未采集（Traffic 令牌 403） | 未采集（Traffic 令牌 403） | 1（安装包 1，SHA256SUMS 0） | 未测 | 未采集 | 首次记录；Traffic 需手动从 Insights 读取 |
 
 ## 五、异常处理
 
