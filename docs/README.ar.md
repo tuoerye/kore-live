@@ -10,6 +10,8 @@
 | --- | --- | --- | --- |
 | Windows 10 1809+ / 11 · x64 | **7stems** (7 مسارات) · **Erhu** (الإرهو / المصاحبة) | استدلال محلي · GPU عبر Vulkan أو CPU · لا يُرفع الصوت | الكود MIT · الأوزان بموجب ترخيص النماذج المجتمعية 1.0 |
 
+زمن الاستجابة المقاس (Core Ultra 7 265K + RTX 4070 SUPER): زمن استجابة الإخراج في وضع GPU نحو 0.34 ثانية (p95 لكل خطوة نحو 36–49 ملّي ثانية)، وفي وضع CPU نحو 1.47–1.54 ثانية (p95 لكل خطوة نحو 0.41–0.47 ثانية). يحافظ الوضعان على سرعة 1.0x في الزمن الحقيقي؛ راجع [الأداء المقاس](performance.md).
+
 دليل الوكلاء [AGENTS.md](../AGENTS.md) · ملخص قابل للقراءة آليًا [llms.txt](../llms.txt) · قائمة النماذج [models/models.json](../models/models.json) · الأوزان ومجاميع التحقق [models/README.md](../models/README.md) · البناء من المصدر [windows/README.md](../windows/README.md) · ترخيص النماذج [MODEL_LICENSE.md](MODEL_LICENSE.md) · CLI / MCP محلي [mcp-server.md](mcp-server.md)
 
 > يُرخَّص الكود المصدري بموجب MIT. تخضع أوزان النماذج لترخيص نماذج Kore المجتمعية 1.0 (مجاني للاستخدام الشخصي، والاستخدام التجاري يتطلب إذنًا). راجع [MODEL_LICENSE.md](MODEL_LICENSE.md).

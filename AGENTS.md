@@ -52,6 +52,7 @@ Keep these facts identical across README, docs, `llms.txt`, release notes and UI
 - First launch: opens the About page; the user must tick the consent checkbox for the Kore Community Model License 1.0 before entering the main window. Later launches open the main window. The license is always available in Settings.
 - CPU minimum: recent x64 CPU with AVX2 and FMA, 8 cores / 16 threads class or higher (for example Intel Core i7-12700 / AMD Ryzen 7 5800X or newer). Memory: 8 GB minimum, 16 GB recommended.
 - Offline privacy: no audio upload and no cloud separation service.
+- Measured latency (Core Ultra 7 265K + RTX 4070 SUPER; see `docs/performance.md`): GPU output latency about 337 ms (per-step p95 about 36–49 ms, 80 ms step budget); CPU output latency about 1.47–1.54 s (per-step p95 about 0.41–0.47 s, 683 ms step budget). Report these as measured values on that hardware, not universal guarantees.
 - Release assets: installer bundles the .NET runtime, a copy of the VB-CABLE driver installer (installed only when missing) and licensed model weights.
 
 ## Build and checks
@@ -84,6 +85,7 @@ On a non-Windows host the WPF app and installer cannot be built or verified. Do 
 - If models are added, renamed or replaced, update `models/models.json`, `models/README.md`, `models/SHA256SUMS.txt`, `llms.txt`, and the release checksums together.
 - Do not add unrelated binaries or personal paths. `.gguf` files are intentionally tracked in this repository; do not migrate to Git LFS without maintainer approval.
 - Keep `AGENTS.md`, `llms.txt`, `models/SHA256SUMS.txt` and release metadata in sync when facts, version, model set or download links change.
+- Keep latency figures consistent across README translations, `docs/performance.md`, `docs/mcp-server.md` and `llms.txt`; re-measure before changing published numbers.
 - Keep the CLI/MCP tool names, `docs/mcp-server.md`, `llms.txt` and the mandatory model-license acceptance gate (`accept_model_license`) in sync when separation behavior or license terms change.
 
 ## Release metadata

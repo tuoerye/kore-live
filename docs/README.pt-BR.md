@@ -10,6 +10,8 @@
 | --- | --- | --- | --- |
 | Windows 10 1809+ / 11 · x64 | **7stems** (7 faixas) · **Erhu** (erhu / acompanhamento) | Inferência local · GPU Vulkan ou CPU · áudio nunca é enviado | Código MIT · pesos sob Licença de Modelos Comunitários 1.0 |
 
+Latência medida (Core Ultra 7 265K + RTX 4070 SUPER): a latência de saída no modo GPU é de cerca de 0,34 s (p95 por etapa de cerca de 36–49 ms); no modo CPU, cerca de 1,47–1,54 s (p95 por etapa de cerca de 0,41–0,47 s). Ambos mantêm 1,0x em tempo real; veja [desempenho medido](performance.md).
+
 Guia para agentes [AGENTS.md](../AGENTS.md) · Resumo legível por máquina [llms.txt](../llms.txt) · Lista de modelos [models/models.json](../models/models.json) · Pesos e checksums [models/README.md](../models/README.md) · Compilar do código-fonte [windows/README.md](../windows/README.md) · Licença dos modelos [MODEL_LICENSE.md](MODEL_LICENSE.md) · CLI / MCP local [mcp-server.md](mcp-server.md)
 
 > O código-fonte usa a licença MIT. Os pesos dos modelos seguem a Licença de Modelos Comunitários Kore 1.0 (gratuita para uso pessoal; uso comercial exige autorização). Veja [MODEL_LICENSE.md](MODEL_LICENSE.md).

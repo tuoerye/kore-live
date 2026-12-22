@@ -81,7 +81,8 @@ TOOLS = [
             "pace, so a 3-minute track takes about 3 minutes plus model load time; clients "
             "should use a generous timeout. Returns output paths, duration and diagnostics. "
             "7stems writes 7 stems; Erhu writes instrument.wav and a residual backing.wav. "
-            "Model weights are used under the Kore Community Model License 1.0."
+            "Model weights are used under the Kore Community Model License 1.0. "
+            "Measured output latency on Core Ultra 7 265K + RTX 4070 SUPER: GPU ~337 ms (step p95 36–49 ms), CPU ~1.47–1.54 s (step p95 0.41–0.47 s)."
         ),
         "inputSchema": {
             "type": "object",

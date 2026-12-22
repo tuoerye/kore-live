@@ -10,6 +10,8 @@
 | --- | --- | --- | --- |
 | Windows 10 1809 以降 / 11 · x64 | **7stems**（7 トラック） · **Erhu**（二胡／伴奏） | 端末内推論 · Vulkan GPU または CPU · 音声はアップロードしません | コード MIT · モデル重みはコミュニティモデルライセンス 1.0 |
 
+実測レイテンシー（Core Ultra 7 265K + RTX 4070 SUPER）：GPU モードの出力遅延は約 0.34 秒（1 ステップ p95 約 36–49 ms）、CPU モードは約 1.47–1.54 秒（1 ステップ p95 約 0.41–0.47 秒）。いずれも 1.0x のリアルタイム動作を維持します。詳細は [実測性能](performance.md) を参照。
+
 エージェント向けガイド [AGENTS.md](../AGENTS.md) · 機械可読要約 [llms.txt](../llms.txt) · モデル一覧 [models/models.json](../models/models.json) · 重みとチェックサム [models/README.md](../models/README.md) · ソースからビルド [windows/README.md](../windows/README.md) · モデルライセンス [MODEL_LICENSE.md](MODEL_LICENSE.md) · ローカル CLI / MCP [mcp-server.md](mcp-server.md)
 
 > ソースコードは MIT ライセンスです。モデルの重みには『Kore コミュニティモデルライセンス 1.0』（個人利用は無料、商用利用は許諾が必要）が適用されます。詳しくは [MODEL_LICENSE.md](MODEL_LICENSE.md) をご覧ください。

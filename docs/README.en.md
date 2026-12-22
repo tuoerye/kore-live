@@ -10,6 +10,8 @@
 | --- | --- | --- | --- |
 | Windows 10 1809+ / 11 · x64 | **7stems** (7 stems) · **Erhu** (erhu / backing) | On-device inference · Vulkan GPU or CPU · audio never uploaded | Code MIT · model weights under Community Model License 1.0 |
 
+Measured latency (Core Ultra 7 265K + RTX 4070 SUPER): GPU mode output latency is about 0.34 s (per-step p95 about 36–49 ms); CPU mode is about 1.47–1.54 s (per-step p95 about 0.41–0.47 s). Both sustain 1.0x real time; see [measured performance](performance.md).
+
 Agent guide [AGENTS.md](../AGENTS.md) · Machine summary [llms.txt](../llms.txt) · Models manifest [models.json](../models/models.json) · Weights & checksums [models/README.md](../models/README.md) · Build from source [windows/README.md](../windows/README.md) · Model license [MODEL_LICENSE.md](MODEL_LICENSE.md) · Local CLI / MCP [mcp-server.md](mcp-server.md)
 
 > The source code is licensed under MIT. Model weights are governed by the Kore Community Model License 1.0 (free for personal use; commercial use requires authorization). See [MODEL_LICENSE.md](MODEL_LICENSE.md).

@@ -10,6 +10,8 @@
 | --- | --- | --- | --- |
 | Windows 10 1809+ / 11 · x64 | **7stems** 七轨 · **Erhu** 二胡 / 伴奏 | 本机推理 · Vulkan GPU 或 CPU · 音频不上传 | 代码 MIT · 模型权重社区许可 1.0 |
 
+实测延迟（Core Ultra 7 265K + RTX 4070 SUPER）：GPU 模式输出延迟约 0.34 秒（单步 p95 约 36–49 ms）；CPU 模式约 1.47–1.54 秒（单步 p95 约 0.41–0.47 秒）；均维持 1.0x 实时，详见 [性能实测](docs/performance.md)。
+
 智能体指南 [AGENTS.md](AGENTS.md) · 机器摘要 [llms.txt](llms.txt) · 模型清单 [models/models.json](models/models.json) · 权重与校验值 [models/README.md](models/README.md) · 源码构建 [windows/README.md](windows/README.md) · 模型许可 [docs/MODEL_LICENSE.md](docs/MODEL_LICENSE.md) · 本地 CLI / MCP [docs/mcp-server.md](docs/mcp-server.md)
 
 > 源代码采用 MIT 许可；模型权重适用《Kore 社区模型许可协议 1.0》（个人免费、商业使用须授权），详见 [MODEL_LICENSE.md](docs/MODEL_LICENSE.md)。
