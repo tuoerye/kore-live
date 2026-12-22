@@ -4,6 +4,14 @@
 
 **Séparez une chanson pour l'écouter autrement.** Kore Live est une application de bureau Windows de séparation de sources musicales locale et en temps réel : elle décompose la chanson en cours de lecture en sept pistes instrumentales, à remixer instantanément avec faders, mute et solo. Toute l'inférence s'exécute sur votre machine ; aucun audio n'est envoyé en ligne.
 
+**[Télécharger l'installateur Windows x64](https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe)** · [Notes de version](https://github.com/tuoerye/kore-live/releases/latest) · [Site officiel](https://www.korepocket.com/)
+
+| Plateforme | Modèles de séparation | Exécution | Licence |
+| --- | --- | --- | --- |
+| Windows 10 1809+ / 11 · x64 | **7stems** (7 pistes) · **Erhu** (erhu / accompagnement) | Inférence locale · GPU Vulkan ou CPU · aucun envoi audio | Code MIT · poids sous Licence communautaire des modèles 1.0 |
+
+Liste des modèles [models/models.json](../models/models.json) · Poids et empreintes [models/README.md](../models/README.md) · Compiler depuis les sources [windows/README.md](../windows/README.md) · Licence des modèles [MODEL_LICENSE.md](MODEL_LICENSE.md)
+
 > Le code source est sous licence MIT. Les poids des modèles relèvent de la Kore Community Model License 1.0 (gratuit pour un usage personnel, usage commercial soumis à autorisation). Voir [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## Aperçus

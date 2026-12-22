@@ -4,6 +4,14 @@
 
 **Ein Lied auseinandernehmen.** Kore Live ist eine Windows-Desktop-App für lokale Echtzeit-Musikquellentrennung: Sie zerlegt den laufenden Song in sieben Instrumentenspuren, die sich mit Fadern, Stummschaltung und Solo sofort neu abmischen lassen. Die gesamte Inferenz läuft auf Ihrem Rechner; Audio wird nie hochgeladen.
 
+**[Windows-x64-Installer herunterladen](https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe)** · [Versionshinweise](https://github.com/tuoerye/kore-live/releases/latest) · [Offizielle Website](https://www.korepocket.com/)
+
+| Plattform | Trennmodelle | Ausführung | Lizenz |
+| --- | --- | --- | --- |
+| Windows 10 1809+ / 11 · x64 | **7stems** (7 Spuren) · **Erhu** (Erhu / Begleitung) | Lokale Inferenz · Vulkan-GPU oder CPU · kein Audio-Upload | Code MIT · Modellgewichte unter Community-Modelllizenz 1.0 |
+
+Modellliste [models/models.json](../models/models.json) · Gewichte und Prüfsummen [models/README.md](../models/README.md) · Aus Quellcode bauen [windows/README.md](../windows/README.md) · Modelllizenz [MODEL_LICENSE.md](MODEL_LICENSE.md)
+
 > Der Quellcode steht unter MIT-Lizenz. Modellgewichte unterliegen der Kore Community Model License 1.0 (für Privatpersonen kostenlos, gewerbliche Nutzung nur mit Genehmigung). Siehe [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## Screenshots

@@ -4,6 +4,14 @@
 
 **افصل الأغنية لتسمعها مقطعًا مقطعًا.** Kore Live تطبيق سطح مكتب لنظام Windows لفصل مصادر الموسيقى محليًا وفي الوقت الحقيقي: يفصل الأغنية التي تعمل إلى سبعة مسارات آلات، ويمكنك إعادة مزجها فورًا باستخدام المُنزلقات وكتم الصوت والعزل الفردي. تتم كل عمليات الاستدلال على جهازك؛ ولا يُرفع الصوت إلى الإنترنت.
 
+**[تنزيل مثبّت Windows x64](https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe)** · [ملاحظات الإصدار](https://github.com/tuoerye/kore-live/releases/latest) · [الموقع الرسمي](https://www.korepocket.com/)
+
+| النظام | نماذج الفصل | التشغيل | الترخيص |
+| --- | --- | --- | --- |
+| Windows 10 1809+ / 11 · x64 | **7stems** (7 مسارات) · **Erhu** (الإرهو / المصاحبة) | استدلال محلي · GPU عبر Vulkan أو CPU · لا يُرفع الصوت | الكود MIT · الأوزان بموجب ترخيص النماذج المجتمعية 1.0 |
+
+قائمة النماذج [models/models.json](../models/models.json) · الأوزان ومجاميع التحقق [models/README.md](../models/README.md) · البناء من المصدر [windows/README.md](../windows/README.md) · ترخيص النماذج [MODEL_LICENSE.md](MODEL_LICENSE.md)
+
 > يُرخَّص الكود المصدري بموجب MIT. تخضع أوزان النماذج لترخيص نماذج Kore المجتمعية 1.0 (مجاني للاستخدام الشخصي، والاستخدام التجاري يتطلب إذنًا). راجع [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## لقطات الشاشة

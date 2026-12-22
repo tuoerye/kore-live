@@ -4,6 +4,14 @@
 
 **曲を分けて聴く。** Kore Live は Windows 向けのローカル・リアルタイム音源分離デスクトップアプリです。再生中の曲を 7 つの楽器トラックに分け、フェーダー、ミュート、ソロで即座にリミックスできます。推論はすべて端末上で完結し、音声はアップロードされません。
 
+**[Windows x64 インストーラーをダウンロード](https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe)** · [リリースノート](https://github.com/tuoerye/kore-live/releases/latest) · [公式サイト](https://www.korepocket.com/)
+
+| 対応環境 | 分離モデル | 実行方式 | ライセンス |
+| --- | --- | --- | --- |
+| Windows 10 1809 以降 / 11 · x64 | **7stems**（7 トラック） · **Erhu**（二胡／伴奏） | 端末内推論 · Vulkan GPU または CPU · 音声はアップロードしません | コード MIT · モデル重みはコミュニティモデルライセンス 1.0 |
+
+モデル一覧 [models/models.json](../models/models.json) · 重みとチェックサム [models/README.md](../models/README.md) · ソースからビルド [windows/README.md](../windows/README.md) · モデルライセンス [MODEL_LICENSE.md](MODEL_LICENSE.md)
+
 > ソースコードは MIT ライセンスです。モデルの重みには『Kore コミュニティモデルライセンス 1.0』（個人利用は無料、商用利用は許諾が必要）が適用されます。詳しくは [MODEL_LICENSE.md](MODEL_LICENSE.md) をご覧ください。
 
 ## 画面プレビュー

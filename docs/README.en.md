@@ -4,6 +4,14 @@
 
 **Take a song apart.** Kore Live is a local, real-time music source separation desktop app for Windows. It splits the song that is playing into seven instrument stems, and you can remix them instantly with faders, mute and solo. All inference runs on your own machine; audio is never uploaded.
 
+**[Download Windows x64 installer](https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe)** · [Release notes](https://github.com/tuoerye/kore-live/releases/latest) · [Website](https://www.korepocket.com/)
+
+| Platform | Separation models | Runtime | License |
+| --- | --- | --- | --- |
+| Windows 10 1809+ / 11 · x64 | **7stems** (7 stems) · **Erhu** (erhu / backing) | On-device inference · Vulkan GPU or CPU · audio never uploaded | Code MIT · model weights under Community Model License 1.0 |
+
+Models manifest [models.json](../models/models.json) · Weights & checksums [models/README.md](../models/README.md) · Build from source [windows/README.md](../windows/README.md) · Model license [MODEL_LICENSE.md](MODEL_LICENSE.md)
+
 > The source code is licensed under MIT. Model weights are governed by the Kore Community Model License 1.0 (free for personal use; commercial use requires authorization). See [MODEL_LICENSE.md](MODEL_LICENSE.md).
 
 ## Screenshots
