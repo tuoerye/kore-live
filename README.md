@@ -69,7 +69,7 @@
 
 | 内容 | 许可 | 说明 |
 | --- | --- | --- |
-| 应用程序源代码、引擎适配代码、构建脚本 | [MIT](LICENSE) | 保留上游 Separatit（© 2026 Yihui Xiong）版权声明；可自由使用、修改、再分发、商用 |
+| 应用程序源代码、引擎适配代码、构建脚本 | [MIT](LICENSE) | 可自由使用、修改、再分发、商用 |
 | 预编译安装包内包含的第三方组件 | 各自许可 | 见 [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md) 与 `windows/licenses/` |
 | Kore Live 7stems / Erhu / SCNet 等模型权重 | 《Kore 社区模型许可协议 1.0》 | **非开源许可**，中文为准；个人免费（含平台广告/打赏/会员/流量分成），商业机构及商业使用须书面授权；不得再分发权重或用于在线服务/训练竞品。全文见 `licenses/models/zh-Hans.txt` 与其他 10 种译本 |
 

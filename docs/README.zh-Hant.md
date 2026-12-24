@@ -69,7 +69,7 @@
 
 | 內容 | 授權 | 說明 |
 | --- | --- | --- |
-| 應用程式原始碼、引擎適配程式碼、建置腳本 | [MIT](../LICENSE) | 保留上游 Separatit（© 2026 Yihui Xiong）著作權聲明；可自由使用、修改、再散布、商用 |
+| 應用程式原始碼、引擎適配程式碼、建置腳本 | [MIT](../LICENSE) | 可自由使用、修改、再散布、商用 |
 | 預編譯安裝包內包含的第三方元件 | 各自授權 | 見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 與 `../windows/licenses/` |
 | Kore Live 7stems / Erhu / SCNet 等模型權重 | 《Kore 社群模型授權協議 1.0》 | **非開源授權**，以中文為準；個人免費（含平台廣告/打賞/會員/流量分成），商業機構及商業使用須書面授權；不得再散布權重或用於線上服務/訓練競品。全文見 `../licenses/models/zh-Hans.txt` 與其他 10 種譯本 |
 

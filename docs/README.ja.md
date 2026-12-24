@@ -69,7 +69,7 @@ Visual Studio 2022 以降（Desktop development with C++）、CMake、.NET 8 SDK
 
 | 対象 | ライセンス | 説明 |
 | --- | --- | --- |
-| アプリのソースコード、エンジン適応コード、ビルドスクリプト | [MIT](../LICENSE) | 上流 Separatit（© 2026 Yihui Xiong）の著作権表示を保持。自由な使用、改変、再配布、商用利用が可能 |
+| アプリのソースコード、エンジン適応コード、ビルドスクリプト | [MIT](../LICENSE) | 自由な使用、改変、再配布、商用利用が可能 |
 | ビルド済みインストーラーに含まれる第三者コンポーネント | それぞれのライセンス | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) と `../windows/licenses/` を参照 |
 | Kore Live 7stems / Erhu / SCNet などのモデルの重み | Kore コミュニティモデルライセンス 1.0 | **オープンソースライセンスではありません**。中国語版が優先。個人は無料（プラットフォーム広告、投げ銭、会員、収益分配を含む）、法人および商用利用は書面による許諾が必要。重みの再配布、オンライン分離サービス、競合モデルの学習は禁止。全文は `../licenses/models/zh-Hans.txt` と他 10 言語の翻訳を参照 |
 

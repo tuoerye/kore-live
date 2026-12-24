@@ -69,7 +69,7 @@ Visual Studio 2022 이상(Desktop development with C++), CMake, .NET 8 SDK, Vulk
 
 | 항목 | 라이선스 | 설명 |
 | --- | --- | --- |
-| 애플리케이션 소스 코드, 엔진 적응 코드, 빌드 스크립트 | [MIT](../LICENSE) | 업스트림 Separatit(© 2026 Yihui Xiong) 저작권 표시 유지. 자유로운 사용, 수정, 재배포, 상업적 이용 가능 |
+| 애플리케이션 소스 코드, 엔진 적응 코드, 빌드 스크립트 | [MIT](../LICENSE) | 자유로운 사용, 수정, 재배포, 상업적 이용 가능 |
 | 사전 빌드된 설치 프로그램에 포함된 제3자 구성 요소 | 각자의 라이선스 | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 및 `../windows/licenses/` 참고 |
 | Kore Live 7stems / Erhu / SCNet 등 모델 가중치 | Kore 커뮤니티 모델 라이선스 1.0 | **오픈소스 라이선스가 아닙니다**. 중국어 원문이 우선합니다. 개인은 무료(플랫폼 광고, 후원, 멤버십, 수익 배분 포함), 법인 및 상업적 사용은 서면 허가가 필요합니다. 가중치 재배포, 온라인 분리 서비스, 경쟁 모델 학습은 금지됩니다. 전문은 `../licenses/models/zh-Hans.txt` 및 기타 10개 언어 번역 참고 |
 

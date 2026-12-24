@@ -69,7 +69,7 @@ Requires Visual Studio 2022+ (Desktop development with C++), CMake, .NET 8 SDK, 
 
 | Component | License | Notes |
 | --- | --- | --- |
-| Application source code, engine adaptation code, build scripts | [MIT](../LICENSE) | Preserves upstream Separatit (© 2026 Yihui Xiong) copyright; free to use, modify, redistribute and use commercially |
+| Application source code, engine adaptation code, build scripts | [MIT](../LICENSE) | Free to use, modify, redistribute and use commercially |
 | Third-party components included in the prebuilt installer | Their own licenses | See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and `../windows/licenses/` |
 | Kore Live 7stems / Erhu / SCNet model weights | Kore Community Model License 1.0 | **Not an open-source license**; the Chinese text prevails. Free for individuals (including platform ads, tips, memberships and revenue sharing); organizations and commercial use require written authorization; no redistribution of weights, online separation services or training competing models. Full text in `../licenses/models/zh-Hans.txt` and 10 other translations |
 
