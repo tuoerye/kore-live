@@ -4,7 +4,7 @@
 
 **Separe a música para ouvir por partes.** Kore Live é um aplicativo de desktop para Windows de separação de fontes musicais local e em tempo real: divide a música em reprodução em sete faixas de instrumentos e permite remixá-las na hora com faders, mudo e solo. Toda a inferência roda na sua máquina; o áudio nunca é enviado para a nuvem.
 
-**[Baixar instalador para Windows x64](https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe)** · [Notas da versão](https://github.com/tuoerye/kore-live/releases/latest) · [Site oficial](https://www.korepocket.com/)
+**[Baixar instalador para Windows x64](https://github.com/tuoerye/kore-live/releases/download/v1.0.1/KoreLive-Windows-x64-Setup-1.0.1.exe)** · [Notas da versão](https://github.com/tuoerye/kore-live/releases/latest) · [Site oficial](https://www.korepocket.com/)
 
 | Plataforma | Modelos de separação | Execução | Licença |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Interface no tema claro. O tema e o idioma da interface podem ser alterados no a
 
 ## Download e uso
 
-Baixe `KoreLive-Windows-x64-Setup.exe` em GitHub Releases. O instalador inclui o runtime, uma cópia do instalador do driver VB-CABLE (instalado somente se esse driver de áudio virtual estiver ausente) e os pesos dos modelos licenciados. Na primeira execução, leia e marque a caixa para concordar com a licença comunitária dos modelos na página Sobre para continuar. Há mais separação de instrumentos para celular (vocais, guitarra, baixo, bateria, piano, dizi, erhu, guzheng, guqin, pipa, hulusi, suona, xiao, yangqin, saxofone, acordeão, clarinete, handpan, gaita, harpa, trompete, flauta) disponível no nosso site oficial.
+Baixe `KoreLive-Windows-x64-Setup-1.0.1.exe` em GitHub Releases. O instalador inclui o runtime, uma cópia do instalador do driver VB-CABLE (instalado somente se esse driver de áudio virtual estiver ausente) e os pesos dos modelos licenciados. Na primeira execução, leia e marque a caixa para concordar com a licença comunitária dos modelos na página Sobre para continuar. Há mais separação de instrumentos para celular (vocais, guitarra, baixo, bateria, piano, dizi, erhu, guzheng, guqin, pipa, hulusi, suona, xiao, yangqin, saxofone, acordeão, clarinete, handpan, gaita, harpa, trompete, flauta) disponível no nosso site oficial.
 
 Site oficial: <https://www.korepocket.com/> · Contato: <support@korepocket.com>
 

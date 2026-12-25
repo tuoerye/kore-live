@@ -4,7 +4,7 @@
 
 **把歌拆开听。** Kore Live 是面向 Windows 的本地实时音源分离桌面应用：把正在播放的歌曲拆成七轨乐器，用推子、静音和独奏即时重混；所有推理在本机完成，不上传音频。
 
-**[下载 Windows x64 安装包](https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe)** · [Release 说明](https://github.com/tuoerye/kore-live/releases/latest) · [官网](https://www.korepocket.com/)
+**[下载 Windows x64 安装包](https://github.com/tuoerye/kore-live/releases/download/v1.0.1/KoreLive-Windows-x64-Setup-1.0.1.exe)** · [Release 说明](https://github.com/tuoerye/kore-live/releases/latest) · [官网](https://www.korepocket.com/)
 
 | 平台 | 可分离模型 | 运行方式 | 许可 |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@
 
 ## 下载与使用
 
-从 GitHub Releases 下载 `KoreLive-Windows-x64-Setup.exe`。安装包已内置运行时、虚拟声卡驱动的安装副本（仅在系统缺少该驱动时安装）与获授权的模型权重。首次启动需在关于页阅读并勾选同意社区模型许可协议后继续。更多移动端乐器分离（人声、吉他、贝斯、鼓、钢琴、笛子、二胡、古筝、古琴、琵琶、葫芦丝、唢呐、箫、扬琴、萨克斯、手风琴、单簧管、手碟、口琴、竖琴、小号、长笛），可访问官网获取。
+从 GitHub Releases 下载 `KoreLive-Windows-x64-Setup-1.0.1.exe`。安装包已内置运行时、虚拟声卡驱动的安装副本（仅在系统缺少该驱动时安装）与获授权的模型权重。首次启动需在关于页阅读并勾选同意社区模型许可协议后继续。更多移动端乐器分离（人声、吉他、贝斯、鼓、钢琴、笛子、二胡、古筝、古琴、琵琶、葫芦丝、唢呐、箫、扬琴、萨克斯、手风琴、单簧管、手碟、口琴、竖琴、小号、长笛），可访问官网获取。
 
 官网：<https://www.korepocket.com/> · 联系：<support@korepocket.com>
 

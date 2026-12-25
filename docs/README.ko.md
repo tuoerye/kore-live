@@ -4,7 +4,7 @@
 
 **노래를 트랙으로 나눠 듣기.** Kore Live는 Windows용 로컬 실시간 음원 분리 데스크톱 앱입니다. 재생 중인 곡을 7개 악기 트랙으로 분리하고 페이더, 음소거, 솔로로 즉시 리믹스할 수 있습니다. 모든 추론은 로컬에서 실행되며 오디오를 업로드하지 않습니다.
 
-**[Windows x64 설치 프로그램 다운로드](https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe)** · [릴리스 노트](https://github.com/tuoerye/kore-live/releases/latest) · [공식 웹사이트](https://www.korepocket.com/)
+**[Windows x64 설치 프로그램 다운로드](https://github.com/tuoerye/kore-live/releases/download/v1.0.1/KoreLive-Windows-x64-Setup-1.0.1.exe)** · [릴리스 노트](https://github.com/tuoerye/kore-live/releases/latest) · [공식 웹사이트](https://www.korepocket.com/)
 
 | 플랫폼 | 분리 모델 | 실행 방식 | 라이선스 |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@
 
 ## 다운로드 및 사용
 
-GitHub Releases에서 `KoreLive-Windows-x64-Setup.exe`를 다운로드하세요. 설치 프로그램에는 런타임, VB-CABLE 드라이버 설치 사본(해당 가상 오디오 드라이버가 없을 때만 설치), 라이선스가 허여된 모델 가중치가 포함됩니다. 첫 실행 시 정보 페이지에서 커뮤니티 모델 라이선스를 읽고 동의란을 선택해야 계속할 수 있습니다. 더 많은 모바일 악기 분리(보컬, 기타, 베이스, 드럼, 피아노, 디즈, 얼후, 구정, 구친, 비파, 후루스, 수오나, 샤오, 양친, 색소폰, 아코디언, 클라리넷, 핸드팬, 하모니카, 하프, 트럼펫, 플루트)는 공식 웹사이트에서 이용할 수 있습니다.
+GitHub Releases에서 `KoreLive-Windows-x64-Setup-1.0.1.exe`를 다운로드하세요. 설치 프로그램에는 런타임, VB-CABLE 드라이버 설치 사본(해당 가상 오디오 드라이버가 없을 때만 설치), 라이선스가 허여된 모델 가중치가 포함됩니다. 첫 실행 시 정보 페이지에서 커뮤니티 모델 라이선스를 읽고 동의란을 선택해야 계속할 수 있습니다. 더 많은 모바일 악기 분리(보컬, 기타, 베이스, 드럼, 피아노, 디즈, 얼후, 구정, 구친, 비파, 후루스, 수오나, 샤오, 양친, 색소폰, 아코디언, 클라리넷, 핸드팬, 하모니카, 하프, 트럼펫, 플루트)는 공식 웹사이트에서 이용할 수 있습니다.
 
 공식 웹사이트: <https://www.korepocket.com/> · 문의: <support@korepocket.com>
 

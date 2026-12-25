@@ -4,7 +4,7 @@
 
 **Séparez une chanson pour l'écouter autrement.** Kore Live est une application de bureau Windows de séparation de sources musicales locale et en temps réel : elle décompose la chanson en cours de lecture en sept pistes instrumentales, à remixer instantanément avec faders, mute et solo. Toute l'inférence s'exécute sur votre machine ; aucun audio n'est envoyé en ligne.
 
-**[Télécharger l'installateur Windows x64](https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe)** · [Notes de version](https://github.com/tuoerye/kore-live/releases/latest) · [Site officiel](https://www.korepocket.com/)
+**[Télécharger l'installateur Windows x64](https://github.com/tuoerye/kore-live/releases/download/v1.0.1/KoreLive-Windows-x64-Setup-1.0.1.exe)** · [Notes de version](https://github.com/tuoerye/kore-live/releases/latest) · [Site officiel](https://www.korepocket.com/)
 
 | Plateforme | Modèles de séparation | Exécution | Licence |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Interface en thème clair. Le thème et la langue de l’interface peuvent être
 
 ## Téléchargement et utilisation
 
-Téléchargez `KoreLive-Windows-x64-Setup.exe` depuis GitHub Releases. L'installateur inclut le runtime, une copie de l'installateur du pilote VB-CABLE (installé uniquement si ce pilote audio virtuel est absent) et les poids des modèles sous licence. Au premier lancement, lisez et cochez la case pour accepter la licence communautaire des modèles sur la page À propos afin de continuer. Découvrez plus de solutions de séparation d'instruments pour mobile (voix, guitare, basse, batterie, piano, dizi, erhu, guzheng, guqin, pipa, hulusi, suona, xiao, yangqin, saxophone, accordéon, clarinette, handpan, harmonica, harpe, trompette, flûte) sur notre site officiel.
+Téléchargez `KoreLive-Windows-x64-Setup-1.0.1.exe` depuis GitHub Releases. L'installateur inclut le runtime, une copie de l'installateur du pilote VB-CABLE (installé uniquement si ce pilote audio virtuel est absent) et les poids des modèles sous licence. Au premier lancement, lisez et cochez la case pour accepter la licence communautaire des modèles sur la page À propos afin de continuer. Découvrez plus de solutions de séparation d'instruments pour mobile (voix, guitare, basse, batterie, piano, dizi, erhu, guzheng, guqin, pipa, hulusi, suona, xiao, yangqin, saxophone, accordéon, clarinette, handpan, harmonica, harpe, trompette, flûte) sur notre site officiel.
 
 Site officiel : <https://www.korepocket.com/> · Contact : <support@korepocket.com>
 

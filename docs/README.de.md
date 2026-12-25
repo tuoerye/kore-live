@@ -4,7 +4,7 @@
 
 **Ein Lied auseinandernehmen.** Kore Live ist eine Windows-Desktop-App für lokale Echtzeit-Musikquellentrennung: Sie zerlegt den laufenden Song in sieben Instrumentenspuren, die sich mit Fadern, Stummschaltung und Solo sofort neu abmischen lassen. Die gesamte Inferenz läuft auf Ihrem Rechner; Audio wird nie hochgeladen.
 
-**[Windows-x64-Installer herunterladen](https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe)** · [Versionshinweise](https://github.com/tuoerye/kore-live/releases/latest) · [Offizielle Website](https://www.korepocket.com/)
+**[Windows-x64-Installer herunterladen](https://github.com/tuoerye/kore-live/releases/download/v1.0.1/KoreLive-Windows-x64-Setup-1.0.1.exe)** · [Versionshinweise](https://github.com/tuoerye/kore-live/releases/latest) · [Offizielle Website](https://www.korepocket.com/)
 
 | Plattform | Trennmodelle | Ausführung | Lizenz |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Die Oberfläche im hellen Design. Design und Oberflächensprache lassen sich in 
 
 ## Download und Verwendung
 
-Laden Sie `KoreLive-Windows-x64-Setup.exe` von GitHub Releases herunter. Der Installer enthält die Laufzeitumgebung, eine Kopie des VB-CABLE-Treiberinstallers (wird nur installiert, wenn dieser virtuelle Audiotreiber fehlt) sowie lizenzierte Modellgewichte. Beim ersten Start lesen Sie die Community-Modelllizenz auf der Info-Seite und kreuzen zur Zustimmung das Kästchen an, um fortzufahren. Weitere mobile Instrumententrennung (Gesang, Gitarre, Bass, Schlagzeug, Klavier, Dizi, Erhu, Guzheng, Guqin, Pipa, Hulusi, Suona, Xiao, Yangqin, Saxofon, Akkordeon, Klarinette, Handpan, Mundharmonika, Harfe, Trompete, Flöte) finden Sie auf unserer offiziellen Website.
+Laden Sie `KoreLive-Windows-x64-Setup-1.0.1.exe` von GitHub Releases herunter. Der Installer enthält die Laufzeitumgebung, eine Kopie des VB-CABLE-Treiberinstallers (wird nur installiert, wenn dieser virtuelle Audiotreiber fehlt) sowie lizenzierte Modellgewichte. Beim ersten Start lesen Sie die Community-Modelllizenz auf der Info-Seite und kreuzen zur Zustimmung das Kästchen an, um fortzufahren. Weitere mobile Instrumententrennung (Gesang, Gitarre, Bass, Schlagzeug, Klavier, Dizi, Erhu, Guzheng, Guqin, Pipa, Hulusi, Suona, Xiao, Yangqin, Saxofon, Akkordeon, Klarinette, Handpan, Mundharmonika, Harfe, Trompete, Flöte) finden Sie auf unserer offiziellen Website.
 
 Offizielle Website: <https://www.korepocket.com/> · Kontakt: <support@korepocket.com>
 

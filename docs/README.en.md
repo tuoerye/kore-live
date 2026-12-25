@@ -4,7 +4,7 @@
 
 **Take a song apart.** Kore Live is a local, real-time music source separation desktop app for Windows. It splits the song that is playing into seven instrument stems, and you can remix them instantly with faders, mute and solo. All inference runs on your own machine; audio is never uploaded.
 
-**[Download Windows x64 installer](https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe)** · [Release notes](https://github.com/tuoerye/kore-live/releases/latest) · [Website](https://www.korepocket.com/)
+**[Download Windows x64 installer](https://github.com/tuoerye/kore-live/releases/download/v1.0.1/KoreLive-Windows-x64-Setup-1.0.1.exe)** · [Release notes](https://github.com/tuoerye/kore-live/releases/latest) · [Website](https://www.korepocket.com/)
 
 | Platform | Separation models | Runtime | License |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Light theme shown; the theme and interface language can both be changed in the a
 
 ## Download and use
 
-Download `KoreLive-Windows-x64-Setup.exe` from GitHub Releases. The installer bundles the runtime, a copy of the VB-CABLE driver installer (installed only when that virtual audio driver is missing) and licensed model weights. On first launch, read and check the box to agree to the community model license on the About page to continue. More mobile instrument separation is available (vocals, guitar, bass, drums, piano, dizi, erhu, guzheng, guqin, pipa, hulusi, suona, xiao, yangqin, saxophone, accordion, clarinet, handpan, harmonica, harp, trumpet, flute); visit our official website.
+Download `KoreLive-Windows-x64-Setup-1.0.1.exe` from GitHub Releases. The installer bundles the runtime, a copy of the VB-CABLE driver installer (installed only when that virtual audio driver is missing) and licensed model weights. On first launch, read and check the box to agree to the community model license on the About page to continue. More mobile instrument separation is available (vocals, guitar, bass, drums, piano, dizi, erhu, guzheng, guqin, pipa, hulusi, suona, xiao, yangqin, saxophone, accordion, clarinet, handpan, harmonica, harp, trumpet, flute); visit our official website.
 
 Website: <https://www.korepocket.com/> · Contact: <support@korepocket.com>
 

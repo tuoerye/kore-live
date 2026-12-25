@@ -10,7 +10,7 @@ Kore Live is a local, real-time audio source separation desktop app for Windows.
 - Official website: https://www.korepocket.com/
 - Contact: support@korepocket.com
 - Product name: **Kore Live** (executable `Kore Live.exe`). `Separatit` is the legacy upstream name and remains in some paths/namespaces; do not rename user-facing strings back to it.
-- Current release: `v1.0.1` (installer `KoreLive-Windows-x64-Setup.exe`).
+- Current release: `v1.0.1` (installer `KoreLive-Windows-x64-Setup-1.0.1.exe`).
 
 ## Read without downloading model weights
 
@@ -92,6 +92,6 @@ On a non-Windows host the WPF app and installer cannot be built or verified. Do 
 ## Release metadata
 
 - Latest stable release: https://github.com/tuoerye/kore-live/releases/latest
-- Direct installer: https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe
+- Direct installer: https://github.com/tuoerye/kore-live/releases/download/v1.0.1/KoreLive-Windows-x64-Setup-1.0.1.exe
 - Model checksums: `models/SHA256SUMS.txt` (also attached to Releases as `SHA256SUMS.txt`)
 - After a release, update `llms.txt` and checksum links if filenames, version or hashes differ.
