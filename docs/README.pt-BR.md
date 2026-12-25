@@ -38,6 +38,7 @@ Interface no tema claro. O tema e o idioma da interface podem ser alterados no a
 - Windows x64 (Windows 10 1809 ou posterior / Windows 11), WPF (.NET 8) + mecanismo de inferência nativo local (GPU via Vulkan / CPU).
 - Modelos disponíveis: **7stems** (vocal, baixo, bateria, outros instrumentos, guitarra elétrica, violão, piano) e **Erhu** (erhu / acompanhamento).
 - O modo GPU executa os modelos 7stems e Erhu. O modo CPU executa os modelos complementares leves SCNet para 7stems e Erhu; a qualidade é um pouco menor e a velocidade mais lenta, e as configurações recomendam usar a GPU.
+- Se a GPU não der conta, o motor reduz a carga automaticamente em níveis; se nem o nível mais leve bastar, ele muda para o modelo complementar de CPU sem ajuste manual.
 - Interface em 11 idiomas, tema claro/escuro (segue o sistema) e idioma que segue o sistema; a página Sobre abre na primeira execução e é preciso marcar a caixa para concordar com a licença comunitária dos modelos antes de entrar na janela principal; o visualizador de licenças fica nas configurações; links para o site oficial e aplicativos móveis no rodapé das configurações.
 - Este repositório inclui o **código-fonte** e os pesos dos modelos em `models/`; o instalador oficial com os pesos incluídos está disponível em **Releases**.
 

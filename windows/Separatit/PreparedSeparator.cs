@@ -49,6 +49,12 @@ internal sealed class PreparedSeparator : IDisposable
         lock (gate) borrowed = false;
     }
 
+    // Drop the parked stream after an overload so the next Prepare reopens with a lighter profile.
+    internal void Invalidate()
+    {
+        lock (gate) Clear();
+    }
+
     private void Prepare(EngineMode mode, SeparationTier tier)
     {
         mode = NativeAudio.RoutingMode(mode);

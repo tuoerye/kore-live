@@ -38,6 +38,7 @@ Die Oberfläche im hellen Design. Design und Oberflächensprache lassen sich in 
 - Windows x64 (Windows 10 1809 oder neuer / Windows 11), WPF (.NET 8) + lokale native Inferenz-Engine (GPU über Vulkan / CPU).
 - Verfügbare Modelle: **7stems** (Gesang, Bass, Schlagzeug, sonstige Instrumente, E-Gitarre, Akustikgitarre, Klavier) und **Erhu** (Erhu / Begleitung).
 - Der GPU-Modus nutzt die Modelle 7stems und Erhu. Der CPU-Modus nutzt die leichten begleitenden SCNet-Modelle für 7stems und Erhu; die Klangqualität ist etwas geringer und die Geschwindigkeit niedriger, daher empfiehlt die Einstellungsseite die GPU.
+- Reicht die GPU-Leistung nicht aus, senkt die Engine die Last automatisch stufenweise; genügt selbst die leichteste Stufe nicht, wechselt sie ohne manuelle Einstellung auf das CPU-Begleitmodell.
 - Oberfläche in 11 Sprachen, helles/dunkles Design (systemabhängig) und systemsprachige Oberfläche; beim ersten Start wird die Info-Seite geöffnet und Sie müssen das Kästchen zur Zustimmung zur Community-Modelllizenz ankreuzen, bevor das Hauptfenster geöffnet wird; die Modelllizenz ist in den Einstellungen einsehbar; Hinweise auf offizielle Website und mobile Apps am Ende der Einstellungen.
 - Dieses Repository enthält den **Quellcode** und die Modellgewichte unter `models/`; der offizielle Installer mit den enthaltenen Gewichten ist unter **Releases** verfügbar.
 

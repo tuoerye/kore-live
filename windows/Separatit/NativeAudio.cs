@@ -7,6 +7,7 @@ namespace Separatit;
 
 internal enum EngineMode { Automatic, Cpu, Gpu }
 internal enum SeparationTier { Automatic = -1, PowerSaving = 0, Standard = 1, LowLatency = 2 }
+internal enum OverloadFallback { None, LighterTier, Cpu }
 
 internal sealed class GpuUnavailableException() : Exception("No discrete Vulkan GPU was detected. Check the graphics driver.");
 
@@ -116,13 +117,100 @@ internal static class NativeAudio
         {
             // A model with CPU companion weights (7stems -> SCNet7) swaps weights behind
             // the CPU engine; GPU and Automatic-on-GPU keep using the main model file.
-            var model = ModelCatalog.Current;
-            if (model.HasCpuModel)
-                return OpenSeparator(Path.Combine(ModelCatalog.Folder, model.CpuFile!), "scnet");
-            return OpenSeparator(ModelPath(ModelCatalog.Folder), CpuBackend);
+            return OpenCpuCompanion();
         }
-        if (GpuAdapters().Count == 0) throw new GpuUnavailableException();
-        return OpenSeparator(ModelPath(ModelCatalog.Folder), "gpu");
+        var adapters = GpuAdapters();
+        if (adapters.Count == 0)
+        {
+            if (!exhaustive && ModelCatalog.Current.HasCpuModel) return OpenCpuCompanion();
+            throw new GpuUnavailableException();
+        }
+        string path = ModelPath(ModelCatalog.Folder);
+        // Tier selection is fully adaptive: probe the schedules this machine may use and keep
+        // the fastest one with headroom. No manual tier override is exposed.
+        int? requestedTier = tier == SeparationTier.Automatic ? null : (int)tier;
+        var gpu = new GpuTuning(adapters);
+        string signature = gpu.Signature(path, requestedTier);
+        var cached = exhaustive ? null : GpuTuning.Read(signature);
+        tuning = gpu;
+        // A machine whose previous run showed no GPU schedule could keep up opens CPU directly.
+        if (!exhaustive && cached is { CpuFallback: true } && ModelCatalog.Current.HasCpuModel)
+            return OpenCpuCompanion();
+        IntPtr stream;
+        try
+        {
+            stream = gpu.Select(cached, exhaustive, (adapter, level) => ProbeGpu(path, adapter, level),
+                sep_split_close, requestedTier);
+        }
+        catch (InvalidOperationException) when (!exhaustive && ModelCatalog.Current.HasCpuModel)
+        {
+            GpuTuning.SaveChoice(signature, new GpuChoice(DefaultAdapterKey(adapters), 0, CpuFallback: true, MaxTierLimit: 0));
+            return OpenCpuCompanion();
+        }
+        if (!exhaustive && gpu.SelectedLoad > 1.0 && ModelCatalog.Current.HasCpuModel)
+        {
+            // Even the lightest usable GPU schedule has a p95 over its whole budget on synthetic
+            // audio: real playback would starve. Use the CPU companion engine instead.
+            sep_split_close(stream);
+            GpuTuning.SaveChoice(signature, new GpuChoice(gpu.Selected?.AdapterKey ?? DefaultAdapterKey(adapters), 0,
+                CpuFallback: true, MaxTierLimit: 0));
+            return OpenCpuCompanion();
+        }
+        if (!exhaustive) gpu.Save(signature);
+        return stream;
+    }
+
+    private static IntPtr OpenCpuCompanion()
+    {
+        var model = ModelCatalog.Current;
+        if (model.HasCpuModel)
+            return OpenSeparator(Path.Combine(ModelCatalog.Folder, model.CpuFile!), "scnet");
+        return OpenSeparator(ModelPath(ModelCatalog.Folder), CpuBackend);
+    }
+
+    private static GpuAdapter[] OrderedAdapters(IReadOnlyList<GpuAdapter> adapters) =>
+        adapters.OrderByDescending(a => a.AvailableBytes).ThenBy(a => a.Key, StringComparer.Ordinal).ToArray();
+
+    private static string DefaultAdapterKey(IReadOnlyList<GpuAdapter> adapters) => OrderedAdapters(adapters)[0].Key;
+
+    // Called when the running GPU stream missed its deadline. Narrows the cached choice by one
+    // step (80 ms tier -> 160 ms tier -> 240 ms tier -> CPU companion) so the next open is lighter.
+    internal static OverloadFallback TryDowngradeAfterOverload(double budgetMs)
+    {
+        int tier = budgetMs switch
+        {
+            >= 60 and <= 100 => 2,
+            > 100 and <= 190 => 1,
+            > 190 and <= 300 => 0,
+            _ => -1
+        };
+        if (tier < 0) return OverloadFallback.None;
+        if (tier == 0 && !ModelCatalog.Current.HasCpuModel) return OverloadFallback.None;
+        var adapters = GpuAdapters();
+        if (adapters.Count == 0) return OverloadFallback.None;
+        string path = ModelPath(ModelCatalog.Folder);
+        string signature = new GpuTuning(adapters).Signature(path, null);
+        string adapterKey = GpuTuning.Read(signature)?.AdapterKey ?? DefaultAdapterKey(adapters);
+        if (tier == 0)
+        {
+            GpuTuning.SaveChoice(signature, new GpuChoice(adapterKey, 0, CpuFallback: true, MaxTierLimit: 0));
+            return OverloadFallback.Cpu;
+        }
+        int cap = tier - 1;
+        GpuTuning.SaveChoice(signature, new GpuChoice(adapterKey, cap, CpuFallback: false, MaxTierLimit: cap));
+        return OverloadFallback.LighterTier;
+    }
+
+    private static (IntPtr, double) ProbeGpu(string path, GpuAdapter adapter, int tier)
+    {
+        var error = new byte[1024];
+        IntPtr stream = sep_gpu_probe(path, "dev:" + adapter.Id, tier, out double p95, error, error.Length);
+        if (stream == IntPtr.Zero)
+        {
+            var terminator = Array.IndexOf(error, (byte)0);
+            throw new InvalidOperationException(Encoding.UTF8.GetString(error, 0, terminator < 0 ? error.Length : terminator));
+        }
+        return (stream, p95);
     }
 
     internal static string DeviceLabel(IntPtr stream, bool cpu = false)

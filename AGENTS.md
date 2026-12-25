@@ -10,7 +10,7 @@ Kore Live is a local, real-time audio source separation desktop app for Windows.
 - Official website: https://www.korepocket.com/
 - Contact: support@korepocket.com
 - Product name: **Kore Live** (executable `Kore Live.exe`). `Separatit` is the legacy upstream name and remains in some paths/namespaces; do not rename user-facing strings back to it.
-- Current release: `v1.0.0` (installer `KoreLive-Windows-x64-Setup.exe`).
+- Current release: `v1.0.1` (installer `KoreLive-Windows-x64-Setup.exe`).
 
 ## Read without downloading model weights
 
@@ -51,6 +51,7 @@ Keep these facts identical across README, docs, `llms.txt`, release notes and UI
 - UI: 11 languages; dark/light theme and follow-system language are supported.
 - First launch: opens the About page; the user must tick the consent checkbox for the Kore Community Model License 1.0 before entering the main window. Later launches open the main window. The license is always available in Settings.
 - CPU minimum: recent x64 CPU with AVX2 and FMA, 8 cores / 16 threads class or higher (for example Intel Core i7-12700 / AMD Ryzen 7 5800X or newer). Memory: 8 GB minimum, 16 GB recommended.
+- GPU fallback: when a GPU cannot keep its real-time deadline, the engine steps down automatically (80 ms tier -> 160 ms -> 240 ms) and finally switches to the CPU companion model (or reverts to original audio if CPU is also too slow); no manual tier switch is exposed.
 - Offline privacy: no audio upload and no cloud separation service.
 - Measured latency (Core Ultra 7 265K + RTX 4070 SUPER; see `docs/performance.md`): GPU output latency about 337 ms (per-step p95 about 36–49 ms, 80 ms step budget); CPU output latency about 1.47–1.54 s (per-step p95 about 0.41–0.47 s, 683 ms step budget). Report these as measured values on that hardware, not universal guarantees.
 - Release assets: installer bundles the .NET runtime, a copy of the VB-CABLE driver installer (installed only when missing) and licensed model weights.

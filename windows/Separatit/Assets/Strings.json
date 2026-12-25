@@ -232,7 +232,9 @@
     "license.fact.codeValue": "MIT · model licensed separately",
     "license.notice": "Important notice",
     "license.hint": "Scroll to the bottom to continue",
-    "license.done": "Reached the bottom — you can continue"
+    "license.done": "Reached the bottom — you can continue",
+    "autoDowngradeTier": "Separation was falling behind, so the lighter setting was applied automatically.",
+    "autoDowngradeCpu": "The GPU could not keep up, so CPU inference was applied automatically (slightly lower quality)."
   },
   "zh-Hans": {
     "olderWindowsCapture": "在此 Windows 版本中，输出到 VB-CABLE 时，请选择「系统音频」，并在「音频路由」中选择独立的采集设备。",
@@ -467,7 +469,9 @@
     "license.fact.codeValue": "MIT · 模型与代码独立",
     "license.notice": "重要提示",
     "license.hint": "滚动至底部以继续",
-    "license.done": "已阅读至底部，可以继续"
+    "license.done": "已阅读至底部，可以继续",
+    "autoDowngradeTier": "分离速度偏慢，已自动调整到更稳定的档位。",
+    "autoDowngradeCpu": "GPU 算力不足，已自动改用 CPU 推理（音质略降）。"
   },
   "zh-Hant": {
     "olderWindowsCapture": "在此 Windows 版本中，輸出到 VB-CABLE 時，請選擇「系統音訊」，並在「音訊路由」中選擇獨立的擷取裝置。",
@@ -702,7 +706,9 @@
     "license.fact.codeValue": "MIT · 模型與程式碼獨立",
     "license.notice": "重要提示",
     "license.hint": "捲動至底部以繼續",
-    "license.done": "已閱讀至底部，可以繼續"
+    "license.done": "已閱讀至底部，可以繼續",
+    "autoDowngradeTier": "分離速度偏慢，已自動調整到更穩定的檔位。",
+    "autoDowngradeCpu": "GPU 算力不足，已自動改用 CPU 推理（音質略降）。"
   },
   "ja": {
     "olderWindowsCapture": "この Windows で VB-CABLE に出力するには、システムオーディオを選び、オーディオルーティングで別のキャプチャデバイスを指定してください。",
@@ -937,7 +943,9 @@
     "license.fact.codeValue": "MIT・モデルは別ライセンス",
     "license.notice": "重要なお知らせ",
     "license.hint": "最後までスクロールすると続行できます",
-    "license.done": "最後まで読了しました。続行できます"
+    "license.done": "最後まで読了しました。続行できます",
+    "autoDowngradeTier": "分離が追いつかないため、より安定した設定に自動で切り替えました。",
+    "autoDowngradeCpu": "GPU の処理能力が不足しているため、自動で CPU 推論に切り替えました（音質はやや低下）。"
   },
   "ko": {
     "olderWindowsCapture": "이 Windows 버전에서 VB-CABLE로 출력하려면 시스템 오디오를 선택하고 오디오 라우팅에서 별도의 캡처 장치를 지정하세요.",
@@ -1172,7 +1180,9 @@
     "license.fact.codeValue": "MIT · 모델 별도 라이선스",
     "license.notice": "중요 안내",
     "license.hint": "끝까지 스크롤하면 계속할 수 있습니다",
-    "license.done": "끝까지 읽었습니다. 계속할 수 있습니다"
+    "license.done": "끝까지 읽었습니다. 계속할 수 있습니다",
+    "autoDowngradeTier": "분리 속도가 느려 더 안정적인 설정으로 자동 전환했습니다.",
+    "autoDowngradeCpu": "GPU 성능이 부족하여 CPU 추론으로 자동 전환했습니다(음질이 약간 낮아집니다)."
   },
   "es": {
     "olderWindowsCapture": "Para usar VB-CABLE como salida en esta versión de Windows, selecciona Audio del sistema y un dispositivo de captura distinto en Enrutamiento de audio.",
@@ -1407,7 +1417,9 @@
     "license.fact.codeValue": "MIT · modelo con licencia aparte",
     "license.notice": "Aviso importante",
     "license.hint": "Desplázate hasta el final para continuar",
-    "license.done": "Has llegado al final, puedes continuar"
+    "license.done": "Has llegado al final, puedes continuar",
+    "autoDowngradeTier": "La separación iba con retraso; se aplicó automáticamente el ajuste más ligero.",
+    "autoDowngradeCpu": "La GPU no daba abasto; se activó automáticamente la inferencia por CPU (calidad ligeramente inferior)."
   },
   "fr": {
     "olderWindowsCapture": "Pour utiliser VB-CABLE en sortie sur cette version de Windows, sélectionnez Audio système et un périphérique de capture distinct dans Routage audio.",
@@ -1642,7 +1654,9 @@
     "license.fact.codeValue": "MIT · modèle sous licence distincte",
     "license.notice": "Avis important",
     "license.hint": "Faites défiler jusqu'en bas pour continuer",
-    "license.done": "Vous avez atteint la fin, vous pouvez continuer"
+    "license.done": "Vous avez atteint la fin, vous pouvez continuer",
+    "autoDowngradeTier": "La séparation prenait du retard ; le réglage plus léger a été appliqué automatiquement.",
+    "autoDowngradeCpu": "Le GPU n’y arrivait pas ; l’inférence CPU a été activée automatiquement (qualité légèrement inférieure)."
   },
   "de": {
     "olderWindowsCapture": "Für die Ausgabe über VB-CABLE in dieser Windows-Version wähle Systemaudio und ein separates Aufnahmegerät im Audio-Routing.",
@@ -1877,7 +1891,9 @@
     "license.fact.codeValue": "MIT · Modell separat lizenziert",
     "license.notice": "Wichtiger Hinweis",
     "license.hint": "Bis zum Ende scrollen, um fortzufahren",
-    "license.done": "Ende erreicht, Sie können fortfahren"
+    "license.done": "Ende erreicht, Sie können fortfahren",
+    "autoDowngradeTier": "Die Trennung kam nicht mit; die leichtere Einstellung wurde automatisch angewendet.",
+    "autoDowngradeCpu": "Die GPU war zu langsam; CPU-Inferenz wurde automatisch aktiviert (etwas geringere Qualität)."
   },
   "ru": {
     "olderWindowsCapture": "Для вывода на VB-CABLE в этой версии Windows выберите «Системный звук» и отдельное устройство захвата в разделе «Аудиомаршрутизация».",
@@ -2112,7 +2128,9 @@
     "license.fact.codeValue": "MIT · модель по отдельной лицензии",
     "license.notice": "Важное уведомление",
     "license.hint": "Прокрутите до конца, чтобы продолжить",
-    "license.done": "Вы дошли до конца, можно продолжить"
+    "license.done": "Вы дошли до конца, можно продолжить",
+    "autoDowngradeTier": "Разделение не успевало; автоматически применён более лёгкий режим.",
+    "autoDowngradeCpu": "GPU не справлялся; автоматически включён вывод на CPU (качество чуть ниже)."
   },
   "pt-BR": {
     "olderWindowsCapture": "Para saída em VB-CABLE nesta versão do Windows, selecione Áudio do sistema e um dispositivo de captura separado em Roteamento de áudio.",
@@ -2347,7 +2365,9 @@
     "license.fact.codeValue": "MIT · modelo licenciado à parte",
     "license.notice": "Aviso importante",
     "license.hint": "Role até o final para continuar",
-    "license.done": "Você chegou ao final, pode continuar"
+    "license.done": "Você chegou ao final, pode continuar",
+    "autoDowngradeTier": "A separação estava atrasada; o ajuste mais leve foi aplicado automaticamente.",
+    "autoDowngradeCpu": "A GPU não deu conta; a inferência por CPU foi ativada automaticamente (qualidade um pouco menor)."
   },
   "ar": {
     "olderWindowsCapture": "لإخراج VB-CABLE في هذا الإصدار من Windows، اختر صوت النظام وجهاز التقاط منفصل في توجيه الصوت.",
@@ -2582,6 +2602,8 @@
     "license.fact.codeValue": "MIT · النموذج بترخيص مستقل",
     "license.notice": "إشعار مهم",
     "license.hint": "مرّر إلى الأسفل للمتابعة",
-    "license.done": "وصلت إلى النهاية، يمكنك المتابعة"
+    "license.done": "وصلت إلى النهاية، يمكنك المتابعة",
+    "autoDowngradeTier": "كان الفصل متأخرًا؛ تم تطبيق الإعداد الأخف تلقائيًا.",
+    "autoDowngradeCpu": "لم تواكب وحدة GPU السرعة؛ تم التبديل تلقائيًا إلى الاستدلال عبر المعالج (جودة أقل قليلًا)."
   }
 }

@@ -32,7 +32,8 @@ internal record Route(uint Process, string? IsolationEndpoint, string? Output, b
 
 internal sealed class SeparationOverload(string device, double missingMs, double p95, double budget) : IOException
 {
-    internal string Describe(Labels labels) => labels.Get("separationOverload", device, missingMs, p95, budget);
+    internal double BudgetMs { get; } = budget;
+    internal string Describe(Labels labels) => labels.Get("separationOverload", device, missingMs, p95, BudgetMs);
 }
 
 internal sealed class SeparationHealth
@@ -89,6 +90,7 @@ internal sealed class AudioMixer(PlayerRouting playerRouting) : IDisposable
     private TaskCompletionSource? monitorFadeOut;
 
     private readonly PreparedSeparator models = new();
+    internal void InvalidateSeparator() => models.Invalidate();
     private SpatialSnapshot? spatial;
     internal volatile bool SeparationRunning;
     private long lastInputTick = long.MinValue;
@@ -176,7 +178,7 @@ internal sealed class AudioMixer(PlayerRouting playerRouting) : IDisposable
         try
         {
             bool modelChanged = route.Separate && ModelCatalog.Current.File != appliedModel;
-            if (route.RendersAudio && worker is { IsCompleted: false } && applied is not null && !modelChanged &&
+            if (route.RendersAudio && worker is { IsCompleted: false } && SeparationRunning && applied is not null && !modelChanged &&
                 route == (applied with { Engine = route.Engine, Tier = route.Tier }) &&
                 (!route.Separate ||
                  await Task.Run(() => SameSeparator(route, applied))))
@@ -339,6 +341,7 @@ internal sealed class AudioMixer(PlayerRouting playerRouting) : IDisposable
         }
         catch (Exception error)
         {
+            SeparationRunning = false;
             if (!cancellationToken.IsCancellationRequested)
                 Diagnostics.Record($"route failed, reason={error.GetType().Name}, code=0x{error.HResult:X8}");
             if (!ready.TrySetException(error) && !cancellationToken.IsCancellationRequested)

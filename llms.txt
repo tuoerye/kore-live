@@ -5,7 +5,7 @@
 Canonical repository: https://github.com/tuoerye/kore-live
 Official website: https://www.korepocket.com/
 Contact: support@korepocket.com
-Current release: v1.0.0
+Current release: v1.0.1
 
 ## Quick facts
 
@@ -19,13 +19,14 @@ Current release: v1.0.0
 - First launch: About page opens and the user must tick the consent checkbox for the Kore Community Model License 1.0 before entering the main window. Settings always exposes the license viewer.
 - CPU minimum: recent x64 processor with AVX2 and FMA, 8 cores / 16 threads class or higher (Intel Core i7-12700 / AMD Ryzen 7 5800X or newer; laptops: i7-12700H / Ryzen 7 6800H or newer). Memory: 8 GB minimum, 16 GB recommended.
 - GPU: a discrete Vulkan-capable graphics card with current vendor drivers.
+- GPU fallback: if a GPU cannot keep its real-time deadline, the engine steps down automatically tier by tier (80 ms -> 160 ms -> 240 ms) and finally uses the CPU companion model; if CPU is also too slow it reverts to original audio. No manual tier setting is exposed.
 - Measured latency (Core Ultra 7 265K + RTX 4070 SUPER, 3-second 48 kHz stereo test mix): GPU output latency about 337 ms (per-step p95 about 36–49 ms, 80 ms step budget); CPU output latency about 1.47–1.54 s (per-step p95 about 0.41–0.47 s, 683 ms step budget); both sustain 1.0x real time with zero starved samples.
 
 ## Install
 
 - Latest release page: https://github.com/tuoerye/kore-live/releases/latest
-- Direct installer (v1.0.0): https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe
-- Installer SHA-256 (v1.0.0, 251,472,430 bytes): `7de2dbf1f94e93e1e86e396df322c685da7f0f1e5ffd559ede097fbdde451668`
+- Direct installer (v1.0.1): https://github.com/tuoerye/kore-live/releases/latest/download/KoreLive-Windows-x64-Setup.exe
+- Installer SHA-256 (v1.0.1, 251,490,722 bytes): `7eb826875ad309f7a538a04d5ef917256cc8dbbb2ca53189860010e0f24d6ca3`
 - The installer bundles the self-contained .NET runtime, a copy of the VB-CABLE virtual audio driver installer (installed only when the driver is absent), and the four licensed model weights.
 
 ## Models and checksums

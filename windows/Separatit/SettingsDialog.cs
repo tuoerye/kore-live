@@ -57,33 +57,6 @@ internal sealed class SettingsDialog : Window
         AutomationProperties.SetAutomationId(engine, "engineMode");
         AutomationProperties.SetName(engine, owner.Text("separationEngine"));
 
-        // One quiet switch instead of four latency tiers: off picks the best tier for this machine,
-        // on keeps the lighter power-saving tier.
-        var powerRow = new Grid { Margin = new Thickness(0, 12, 0, 0) };
-        powerRow.ColumnDefinitions.Add(new ColumnDefinition());
-        powerRow.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
-        var powerCopy = new StackPanel { Margin = new Thickness(0, 0, 14, 0) };
-        string powerTitle = owner.Text("powerSavingMode");
-        powerCopy.Children.Add(new TextBlock { Text = powerTitle, FontSize = 13, FontWeight = FontWeights.SemiBold });
-        var powerNote = new TextBlock
-        {
-            Text = owner.Text("powerSavingNote"), FontSize = 11.5, TextWrapping = TextWrapping.Wrap,
-            Margin = new Thickness(0, 4, 0, 0), LineHeight = 17, LineStackingStrategy = LineStackingStrategy.BlockLineHeight
-        };
-        powerNote.SetResourceReference(TextBlock.ForegroundProperty, "Secondary");
-        powerCopy.Children.Add(powerNote);
-        powerRow.Children.Add(powerCopy);
-        var powerSwitch = new ToggleButton
-        {
-            Style = (Style)owner.FindResource("SpatialSwitch"),
-            VerticalAlignment = VerticalAlignment.Top, Margin = new Thickness(0, 2, 0, 0)
-        };
-        AutomationProperties.SetName(powerSwitch, powerTitle);
-        AutomationProperties.SetHelpText(powerSwitch, owner.Text("powerSavingNote"));
-        Grid.SetColumn(powerSwitch, 1);
-        powerRow.Children.Add(powerSwitch);
-        perfStack.Children.Add(powerRow);
-
         perfStack.Children.Add(Rule(new Thickness(0, 13, 0, 11)));
 
         var engineRow = new DockPanel { LastChildFill = true };
@@ -102,43 +75,17 @@ internal sealed class SettingsDialog : Window
         engineHint.SetResourceReference(TextBlock.ForegroundProperty, "Secondary");
         perfStack.Children.Add(engineHint);
 
-        // CPU runs one fixed schedule, so the power switch stays greyed and off.
-        void ApplyEngineState()
-        {
-            bool available = engine.SelectedIndex != (int)EngineMode.Cpu;
-            powerCopy.Opacity = available ? 1 : 0.45;
-            powerSwitch.IsEnabled = available;
-            powerSwitch.IsChecked = available && owner.Tier == SeparationTier.PowerSaving;
-        }
-
-        powerSwitch.Click += async (_, _) =>
-        {
-            if (!powerSwitch.IsEnabled) return;
-            var target = powerSwitch.IsChecked == true ? SeparationTier.PowerSaving : SeparationTier.Automatic;
-            if (owner.Tier == target) return;
-            powerSwitch.IsEnabled = false;
-            engine.IsEnabled = false;
-            try { await owner.SetTier(target); }
-            finally { engine.IsEnabled = true; ApplyEngineState(); }
-        };
-
         engine.SelectionChanged += async (_, _) =>
         {
             if (!engine.IsEnabled || engine.SelectedIndex < 0) return;
             engine.IsEnabled = false;
-            powerSwitch.IsEnabled = false;
             try
             {
                 await owner.SetEngine(engineModes[Math.Clamp(engine.SelectedIndex, 0, engineModes.Length - 1)]);
                 engine.SelectedIndex = EngineIndex();
             }
-            finally
-            {
-                engine.IsEnabled = true;
-                ApplyEngineState();
-            }
+            finally { engine.IsEnabled = true; }
         };
-        ApplyEngineState();
 
         // ---------- tray card ----------
         var trayCard = Card();

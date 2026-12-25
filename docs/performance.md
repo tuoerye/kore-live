@@ -6,7 +6,7 @@
 
 - CPU：Intel Core Ultra 7 265K
 - GPU：NVIDIA GeForce RTX 4070 SUPER（Vulkan）
-- 引擎：Kore Live `separatit_native.dll`（v1.0.0）
+- 引擎：Kore Live `separatit_native.dll`（v1.0.1）
 - 测试输入：3 秒 48 kHz 立体声测试混音（另用 1 秒样本复测）；3 秒样本覆盖 41 个 GPU 推理步、7 个 CPU 推理步
 - 采集方式：`tools/kore_cli.py separate` 读取接口返回的 `delay_samples`、`step_p95_ms`、`step_audio_ms`、`starved_samples`
 

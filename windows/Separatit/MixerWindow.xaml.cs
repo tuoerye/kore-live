@@ -293,6 +293,7 @@ public partial class MixerWindow : Window
 
     private async Task ReportAudioFailure(Exception failure)
     {
+        if (failure is SeparationOverload behind && await TryAutoDowngrade(behind)) return;
         string error = failure switch
         {
             SeparationOverload overload => overload.Describe(labels),
@@ -327,6 +328,25 @@ public partial class MixerWindow : Window
         catch (Exception restoreError) { audio.Diagnostics.Record($"restore failed, reason={restoreError.GetType().Name}"); }
         RefreshControls();
         ShowNotice(error, includeDiagnostics: true);
+    }
+
+    // A GPU that cannot hold its deadline is moved down one step (80 ms tier -> 160 ms ->
+    // 240 ms -> CPU companion) and reconnected, instead of dropping back to the original song.
+    private async Task<bool> TryAutoDowngrade(SeparationOverload overload)
+    {
+        if (!separate) return false;
+        var fallback = NativeAudio.TryDowngradeAfterOverload(overload.BudgetMs);
+        if (fallback == OverloadFallback.None) return false;
+        audio.InvalidateSeparator();
+        try { await ApplyRoute(); }
+        catch (Exception error)
+        {
+            audio.Diagnostics.Record($"auto downgrade failed, reason={error.GetType().Name}");
+            return false;
+        }
+        audio.Diagnostics.Record($"auto downgrade applied, mode={fallback}");
+        ShowNotice(Text(fallback == OverloadFallback.Cpu ? "autoDowngradeCpu" : "autoDowngradeTier"));
+        return true;
     }
 
     private void ShowNotice(string? message, bool includeDiagnostics = false)
@@ -772,13 +792,6 @@ public partial class MixerWindow : Window
     {
         Engine = value;
         if (!separate) _ = audio.Preload(value, Tier);
-        SaveSettings();
-    });
-
-    internal Task SetTier(SeparationTier value) => EditRoute(() =>
-    {
-        Tier = value;
-        if (!separate) _ = audio.Preload(Engine, value);
         SaveSettings();
     });
 
@@ -1280,10 +1293,7 @@ public partial class MixerWindow : Window
                 "Gpu" => EngineMode.Gpu, "Cpu" => EngineMode.Cpu, "Automatic" => EngineMode.Automatic,
                 _ => data.PreferCpu ? EngineMode.Cpu : EngineMode.Automatic
             };
-            // Settings now offer only Automatic and PowerSaving; the old Standard and LowLatency
-            // choices fold into Automatic, which already picks the fastest tier the machine can carry.
-            if (Enum.TryParse<SeparationTier>(data.Tier, out var tier) && Enum.IsDefined(tier))
-                Tier = tier == SeparationTier.PowerSaving ? SeparationTier.PowerSaving : SeparationTier.Automatic;
+            // GPU tier selection is fully adaptive; ignore any legacy tier saved by older versions.
             ModelCatalog.Select(data.Model);
             typing.SetDrumKit(data.SynthDrums ?? true);
             masterLevel.Set(Math.Clamp(data.MasterVolume ?? 100, 0, 100), data.MasterMuted);

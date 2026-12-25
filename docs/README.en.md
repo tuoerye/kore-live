@@ -38,6 +38,7 @@ Light theme shown; the theme and interface language can both be changed in the a
 - Windows x64 (Windows 10 1809+ / Windows 11), WPF (.NET 8) + native local inference engine (Vulkan GPU / CPU).
 - Available models: **7stems** (vocals, bass, drums, other, electric guitar, acoustic guitar, piano) and **Erhu** (erhu / backing).
 - GPU mode runs the 7stems and Erhu models. CPU mode runs the lightweight SCNet companion models for 7stems and Erhu; audio quality is slightly lower and speed is slower, and Settings recommends GPU.
+- When the GPU cannot keep up, the engine steps down automatically tier by tier; if even the lightest GPU tier falls short, it switches to the CPU companion model without manual settings.
 - UI in 11 languages, dark/light theme (follow system), and follow-system language; the About page opens on first launch, and you must check the box to agree to the community model license before entering the main window; an in-app license viewer is available in Settings; links to the official website and mobile apps are at the bottom of Settings.
 - This repository includes the source code and the model weights under `models/`; the official installer with bundled weights is available under **Releases**.
 

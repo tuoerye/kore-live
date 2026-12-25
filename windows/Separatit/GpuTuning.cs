@@ -6,7 +6,12 @@ using System.Text.Json;
 namespace Separatit;
 
 internal sealed record GpuAdapter(string Id, string Name, string Key, ulong AvailableBytes, ulong TotalBytes);
-internal sealed record GpuChoice(string AdapterKey, int Tier);
+// MaxTier caps the schedules this machine is allowed to try (2 = 80 ms, 1 = 160 ms, 0 = 240 ms).
+// CpuFallback records that even the lightest GPU schedule could not keep up, so open CPU directly.
+internal sealed record GpuChoice(string AdapterKey, int Tier, bool CpuFallback = false, int? MaxTierLimit = null)
+{
+    internal int MaxTier => Math.Clamp(MaxTierLimit ?? 2, 0, 2);
+}
 internal sealed record GpuAttempt(string Device, int BudgetMs, double? P95Ms, string? Error);
 internal sealed class GpuTuning
 {
@@ -16,6 +21,7 @@ internal sealed class GpuTuning
     internal List<GpuAttempt> Attempts { get; } = [];
     internal IReadOnlyList<GpuAdapter> Adapters { get; }
     internal GpuChoice? Selected { get; private set; }
+    internal double SelectedLoad { get; private set; } = double.PositiveInfinity;
     internal bool UsedCache { get; private set; }
     private bool canCache;
     private sealed record Candidate(GpuAdapter Adapter, int Tier, int Budget, double P95)
@@ -29,7 +35,10 @@ internal sealed class GpuTuning
     internal IntPtr Select(GpuChoice? cached, bool exhaustive,
         Func<GpuAdapter, int, (IntPtr Stream, double Ms)> probe, Action<IntPtr> close, int? requestedTier = null)
     {
-        var presets = Presets.Where(preset => requestedTier is null || preset.Tier == requestedTier).ToArray();
+        int maxTier = cached is { CpuFallback: false } ? Math.Clamp(cached.MaxTier, 0, 2) : 2;
+        var presets = Presets.Where(preset => requestedTier is not null
+            ? preset.Tier == requestedTier
+            : preset.Tier <= maxTier).ToArray();
         var tested = new List<Candidate>();
         IntPtr held = IntPtr.Zero;
         Candidate? current = null;
@@ -60,7 +69,8 @@ internal sealed class GpuTuning
         }
         IntPtr Take(Candidate winner)
         {
-            Selected = new(winner.Adapter.Key, winner.Tier);
+            Selected = new(winner.Adapter.Key, winner.Tier, CpuFallback: false, MaxTierLimit: maxTier);
+            SelectedLoad = winner.Load;
             canCache = winner.Load <= Headroom;
             var stream = held;
             held = IntPtr.Zero;
@@ -120,12 +130,12 @@ internal sealed class GpuTuning
     [System.Runtime.InteropServices.DllImport("kernel32.dll")]
     private static extern bool GetSystemPowerStatus(out PowerStatus status);
 
-    internal string Signature(string modelPath)
+    internal string Signature(string modelPath, int? requestedTier = null)
     {
         var model = new FileInfo(modelPath);
         string keys = string.Join("|", Adapters.Select(a => a.Key).Order(StringComparer.Ordinal));
         string power = OperatingSystem.IsWindows() && GetSystemPowerStatus(out var state) ? $"{state.AcLine}/{state.BatterySaver}" : "";
-        string version = $"{typeof(GpuTuning).Module.ModuleVersionId}|{model.Length}|{model.LastWriteTimeUtc.Ticks}|{power}|{keys}";
+        string version = $"{typeof(GpuTuning).Module.ModuleVersionId}|{model.Length}|{model.LastWriteTimeUtc.Ticks}|{power}|{keys}|{requestedTier}";
         return Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(version)));
     }
 
@@ -142,11 +152,18 @@ internal sealed class GpuTuning
     internal void Save(string signature)
     {
         if (Selected == null || !canCache || UsedCache) return;
+        Write(signature, Selected);
+    }
+
+    internal static void SaveChoice(string signature, GpuChoice choice) => Write(signature, choice);
+
+    private static void Write(string signature, GpuChoice choice)
+    {
         string file = CacheFile, temp = file + "." + Guid.NewGuid().ToString("N") + ".tmp";
         try
         {
             Directory.CreateDirectory(Path.GetDirectoryName(file)!);
-            File.WriteAllText(temp, JsonSerializer.Serialize(new Saved(signature, Selected)));
+            File.WriteAllText(temp, JsonSerializer.Serialize(new Saved(signature, choice)));
             File.Move(temp, file, true);
         }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { }
